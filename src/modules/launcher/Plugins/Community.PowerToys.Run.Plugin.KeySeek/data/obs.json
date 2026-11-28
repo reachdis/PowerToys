@@ -1,26 +1,230 @@
 {
   "app": "obs",
   "displayName": "OBS",
-  "processes": ["obs64.exe", "obs32.exe"],
+  "processes": [
+    "obs64.exe",
+    "obs32.exe"
+  ],
   "commands": [
-    { "name": "复制所选源 (Copy Source)", "keys": "Ctrl+C", "keywords": ["复制", "源", "copy"] },
-    { "name": "粘贴源 (Paste Source)", "keys": "Ctrl+V", "keywords": ["粘贴", "paste"] },
-    { "name": "生成所选源的副本 (Duplicate Source)", "keys": "Ctrl+D", "keywords": ["副本", "复制", "克隆", "duplicate"] },
-    { "name": "删除所选源/场景 (Remove)", "keys": "Delete", "keywords": ["删除", "移除", "delete"], "note": "会弹出确认对话框" },
-    { "name": "撤销 (Undo)", "keys": "Ctrl+Z", "keywords": ["撤销", "undo"] },
-    { "name": "重做 (Redo)", "keys": "Ctrl+Y", "keywords": ["重做", "redo"] },
-    { "name": "重命名所选源 (Rename Source)", "keys": "F2", "keywords": ["重命名", "改名", "rename"] },
-    { "name": "所选源适配画布 (Fit to Screen)", "keys": "Ctrl+F", "keywords": ["适配", "铺满", "fit"], "note": "保持比例缩放到画布" },
-
-    { "name": "开始直播 (Start Streaming)", "tab": "", "path": ["控制按钮", "开始直播"], "keywords": ["推流", "直播", "开播", "streaming"], "note": "按钮随状态切换" },
-    { "name": "停止直播 (Stop Streaming)", "tab": "", "path": ["控制按钮", "停止直播"], "keywords": ["停止", "断开", "下播", "直播", "推流", "stop"] },
-    { "name": "开始录制 (Start Recording)", "tab": "", "path": ["控制按钮", "开始录制"], "keywords": ["录制", "录屏", "recording", "start"], "note": "按钮随状态切换" },
-    { "name": "停止录制 (Stop Recording)", "tab": "", "path": ["控制按钮", "停止录制"], "keywords": ["停止", "结束", "录制", "stop"] },
-    { "name": "启动虚拟摄像机 (Start Virtual Camera)", "tab": "", "path": ["控制按钮", "启动虚拟摄像机"], "keywords": ["虚拟", "摄像机", "摄像头", "virtualcamera"], "note": "名称以界面为准" },
-    { "name": "停止虚拟摄像机 (Stop Virtual Camera)", "tab": "", "path": ["控制按钮", "停止虚拟摄像机"], "keywords": ["停止", "关闭", "虚拟", "摄像机"] },
-    { "name": "切换工作室模式 (Toggle Studio Mode)", "tab": "", "path": ["控制按钮", "工作室模式"], "keywords": ["工作室", "双窗口", "studiomode"] },
-    { "name": "打开设置 (Settings)", "tab": "", "path": ["控制按钮", "设置"], "keywords": ["设置", "首选项", "settings"] },
-    { "name": "打开录制文件夹 (Show Recordings)", "tab": "", "path": ["文件", "显示录制"], "keywords": ["录制", "文件夹", "录像位置", "recordings"] },
-    { "name": "自动配置向导 (Auto-Configuration Wizard)", "tab": "", "path": ["工具", "自动配置向导"], "keywords": ["自动", "配置", "向导", "优化", "autoconfig"], "note": "工具菜单;需 OBS 处于前台" }
+    {
+      "name": "复制所选源 (Copy Source)",
+      "keys": "Ctrl+C",
+      "keywords": [
+        "复制",
+        "源",
+        "copy"
+      ]
+    },
+    {
+      "name": "粘贴源 (Paste Source)",
+      "keys": "Ctrl+V",
+      "keywords": [
+        "粘贴",
+        "paste"
+      ]
+    },
+    {
+      "name": "生成所选源的副本 (Duplicate Source)",
+      "keys": "Ctrl+D",
+      "keywords": [
+        "副本",
+        "复制",
+        "克隆",
+        "duplicate"
+      ]
+    },
+    {
+      "name": "删除所选源/场景 (Remove)",
+      "keys": "Delete",
+      "keywords": [
+        "删除",
+        "移除",
+        "delete"
+      ],
+      "note": "会弹出确认对话框"
+    },
+    {
+      "name": "撤销 (Undo)",
+      "keys": "Ctrl+Z",
+      "keywords": [
+        "撤销",
+        "undo"
+      ]
+    },
+    {
+      "name": "重做 (Redo)",
+      "keys": "Ctrl+Y",
+      "keywords": [
+        "重做",
+        "redo"
+      ]
+    },
+    {
+      "name": "重命名所选源 (Rename Source)",
+      "keys": "F2",
+      "keywords": [
+        "重命名",
+        "改名",
+        "rename"
+      ]
+    },
+    {
+      "name": "所选源适配画布 (Fit to Screen)",
+      "keys": "Ctrl+F",
+      "keywords": [
+        "适配",
+        "铺满",
+        "fit"
+      ],
+      "note": "保持比例缩放到画布"
+    },
+    {
+      "name": "开始直播 (Start Streaming)",
+      "tab": "",
+      "path": [
+        "控制按钮",
+        "开始直播"
+      ],
+      "keywords": [
+        "推流",
+        "直播",
+        "开播",
+        "streaming"
+      ],
+      "note": "按钮随状态切换"
+    },
+    {
+      "name": "停止直播 (Stop Streaming)",
+      "tab": "",
+      "path": [
+        "控制按钮",
+        "停止直播"
+      ],
+      "keywords": [
+        "停止",
+        "断开",
+        "下播",
+        "直播",
+        "推流",
+        "stop"
+      ]
+    },
+    {
+      "name": "开始录制 (Start Recording)",
+      "tab": "",
+      "path": [
+        "控制按钮",
+        "开始录制"
+      ],
+      "keywords": [
+        "录制",
+        "录屏",
+        "recording",
+        "start"
+      ],
+      "note": "按钮随状态切换"
+    },
+    {
+      "name": "停止录制 (Stop Recording)",
+      "tab": "",
+      "path": [
+        "控制按钮",
+        "停止录制"
+      ],
+      "keywords": [
+        "停止",
+        "结束",
+        "录制",
+        "stop"
+      ]
+    },
+    {
+      "name": "启动虚拟摄像机 (Start Virtual Camera)",
+      "tab": "",
+      "path": [
+        "控制按钮",
+        "启动虚拟摄像机"
+      ],
+      "keywords": [
+        "虚拟",
+        "摄像机",
+        "摄像头",
+        "virtualcamera"
+      ],
+      "note": "名称以界面为准"
+    },
+    {
+      "name": "停止虚拟摄像机 (Stop Virtual Camera)",
+      "tab": "",
+      "path": [
+        "控制按钮",
+        "停止虚拟摄像机"
+      ],
+      "keywords": [
+        "停止",
+        "关闭",
+        "虚拟",
+        "摄像机",
+        "stop",
+        "virtual",
+        "camera"
+      ]
+    },
+    {
+      "name": "切换工作室模式 (Toggle Studio Mode)",
+      "tab": "",
+      "path": [
+        "控制按钮",
+        "工作室模式"
+      ],
+      "keywords": [
+        "工作室",
+        "双窗口",
+        "studiomode"
+      ]
+    },
+    {
+      "name": "打开设置 (Settings)",
+      "tab": "",
+      "path": [
+        "控制按钮",
+        "设置"
+      ],
+      "keywords": [
+        "设置",
+        "首选项",
+        "settings"
+      ]
+    },
+    {
+      "name": "打开录制文件夹 (Show Recordings)",
+      "tab": "",
+      "path": [
+        "文件",
+        "显示录制"
+      ],
+      "keywords": [
+        "录制",
+        "文件夹",
+        "录像位置",
+        "recordings"
+      ]
+    },
+    {
+      "name": "自动配置向导 (Auto-Configuration Wizard)",
+      "tab": "",
+      "path": [
+        "工具",
+        "自动配置向导"
+      ],
+      "keywords": [
+        "自动",
+        "配置",
+        "向导",
+        "优化",
+        "autoconfig"
+      ],
+      "note": "工具菜单;需 OBS 处于前台"
+    }
   ]
 }

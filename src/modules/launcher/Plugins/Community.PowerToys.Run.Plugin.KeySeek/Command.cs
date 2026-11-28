@@ -22,6 +22,11 @@ namespace Community.PowerToys.Run.Plugin.KeySeek
 
         public string[] Path { get; set; } = Array.Empty<string>();
 
+        // 语言无关的 AutomationId:TabId 对应标签页;Ids 与 Path 一一对应,空串表示该段无 ID(回退按名匹配)。
+        public string TabId { get; set; } = string.Empty;
+
+        public string[] Ids { get; set; } = Array.Empty<string>();
+
         public bool IsUia => Keys.Length == 0 && Path.Length > 0;
     }
 }

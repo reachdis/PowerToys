@@ -151,7 +151,7 @@ namespace Community.PowerToys.Run.Plugin.KeySeek
                         if (cmd.IsUia)
                         {
                             PluginLog.Write($"Invoke (UIA): {string.Join("/", cmd.Path)} @ {app.ProcessName}");
-                            bool ok = UiInvoker.Invoke(app.Hwnd, cmd.Tab, cmd.Path, out var uiaError);
+                            bool ok = UiInvoker.Invoke(app.Hwnd, cmd.Tab, cmd.TabId, cmd.Path, cmd.Ids, out var uiaError);
                             if (!ok)
                             {
                                 PluginLog.Write("UIA invoke failed: " + uiaError);

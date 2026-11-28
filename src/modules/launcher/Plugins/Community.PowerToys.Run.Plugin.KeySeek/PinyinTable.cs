@@ -615,6 +615,7 @@ namespace Community.PowerToys.Run.Plugin.KeySeek
             {'隔', "ge"},
             {'障', "zhang"},
             {'集', "ji"},
+            {'需', "xu"},
             {'静', "jing"},
             {'靠', "kao"},
             {'面', "mian"},

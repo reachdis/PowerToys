@@ -182,7 +182,10 @@
       "keywords": [
         "增大",
         "字号",
-        "字体"
+        "字体",
+        "increase",
+        "font",
+        "size"
       ]
     },
     {
@@ -191,7 +194,10 @@
       "keywords": [
         "减小",
         "字号",
-        "字体"
+        "字体",
+        "decrease",
+        "font",
+        "size"
       ]
     },
     {
@@ -270,7 +276,9 @@
       "keywords": [
         "编辑标记",
         "段落标记",
-        "显示隐藏"
+        "显示隐藏",
+        "formatting",
+        "marks"
       ]
     },
     {
@@ -456,6 +464,10 @@
         "拼音",
         "注音",
         "guide"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        ""
       ]
     },
     {
@@ -467,7 +479,13 @@
       "keywords": [
         "字符",
         "边框",
-        "加框"
+        "加框",
+        "character",
+        "border"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "CharacterBorder"
       ]
     },
     {
@@ -479,6 +497,10 @@
       "keywords": [
         "删除线",
         "strikethrough"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "Strikethrough"
       ]
     },
     {
@@ -491,6 +513,10 @@
         "文本",
         "效果",
         "art"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        ""
       ]
     },
     {
@@ -503,6 +529,10 @@
         "突出",
         "高亮",
         "highlight"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        ""
       ]
     },
     {
@@ -515,6 +545,10 @@
         "字体",
         "颜色",
         "fontcolor"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "FontColorPicker"
       ]
     },
     {
@@ -527,6 +561,10 @@
         "大小写",
         "更改",
         "case"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "ChangeCaseGallery"
       ]
     },
     {
@@ -538,7 +576,13 @@
       "keywords": [
         "带圈",
         "圈号",
-        "字符"
+        "字符",
+        "enclosed",
+        "characters"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        ""
       ]
     },
     {
@@ -551,6 +595,10 @@
         "多级",
         "列表",
         "multilevel"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "MultilevelListGallery"
       ]
     },
     {
@@ -562,6 +610,10 @@
       "keywords": [
         "行距",
         "spacing"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        ""
       ]
     },
     {
@@ -573,7 +625,13 @@
       "keywords": [
         "中文",
         "版式",
-        "纵横"
+        "纵横",
+        "asian",
+        "layout"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "AsianLayoutMenu"
       ]
     },
     {
@@ -586,6 +644,10 @@
         "底纹",
         "背景色",
         "shading"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "ShadingColorPicker"
       ]
     },
     {
@@ -597,6 +659,10 @@
       "keywords": [
         "边框",
         "borders"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "BordersSelectionGallery"
       ]
     },
     {
@@ -610,6 +676,11 @@
         "选择窗格",
         "对象管理",
         "pane"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "SelectMenu",
+        ""
       ]
     },
     {
@@ -621,6 +692,10 @@
       "keywords": [
         "格式刷",
         "painter"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "FormatPainter"
       ]
     },
     {
@@ -633,7 +708,11 @@
         "样式",
         "styles"
       ],
-      "note": "样式下拉"
+      "note": "样式下拉",
+      "tabid": "TabHome",
+      "ids": [
+        ""
+      ]
     },
     {
       "name": "插入封面 (Cover Page)",
@@ -644,6 +723,10 @@
       "keywords": [
         "封面",
         "cover"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "CoverPageInsertGallery"
       ]
     },
     {
@@ -656,6 +739,10 @@
         "空白",
         "页",
         "blank"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "BlankPageInsert"
       ]
     },
     {
@@ -667,6 +754,10 @@
       "keywords": [
         "表格",
         "table"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "TableInsertGallery"
       ]
     },
     {
@@ -678,6 +769,10 @@
       "keywords": [
         "图片",
         "picture"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "FlyoutAnchorInsertPictures"
       ]
     },
     {
@@ -689,6 +784,10 @@
       "keywords": [
         "形状",
         "shapes"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "ShapesInsertGallery"
       ]
     },
     {
@@ -700,6 +799,10 @@
       "keywords": [
         "图标",
         "icons"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "IconInsertFromFile"
       ]
     },
     {
@@ -711,6 +814,10 @@
       "keywords": [
         "smartart",
         "图形"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        ""
       ]
     },
     {
@@ -722,6 +829,10 @@
       "keywords": [
         "图表",
         "chart"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        ""
       ]
     },
     {
@@ -734,6 +845,10 @@
         "截图",
         "屏幕截图",
         "screenshot"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "ScreenshotInsertGallery"
       ]
     },
     {
@@ -745,6 +860,10 @@
       "keywords": [
         "视频",
         "video"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        ""
       ]
     },
     {
@@ -757,6 +876,10 @@
         "音频",
         "声音",
         "audio"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        ""
       ]
     },
     {
@@ -769,6 +892,10 @@
         "录屏",
         "屏幕录制",
         "record"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        ""
       ]
     },
     {
@@ -780,6 +907,10 @@
       "keywords": [
         "页眉",
         "header"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "HeaderInsertGallery"
       ]
     },
     {
@@ -791,6 +922,10 @@
       "keywords": [
         "页脚",
         "footer"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "FooterInsertGallery"
       ]
     },
     {
@@ -802,6 +937,10 @@
       "keywords": [
         "页码",
         "pagenumber"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "HeaderFooterPageNumberInsert"
       ]
     },
     {
@@ -813,6 +952,10 @@
       "keywords": [
         "文本框",
         "textbox"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "TextBoxInsertGallery"
       ]
     },
     {
@@ -824,6 +967,10 @@
       "keywords": [
         "艺术字",
         "wordart"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "WordArtInsertGallery"
       ]
     },
     {
@@ -836,6 +983,10 @@
         "首字",
         "下沉",
         "dropcap"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "DropCapInsertGallery"
       ]
     },
     {
@@ -847,6 +998,10 @@
       "keywords": [
         "签名",
         "signature"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "SignatureLineInsert"
       ]
     },
     {
@@ -859,6 +1014,10 @@
         "日期",
         "时间",
         "datetime"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        ""
       ]
     },
     {
@@ -871,6 +1030,10 @@
         "对象",
         "嵌入",
         "object"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        ""
       ]
     },
     {
@@ -883,6 +1046,10 @@
         "符号",
         "特殊字符",
         "symbol"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "SymbolInsertGallery"
       ]
     },
     {
@@ -894,6 +1061,10 @@
       "keywords": [
         "编号",
         "numbering"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        ""
       ]
     },
     {
@@ -905,6 +1076,10 @@
       "keywords": [
         "水印",
         "watermark"
+      ],
+      "tabid": "TabWordDesign",
+      "ids": [
+        "WatermarkGallery"
       ]
     },
     {
@@ -916,7 +1091,13 @@
       "keywords": [
         "页面",
         "颜色",
-        "背景"
+        "背景",
+        "page",
+        "color"
+      ],
+      "tabid": "TabWordDesign",
+      "ids": [
+        "PageColorPicker"
       ]
     },
     {
@@ -929,6 +1110,10 @@
         "页面",
         "边框",
         "pageborder"
+      ],
+      "tabid": "TabWordDesign",
+      "ids": [
+        ""
       ]
     },
     {
@@ -940,6 +1125,10 @@
       "keywords": [
         "主题",
         "theme"
+      ],
+      "tabid": "TabWordDesign",
+      "ids": [
+        "ThemesGallery"
       ]
     },
     {
@@ -952,6 +1141,10 @@
         "页边距",
         "边距",
         "margins"
+      ],
+      "tabid": "TabPageLayoutWord",
+      "ids": [
+        "PageMarginsGallery"
       ]
     },
     {
@@ -964,7 +1157,12 @@
         "纸张",
         "方向",
         "横版",
-        "竖版"
+        "竖版",
+        "orientation"
+      ],
+      "tabid": "TabPageLayoutWord",
+      "ids": [
+        "PageOrientationGallery"
       ]
     },
     {
@@ -978,6 +1176,10 @@
         "大小",
         "A4",
         "papersize"
+      ],
+      "tabid": "TabPageLayoutWord",
+      "ids": [
+        "PageSizeGallery"
       ]
     },
     {
@@ -990,6 +1192,10 @@
         "分栏",
         "栏",
         "columns"
+      ],
+      "tabid": "TabPageLayoutWord",
+      "ids": [
+        ""
       ]
     },
     {
@@ -1003,6 +1209,10 @@
         "分节",
         "分页",
         "breaks"
+      ],
+      "tabid": "TabPageLayoutWord",
+      "ids": [
+        "BreaksGallery"
       ]
     },
     {
@@ -1014,7 +1224,13 @@
       "keywords": [
         "文字",
         "方向",
-        "竖排"
+        "竖排",
+        "text",
+        "direction"
+      ],
+      "tabid": "TabPageLayoutWord",
+      "ids": [
+        "TextDirectionGalleryWord"
       ]
     },
     {
@@ -1026,6 +1242,10 @@
       "keywords": [
         "目录",
         "toc"
+      ],
+      "tabid": "TabReferences",
+      "ids": [
+        "TableOfContentsGallery"
       ]
     },
     {
@@ -1038,6 +1258,10 @@
         "目录",
         "级别",
         "addtext"
+      ],
+      "tabid": "TabReferences",
+      "ids": [
+        "TableOfContentsAddTextGallery"
       ]
     },
     {
@@ -1050,6 +1274,10 @@
         "更新",
         "目录",
         "updatetoc"
+      ],
+      "tabid": "TabReferences",
+      "ids": [
+        ""
       ]
     },
     {
@@ -1061,6 +1289,10 @@
       "keywords": [
         "题注",
         "caption"
+      ],
+      "tabid": "TabReferences",
+      "ids": [
+        ""
       ]
     },
     {
@@ -1073,6 +1305,10 @@
         "交叉",
         "引用",
         "crossref"
+      ],
+      "tabid": "TabReferences",
+      "ids": [
+        ""
       ]
     },
     {
@@ -1084,6 +1320,10 @@
       "keywords": [
         "索引",
         "index"
+      ],
+      "tabid": "TabReferences",
+      "ids": [
+        ""
       ]
     },
     {
@@ -1095,6 +1335,10 @@
       "keywords": [
         "书签",
         "bookmark"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        ""
       ]
     },
     {
@@ -1106,6 +1350,10 @@
       "keywords": [
         "信封",
         "envelopes"
+      ],
+      "tabid": "TabMailings",
+      "ids": [
+        ""
       ]
     },
     {
@@ -1117,6 +1365,10 @@
       "keywords": [
         "标签",
         "labels"
+      ],
+      "tabid": "TabMailings",
+      "ids": [
+        ""
       ]
     },
     {
@@ -1129,6 +1381,10 @@
         "邮件",
         "合并",
         "mailmerge"
+      ],
+      "tabid": "TabMailings",
+      "ids": [
+        "MailMergeStartMailMergeMenu"
       ]
     },
     {
@@ -1141,6 +1397,10 @@
         "收件人",
         "数据源",
         "recipients"
+      ],
+      "tabid": "TabMailings",
+      "ids": [
+        "MailMergeSelectRecipients"
       ]
     },
     {
@@ -1153,6 +1413,10 @@
         "合并",
         "域",
         "mergefield"
+      ],
+      "tabid": "TabMailings",
+      "ids": [
+        "MailMergeMergeFieldInsert"
       ]
     },
     {
@@ -1165,6 +1429,10 @@
         "预览",
         "结果",
         "preview"
+      ],
+      "tabid": "TabMailings",
+      "ids": [
+        "MailMergeResultsPreview"
       ]
     },
     {
@@ -1178,6 +1446,10 @@
         "合并",
         "输出",
         "finish"
+      ],
+      "tabid": "TabMailings",
+      "ids": [
+        "MailMergeFinishAndMergeMenu"
       ]
     },
     {
@@ -1189,7 +1461,13 @@
       "keywords": [
         "字数",
         "统计",
-        "字数统计"
+        "字数统计",
+        "word",
+        "count"
+      ],
+      "tabid": "TabReviewWord",
+      "ids": [
+        "WordCount"
       ]
     },
     {
@@ -1202,6 +1480,10 @@
         "批注",
         "注释",
         "comment"
+      ],
+      "tabid": "TabReviewWord",
+      "ids": [
+        "ReviewNewComment"
       ]
     },
     {
@@ -1214,6 +1496,10 @@
         "显示",
         "批注",
         "comment"
+      ],
+      "tabid": "TabReviewWord",
+      "ids": [
+        "ShowCommentGutter"
       ]
     },
     {
@@ -1227,7 +1513,11 @@
         "批注",
         "delete"
       ],
-      "note": "删除下拉"
+      "note": "删除下拉",
+      "tabid": "TabReviewWord",
+      "ids": [
+        "ReviewDeleteComment"
+      ]
     },
     {
       "name": "上一条批注 (Previous Comment)",
@@ -1239,6 +1529,10 @@
         "上一条",
         "批注",
         "previous"
+      ],
+      "tabid": "TabReviewWord",
+      "ids": [
+        "ReviewPreviousCommentWord"
       ]
     },
     {
@@ -1251,6 +1545,10 @@
         "下一条",
         "批注",
         "next"
+      ],
+      "tabid": "TabReviewWord",
+      "ids": [
+        "ReviewNextCommentWord"
       ]
     },
     {
@@ -1264,6 +1562,10 @@
         "编辑",
         "保护",
         "restrict"
+      ],
+      "tabid": "TabReviewWord",
+      "ids": [
+        "ReviewRestrictFormatting"
       ]
     },
     {
@@ -1276,6 +1578,10 @@
         "比较",
         "文档",
         "compare"
+      ],
+      "tabid": "TabReviewWord",
+      "ids": [
+        "ReviewCompareMenu"
       ]
     },
     {
@@ -1287,6 +1593,10 @@
       "keywords": [
         "翻译",
         "translate"
+      ],
+      "tabid": "TabReviewWord",
+      "ids": [
+        "TranslateMenu"
       ]
     },
     {
@@ -1300,6 +1610,10 @@
         "窗格",
         "目录侧栏",
         "navigation"
+      ],
+      "tabid": "TabView",
+      "ids": [
+        "NavigationPaneShowHide"
       ]
     },
     {
@@ -1311,6 +1625,10 @@
       "keywords": [
         "标尺",
         "ruler"
+      ],
+      "tabid": "TabView",
+      "ids": [
+        "ViewRulerWord"
       ]
     },
     {
@@ -1322,6 +1640,10 @@
       "keywords": [
         "网格",
         "gridlines"
+      ],
+      "tabid": "TabView",
+      "ids": [
+        "ViewGridlinesWord"
       ]
     },
     {
@@ -1334,6 +1656,10 @@
         "缩放",
         "比例",
         "zoom"
+      ],
+      "tabid": "TabView",
+      "ids": [
+        ""
       ]
     },
     {
@@ -1345,7 +1671,13 @@
       "keywords": [
         "单页",
         "百分百",
-        "100"
+        "100",
+        "one",
+        "page"
+      ],
+      "tabid": "TabView",
+      "ids": [
+        "ZoomCurrent100"
       ]
     },
     {
@@ -1357,6 +1689,10 @@
       "keywords": [
         "多页",
         "multiple"
+      ],
+      "tabid": "TabView",
+      "ids": [
+        "ZoomTwoPages"
       ]
     },
     {
@@ -1378,6 +1714,10 @@
         "并排",
         "查看",
         "sidebyside"
+      ],
+      "tabid": "TabView",
+      "ids": [
+        "WindowSideBySide"
       ]
     },
     {
@@ -1390,6 +1730,10 @@
         "阅读",
         "视图",
         "reading"
+      ],
+      "tabid": "TabView",
+      "ids": [
+        "ViewFullScreenReadingView"
       ]
     }
   ]

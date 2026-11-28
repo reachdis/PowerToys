@@ -55,7 +55,7 @@ namespace Community.PowerToys.Run.Plugin.KeySeek
 
         private delegate bool EnumProc(IntPtr hWnd, IntPtr lParam);
 
-        public static bool Invoke(IntPtr hwnd, string tab, string[] path, out string error)
+        public static bool Invoke(IntPtr hwnd, string tab, string tabId, string[] path, string[] ids, out string error)
         {
             error = null;
             if (path == null || path.Length == 0)
@@ -84,7 +84,7 @@ namespace Community.PowerToys.Run.Plugin.KeySeek
             AutomationElement scope = root;
             if (!string.IsNullOrEmpty(tab))
             {
-                var target = FindTab(root, tab);
+                var target = FindTab(root, tab, tabId);
                 if (target == null)
                 {
                     error = $"Tab \"{tab}\" not found (the app may not have that tab)";
@@ -113,7 +113,7 @@ namespace Community.PowerToys.Run.Plugin.KeySeek
             for (int i = 0; i < path.Length; i++)
             {
                 bool isLast = i == path.Length - 1;
-                var el = FindSegment(popupScope, pid, path[i]);
+                var el = FindSegment(popupScope, pid, path[i], ids != null && i < ids.Length ? ids[i] : null);
                 if (el == null)
                 {
                     error = $"Control \"{path[i]}\" not found{(i > 0 ? $" (after expanding \"{path[i - 1]}\")" : string.Empty)}";
@@ -171,8 +171,34 @@ namespace Community.PowerToys.Run.Plugin.KeySeek
             return TryInvoke(el, out error);
         }
 
-        private static AutomationElement FindTab(AutomationElement root, string tab)
+        /// <summary>按 AutomationId 精确查找(语言无关,Office 功能区控件均有稳定 ID)。</summary>
+        private static AutomationElement FindById(AutomationElement scope, string id)
         {
+            if (string.IsNullOrEmpty(id))
+            {
+                return null;
+            }
+
+            try
+            {
+                var cond = new PropertyCondition(AutomationElement.AutomationIdProperty, id);
+                return scope.FindFirst(TreeScope.Descendants, cond);
+            }
+            catch
+            {
+                return null;
+            }
+        }
+
+        private static AutomationElement FindTab(AutomationElement root, string tab, string tabId)
+        {
+            // 优先按 AutomationId(语言无关,英文界面同样命中),失败回退按名匹配
+            var byId = FindById(root, tabId);
+            if (byId != null)
+            {
+                return byId;
+            }
+
             // Office 的标签页可能暴露为 TabItem 或 ListItem(都在可选项里)
             foreach (var type in new[] { ControlType.TabItem, ControlType.ListItem })
             {
@@ -201,11 +227,11 @@ namespace Community.PowerToys.Run.Plugin.KeySeek
         /// 段查找:主范围快速重试 -> 同进程其他顶层窗口(Qt/OBS 的菜单弹出窗是独立顶层)
         /// -> 主范围滚动兜底(虚拟化列表只有进入视口的项才在控件树里)。总预算约 3 秒。
         /// </summary>
-        private static AutomationElement FindSegment(AutomationElement primary, uint pid, string want)
+        private static AutomationElement FindSegment(AutomationElement primary, uint pid, string want, string id)
         {
             for (int attempt = 0; attempt < 3; attempt++)
             {
-                var el = FindByName(primary, want);
+                var el = FindById(primary, id) ?? FindByName(primary, want);
                 if (el != null)
                 {
                     return el;
@@ -219,7 +245,7 @@ namespace Community.PowerToys.Run.Plugin.KeySeek
                 try
                 {
                     var wroot = AutomationElement.FromHandle(h);
-                    var el = FindByName(wroot, want);
+                    var el = FindById(wroot, id) ?? FindByName(wroot, want);
                     if (el != null)
                     {
                         return el;
@@ -237,7 +263,7 @@ namespace Community.PowerToys.Run.Plugin.KeySeek
                 {
                     for (int attempt = 0; attempt < 2; attempt++)
                     {
-                        var el = FindByName(primary, want);
+                        var el = FindById(primary, id) ?? FindByName(primary, want);
                         if (el != null)
                         {
                             return el;

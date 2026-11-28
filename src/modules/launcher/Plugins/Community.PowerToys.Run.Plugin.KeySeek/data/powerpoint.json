@@ -184,7 +184,10 @@
       "keywords": [
         "增大",
         "字号",
-        "字体"
+        "字体",
+        "increase",
+        "font",
+        "size"
       ]
     },
     {
@@ -193,7 +196,10 @@
       "keywords": [
         "减小",
         "字号",
-        "字体"
+        "字体",
+        "decrease",
+        "font",
+        "size"
       ]
     },
     {
@@ -202,7 +208,9 @@
       "keywords": [
         "减小",
         "缩进",
-        "缩进量"
+        "缩进量",
+        "decrease",
+        "indent"
       ]
     },
     {
@@ -211,7 +219,9 @@
       "keywords": [
         "增大",
         "缩进",
-        "缩进量"
+        "缩进量",
+        "increase",
+        "indent"
       ]
     },
     {
@@ -399,6 +409,10 @@
         "版式",
         "布局",
         "layout"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "SlideLayoutGallery"
       ]
     },
     {
@@ -411,6 +425,10 @@
         "重置",
         "复位",
         "reset"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "SlideReset"
       ]
     },
     {
@@ -422,7 +440,13 @@
       "keywords": [
         "清除",
         "格式",
-        "清除格式"
+        "清除格式",
+        "clear",
+        "formatting"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        ""
       ]
     },
     {
@@ -435,6 +459,10 @@
         "字符",
         "间距",
         "spacing"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "CharacterSpacingGallery"
       ]
     },
     {
@@ -447,6 +475,10 @@
         "大小写",
         "更改",
         "case"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "ChangeCaseGallery"
       ]
     },
     {
@@ -459,6 +491,10 @@
         "字体",
         "颜色",
         "fontcolor"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "FontColorPicker"
       ]
     },
     {
@@ -471,6 +507,10 @@
         "文字",
         "阴影",
         "shadow"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        ""
       ]
     },
     {
@@ -483,6 +523,10 @@
         "项目符号",
         "列表",
         "bullets"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "BulletsGallery"
       ]
     },
     {
@@ -495,6 +539,10 @@
         "编号",
         "列表",
         "numbering"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "NumberingGallery"
       ]
     },
     {
@@ -506,6 +554,10 @@
       "keywords": [
         "行距",
         "spacing"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "LineSpacingGalleryPowerPoint"
       ]
     },
     {
@@ -517,7 +569,13 @@
       "keywords": [
         "文字",
         "方向",
-        "竖排"
+        "竖排",
+        "text",
+        "direction"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "TextDirectionGallery"
       ]
     },
     {
@@ -529,7 +587,13 @@
       "keywords": [
         "对齐",
         "文本",
-        "锚点"
+        "锚点",
+        "align",
+        "text"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "TextAlignGallery"
       ]
     },
     {
@@ -542,6 +606,10 @@
         "smartart",
         "转换",
         "图形"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "ConvertToSmartArt"
       ]
     },
     {
@@ -554,6 +622,10 @@
         "形状",
         "插入形状",
         "shapes"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        ""
       ]
     },
     {
@@ -565,7 +637,12 @@
       "keywords": [
         "排列",
         "层级",
-        "对齐对象"
+        "对齐对象",
+        "arrange"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "ObjectsArrangeMenu"
       ]
     },
     {
@@ -579,6 +656,11 @@
         "选择窗格",
         "对象管理",
         "pane"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "SelectMenu",
+        ""
       ]
     },
     {
@@ -591,7 +673,14 @@
       "keywords": [
         "替换字体",
         "字体替换",
-        "批量替换"
+        "批量替换",
+        "replace",
+        "fonts"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "",
+        ""
       ]
     },
     {
@@ -603,6 +692,10 @@
       "keywords": [
         "格式刷",
         "painter"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "FormatPainter"
       ]
     },
     {
@@ -615,6 +708,10 @@
         "形状",
         "填充",
         "fill"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "ShapeFillColorPicker"
       ]
     },
     {
@@ -627,6 +724,10 @@
         "形状",
         "轮廓",
         "outline"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "OutlineColorPicker"
       ]
     },
     {
@@ -639,6 +740,10 @@
         "形状",
         "效果",
         "effects"
+      ],
+      "tabid": "TabHome",
+      "ids": [
+        "ShapeEffectsMenu"
       ]
     },
     {
@@ -650,6 +755,10 @@
       "keywords": [
         "图片",
         "picture"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "FlyoutAnchorInsertPictures"
       ]
     },
     {
@@ -661,6 +770,10 @@
       "keywords": [
         "形状",
         "shapes"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "ShapesInsertGallery"
       ]
     },
     {
@@ -672,6 +785,10 @@
       "keywords": [
         "smartart",
         "图形"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        ""
       ]
     },
     {
@@ -683,6 +800,10 @@
       "keywords": [
         "图表",
         "chart"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        ""
       ]
     },
     {
@@ -695,6 +816,10 @@
         "截图",
         "屏幕截图",
         "screenshot"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "ScreenshotInsertGallery"
       ]
     },
     {
@@ -706,6 +831,10 @@
       "keywords": [
         "相册",
         "album"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        ""
       ]
     },
     {
@@ -718,6 +847,10 @@
         "视频",
         "movie",
         "video"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "MovieInsert02"
       ]
     },
     {
@@ -730,6 +863,10 @@
         "音频",
         "声音",
         "audio"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "SoundInsertMenu02"
       ]
     },
     {
@@ -742,6 +879,10 @@
         "录屏",
         "屏幕录制",
         "record"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        ""
       ]
     },
     {
@@ -753,6 +894,10 @@
       "keywords": [
         "文本框",
         "textbox"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        ""
       ]
     },
     {
@@ -764,6 +909,10 @@
       "keywords": [
         "艺术字",
         "wordart"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "WordArtInsertGallery"
       ]
     },
     {
@@ -775,7 +924,13 @@
       "keywords": [
         "页眉",
         "页脚",
-        "页码设置"
+        "页码设置",
+        "header",
+        "footer"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        ""
       ]
     },
     {
@@ -788,6 +943,10 @@
         "编号",
         "页码",
         "slidenumber"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        "NumberInsert"
       ]
     },
     {
@@ -800,6 +959,10 @@
         "日期",
         "时间",
         "datetime"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        ""
       ]
     },
     {
@@ -812,6 +975,10 @@
         "对象",
         "嵌入",
         "object"
+      ],
+      "tabid": "TabInsert",
+      "ids": [
+        ""
       ]
     },
     {
@@ -823,6 +990,10 @@
       "keywords": [
         "主题",
         "theme"
+      ],
+      "tabid": "TabDesign",
+      "ids": [
+        ""
       ]
     },
     {
@@ -835,7 +1006,13 @@
         "幻灯片",
         "大小",
         "比例",
-        "16比9"
+        "16比9",
+        "slide",
+        "size"
+      ],
+      "tabid": "TabDesign",
+      "ids": [
+        "PowerPointPageSetup"
       ]
     },
     {
@@ -848,6 +1025,10 @@
         "背景",
         "设置背景",
         "background"
+      ],
+      "tabid": "TabDesign",
+      "ids": [
+        ""
       ]
     },
     {
@@ -860,6 +1041,10 @@
         "切换",
         "淡入淡出",
         "fade"
+      ],
+      "tabid": "TabTransitions",
+      "ids": [
+        ""
       ]
     },
     {
@@ -872,6 +1057,10 @@
         "切换",
         "推入",
         "push"
+      ],
+      "tabid": "TabTransitions",
+      "ids": [
+        ""
       ]
     },
     {
@@ -884,6 +1073,10 @@
         "切换",
         "擦除",
         "wipe"
+      ],
+      "tabid": "TabTransitions",
+      "ids": [
+        ""
       ]
     },
     {
@@ -895,7 +1088,13 @@
       "keywords": [
         "切换",
         "效果",
-        "选项"
+        "选项",
+        "effect",
+        "options"
+      ],
+      "tabid": "TabTransitions",
+      "ids": [
+        "AnimationTransitionVariantGallery"
       ]
     },
     {
@@ -908,6 +1107,10 @@
         "全部应用",
         "应用到全部",
         "applyall"
+      ],
+      "tabid": "TabTransitions",
+      "ids": [
+        ""
       ]
     },
     {
@@ -920,6 +1123,10 @@
         "添加",
         "动画",
         "addanimation"
+      ],
+      "tabid": "TabAnimations",
+      "ids": [
+        "AnimationAddGallery"
       ]
     },
     {
@@ -932,6 +1139,10 @@
         "动画",
         "窗格",
         "animationpane"
+      ],
+      "tabid": "TabAnimations",
+      "ids": [
+        "AnimationCustom"
       ]
     },
     {
@@ -943,7 +1154,14 @@
       "keywords": [
         "动画",
         "效果",
-        "选项"
+        "选项",
+        "animation",
+        "effect",
+        "options"
+      ],
+      "tabid": "TabAnimations",
+      "ids": [
+        "EffectOptionsMenu"
       ]
     },
     {
@@ -955,6 +1173,10 @@
       "keywords": [
         "动画刷",
         "painter"
+      ],
+      "tabid": "TabAnimations",
+      "ids": [
+        "AnimationPainter"
       ]
     },
     {
@@ -967,6 +1189,10 @@
         "触发",
         "触发器",
         "trigger"
+      ],
+      "tabid": "TabAnimations",
+      "ids": [
+        "AnimationTriggerAddMenu"
       ]
     },
     {
@@ -979,6 +1205,10 @@
         "隐藏",
         "幻灯片",
         "hideslide"
+      ],
+      "tabid": "TabSlideShow",
+      "ids": [
+        "HideSlide"
       ]
     },
     {
@@ -991,6 +1221,10 @@
         "自定义",
         "放映",
         "customshow"
+      ],
+      "tabid": "TabSlideShow",
+      "ids": [
+        "SlideShowCustomMenu"
       ]
     },
     {
@@ -1003,6 +1237,10 @@
         "设置",
         "放映",
         "setup"
+      ],
+      "tabid": "TabSlideShow",
+      "ids": [
+        ""
       ]
     },
     {
@@ -1015,6 +1253,10 @@
         "排练",
         "计时",
         "rehearse"
+      ],
+      "tabid": "TabSlideShow",
+      "ids": [
+        "SlideShowRehearseTimings"
       ]
     },
     {
@@ -1027,6 +1269,10 @@
         "录制",
         "演示",
         "record"
+      ],
+      "tabid": "TabSlideShow",
+      "ids": [
+        ""
       ]
     },
     {
@@ -1039,6 +1285,10 @@
         "演示者",
         "视图",
         "presenter"
+      ],
+      "tabid": "TabSlideShow",
+      "ids": [
+        ""
       ]
     },
     {
@@ -1051,6 +1301,10 @@
         "批注",
         "注释",
         "comment"
+      ],
+      "tabid": "TabReview",
+      "ids": [
+        "ReviewNewComment"
       ]
     },
     {
@@ -1063,6 +1317,10 @@
         "显示",
         "批注",
         "comment"
+      ],
+      "tabid": "TabReview",
+      "ids": [
+        "CommentsPane"
       ]
     },
     {
@@ -1074,6 +1332,10 @@
       "keywords": [
         "翻译",
         "translate"
+      ],
+      "tabid": "TabReview",
+      "ids": [
+        "Translator"
       ]
     },
     {
@@ -1085,6 +1347,10 @@
       "keywords": [
         "比较",
         "compare"
+      ],
+      "tabid": "TabReview",
+      "ids": [
+        ""
       ]
     },
     {
@@ -1097,6 +1363,10 @@
         "浏览",
         "缩略",
         "sorter"
+      ],
+      "tabid": "TabView",
+      "ids": [
+        "ViewSlideSorterView"
       ]
     },
     {
@@ -1109,6 +1379,10 @@
         "大纲",
         "视图",
         "outline"
+      ],
+      "tabid": "TabView",
+      "ids": [
+        "ViewOutlineViewPowerPoint"
       ]
     },
     {
@@ -1120,6 +1394,10 @@
       "keywords": [
         "备注",
         "notes"
+      ],
+      "tabid": "TabView",
+      "ids": [
+        "ViewNotesPageView"
       ]
     },
     {
@@ -1132,6 +1410,10 @@
         "阅读",
         "视图",
         "reading"
+      ],
+      "tabid": "TabView",
+      "ids": [
+        "ViewSlideShowReadingView"
       ]
     },
     {
@@ -1144,6 +1426,10 @@
         "母版",
         "master",
         "模板"
+      ],
+      "tabid": "TabView",
+      "ids": [
+        "ViewSlideMasterView"
       ]
     },
     {
@@ -1156,6 +1442,10 @@
         "讲义",
         "母版",
         "handout"
+      ],
+      "tabid": "TabView",
+      "ids": [
+        "ViewHandoutMasterView"
       ]
     },
     {
@@ -1168,6 +1458,10 @@
         "备注",
         "母版",
         "notesmaster"
+      ],
+      "tabid": "TabView",
+      "ids": [
+        "ViewNotesMasterView"
       ]
     },
     {
@@ -1180,6 +1474,10 @@
         "缩放",
         "比例",
         "zoom"
+      ],
+      "tabid": "TabView",
+      "ids": [
+        ""
       ]
     },
     {
@@ -1192,6 +1490,10 @@
         "新建",
         "窗口",
         "newwindow"
+      ],
+      "tabid": "TabView",
+      "ids": [
+        "WindowNew"
       ]
     }
   ]
