@@ -23,7 +23,8 @@
         "x",
         "轴"
       ],
-      "note": "先G再按X"
+      "note": "先G再按X",
+      "noteEn": "Press G, then X"
     },
     {
       "name": "移动-沿Y轴 (Move along Y)",
@@ -33,7 +34,8 @@
         "y",
         "轴"
       ],
-      "note": "先G再按Y"
+      "note": "先G再按Y",
+      "noteEn": "Press G, then Y"
     },
     {
       "name": "移动-沿Z轴 (Move along Z)",
@@ -43,7 +45,8 @@
         "z",
         "轴"
       ],
-      "note": "先G再按Z"
+      "note": "先G再按Z",
+      "noteEn": "Press G, then Z"
     },
     {
       "name": "旋转 (Rotate)",
@@ -90,7 +93,8 @@
         "克隆",
         "duplicate"
       ],
-      "note": "复制后随鼠标移动"
+      "note": "复制后随鼠标移动",
+      "noteEn": "Duplicates and follows the mouse"
     },
     {
       "name": "删除菜单 (Delete Menu)",
@@ -306,7 +310,8 @@
         "拉伸",
         "extrude"
       ],
-      "note": "编辑模式"
+      "note": "编辑模式",
+      "noteEn": "Edit Mode"
     },
     {
       "name": "内插面 (Inset Faces)",
@@ -316,7 +321,8 @@
         "插面",
         "inset"
       ],
-      "note": "编辑模式"
+      "note": "编辑模式",
+      "noteEn": "Edit Mode"
     },
     {
       "name": "填充 (Fill)",
@@ -326,7 +332,8 @@
         "补面",
         "fill"
       ],
-      "note": "编辑模式"
+      "note": "编辑模式",
+      "noteEn": "Edit Mode"
     },
     {
       "name": "切刀 (Knife)",
@@ -336,7 +343,8 @@
         "切割",
         "knife"
       ],
-      "note": "编辑模式"
+      "note": "编辑模式",
+      "noteEn": "Edit Mode"
     },
     {
       "name": "环切 (Loop Cut)",
@@ -346,7 +354,8 @@
         "加线",
         "loopcut"
       ],
-      "note": "编辑模式"
+      "note": "编辑模式",
+      "noteEn": "Edit Mode"
     },
     {
       "name": "合并 (Merge)",
@@ -355,7 +364,8 @@
         "合并",
         "merge"
       ],
-      "note": "编辑模式"
+      "note": "编辑模式",
+      "noteEn": "Edit Mode"
     },
     {
       "name": "分离 (Separate)",
@@ -364,7 +374,8 @@
         "分离",
         "separate"
       ],
-      "note": "编辑模式"
+      "note": "编辑模式",
+      "noteEn": "Edit Mode"
     },
     {
       "name": "设置父级 (Parent)",
@@ -374,7 +385,8 @@
         "父子",
         "parent"
       ],
-      "note": "物体模式"
+      "note": "物体模式",
+      "noteEn": "Object Mode"
     },
     {
       "name": "清除父级 (Clear Parent)",
@@ -384,7 +396,8 @@
         "父级",
         "clear"
       ],
-      "note": "物体模式"
+      "note": "物体模式",
+      "noteEn": "Object Mode"
     },
     {
       "name": "应用变换 (Apply Transform)",
@@ -394,7 +407,8 @@
         "变换",
         "apply"
       ],
-      "note": "物体模式"
+      "note": "物体模式",
+      "noteEn": "Object Mode"
     },
     {
       "name": "清空位置 (Clear Location)",
@@ -453,7 +467,8 @@
         "显示方式",
         "shading"
       ],
-      "note": "打开着色饼菜单"
+      "note": "打开着色饼菜单",
+      "noteEn": "Opens the shading pie menu"
     },
     {
       "name": "线框/实体切换 (Toggle Wireframe)",
@@ -490,7 +505,8 @@
         "移动到",
         "collection"
       ],
-      "note": "物体模式"
+      "note": "物体模式",
+      "noteEn": "Object Mode"
     },
     {
       "name": "侧边栏开关 (Toggle Sidebar/N-panel)",

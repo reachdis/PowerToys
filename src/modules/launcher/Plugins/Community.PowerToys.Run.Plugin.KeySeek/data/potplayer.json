@@ -152,7 +152,8 @@
         "位置",
         "percent"
       ],
-      "note": "按数字键跳到对应百分比,此为跳到50%"
+      "note": "按数字键跳到对应百分比,此为跳到50%",
+      "noteEn": "Number keys jump to that percentage; this one jumps to 50%"
     },
     {
       "name": "切换音轨 (Audio Track)",

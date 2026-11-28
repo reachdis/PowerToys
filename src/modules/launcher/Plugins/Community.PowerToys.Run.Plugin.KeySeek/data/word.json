@@ -424,7 +424,8 @@
         "级别",
         "promote"
       ],
-      "note": "大纲/标题段落"
+      "note": "大纲/标题段落",
+      "noteEn": "Outline/heading paragraphs"
     },
     {
       "name": "降低标题级别 (Demote)",
@@ -435,7 +436,8 @@
         "级别",
         "demote"
       ],
-      "note": "大纲/标题段落"
+      "note": "大纲/标题段落",
+      "noteEn": "Outline/heading paragraphs"
     },
     {
       "name": "项目符号列表 (Bullet List)",
@@ -468,6 +470,10 @@
       "tabid": "TabHome",
       "ids": [
         ""
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Phonetic Guide"
       ]
     },
     {
@@ -486,6 +492,10 @@
       "tabid": "TabHome",
       "ids": [
         "CharacterBorder"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Character Border"
       ]
     },
     {
@@ -500,6 +510,10 @@
       ],
       "tabid": "TabHome",
       "ids": [
+        "Strikethrough"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
         "Strikethrough"
       ]
     },
@@ -517,6 +531,10 @@
       "tabid": "TabHome",
       "ids": [
         ""
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Text Effects"
       ]
     },
     {
@@ -533,6 +551,10 @@
       "tabid": "TabHome",
       "ids": [
         ""
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Text Highlight Color"
       ]
     },
     {
@@ -549,6 +571,10 @@
       "tabid": "TabHome",
       "ids": [
         "FontColorPicker"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Font Color"
       ]
     },
     {
@@ -565,6 +591,10 @@
       "tabid": "TabHome",
       "ids": [
         "ChangeCaseGallery"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Change Case"
       ]
     },
     {
@@ -583,6 +613,10 @@
       "tabid": "TabHome",
       "ids": [
         ""
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Enclosed Characters"
       ]
     },
     {
@@ -599,6 +633,10 @@
       "tabid": "TabHome",
       "ids": [
         "MultilevelListGallery"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Multilevel List"
       ]
     },
     {
@@ -614,6 +652,10 @@
       "tabid": "TabHome",
       "ids": [
         ""
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Line Spacing"
       ]
     },
     {
@@ -632,6 +674,10 @@
       "tabid": "TabHome",
       "ids": [
         "AsianLayoutMenu"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Asian Typography"
       ]
     },
     {
@@ -648,6 +694,10 @@
       "tabid": "TabHome",
       "ids": [
         "ShadingColorPicker"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Shading"
       ]
     },
     {
@@ -663,6 +713,10 @@
       "tabid": "TabHome",
       "ids": [
         "BordersSelectionGallery"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Borders"
       ]
     },
     {
@@ -681,6 +735,11 @@
       "ids": [
         "SelectMenu",
         ""
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Select",
+        "Selection Pane"
       ]
     },
     {
@@ -696,6 +755,10 @@
       "tabid": "TabHome",
       "ids": [
         "FormatPainter"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Format Painter"
       ]
     },
     {
@@ -712,6 +775,11 @@
       "tabid": "TabHome",
       "ids": [
         ""
+      ],
+      "noteEn": "Styles dropdown",
+      "tabEn": "Home",
+      "pathEn": [
+        "Others"
       ]
     },
     {
@@ -727,6 +795,10 @@
       "tabid": "TabInsert",
       "ids": [
         "CoverPageInsertGallery"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Cover Page"
       ]
     },
     {
@@ -743,6 +815,10 @@
       "tabid": "TabInsert",
       "ids": [
         "BlankPageInsert"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Blank Page"
       ]
     },
     {
@@ -758,6 +834,10 @@
       "tabid": "TabInsert",
       "ids": [
         "TableInsertGallery"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Table"
       ]
     },
     {
@@ -773,6 +853,10 @@
       "tabid": "TabInsert",
       "ids": [
         "FlyoutAnchorInsertPictures"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Pictures"
       ]
     },
     {
@@ -788,6 +872,10 @@
       "tabid": "TabInsert",
       "ids": [
         "ShapesInsertGallery"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Shapes"
       ]
     },
     {
@@ -803,6 +891,10 @@
       "tabid": "TabInsert",
       "ids": [
         "IconInsertFromFile"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Icons"
       ]
     },
     {
@@ -818,6 +910,10 @@
       "tabid": "TabInsert",
       "ids": [
         ""
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "SmartArt"
       ]
     },
     {
@@ -833,6 +929,10 @@
       "tabid": "TabInsert",
       "ids": [
         ""
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Chart"
       ]
     },
     {
@@ -849,6 +949,10 @@
       "tabid": "TabInsert",
       "ids": [
         "ScreenshotInsertGallery"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Screenshot"
       ]
     },
     {
@@ -864,6 +968,10 @@
       "tabid": "TabInsert",
       "ids": [
         ""
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Video"
       ]
     },
     {
@@ -880,6 +988,10 @@
       "tabid": "TabInsert",
       "ids": [
         ""
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Audio"
       ]
     },
     {
@@ -896,6 +1008,10 @@
       "tabid": "TabInsert",
       "ids": [
         ""
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Screen Recording"
       ]
     },
     {
@@ -911,6 +1027,10 @@
       "tabid": "TabInsert",
       "ids": [
         "HeaderInsertGallery"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Header"
       ]
     },
     {
@@ -926,6 +1046,10 @@
       "tabid": "TabInsert",
       "ids": [
         "FooterInsertGallery"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Footer"
       ]
     },
     {
@@ -941,6 +1065,10 @@
       "tabid": "TabInsert",
       "ids": [
         "HeaderFooterPageNumberInsert"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Page Number"
       ]
     },
     {
@@ -956,6 +1084,10 @@
       "tabid": "TabInsert",
       "ids": [
         "TextBoxInsertGallery"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Text Box"
       ]
     },
     {
@@ -971,6 +1103,10 @@
       "tabid": "TabInsert",
       "ids": [
         "WordArtInsertGallery"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "WordArt"
       ]
     },
     {
@@ -987,6 +1123,10 @@
       "tabid": "TabInsert",
       "ids": [
         "DropCapInsertGallery"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Drop Cap"
       ]
     },
     {
@@ -1002,6 +1142,10 @@
       "tabid": "TabInsert",
       "ids": [
         "SignatureLineInsert"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Signature Line"
       ]
     },
     {
@@ -1018,6 +1162,10 @@
       "tabid": "TabInsert",
       "ids": [
         ""
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Date & Time"
       ]
     },
     {
@@ -1034,6 +1182,10 @@
       "tabid": "TabInsert",
       "ids": [
         ""
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Object"
       ]
     },
     {
@@ -1050,6 +1202,10 @@
       "tabid": "TabInsert",
       "ids": [
         "SymbolInsertGallery"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Symbol"
       ]
     },
     {
@@ -1065,6 +1221,10 @@
       "tabid": "TabInsert",
       "ids": [
         ""
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Numbering"
       ]
     },
     {
@@ -1080,6 +1240,10 @@
       "tabid": "TabWordDesign",
       "ids": [
         "WatermarkGallery"
+      ],
+      "tabEn": "Design",
+      "pathEn": [
+        "Watermark"
       ]
     },
     {
@@ -1098,6 +1262,10 @@
       "tabid": "TabWordDesign",
       "ids": [
         "PageColorPicker"
+      ],
+      "tabEn": "Design",
+      "pathEn": [
+        "Page Color"
       ]
     },
     {
@@ -1114,6 +1282,10 @@
       "tabid": "TabWordDesign",
       "ids": [
         ""
+      ],
+      "tabEn": "Design",
+      "pathEn": [
+        "Page Borders"
       ]
     },
     {
@@ -1129,6 +1301,10 @@
       "tabid": "TabWordDesign",
       "ids": [
         "ThemesGallery"
+      ],
+      "tabEn": "Design",
+      "pathEn": [
+        "Themes"
       ]
     },
     {
@@ -1145,6 +1321,10 @@
       "tabid": "TabPageLayoutWord",
       "ids": [
         "PageMarginsGallery"
+      ],
+      "tabEn": "Layout",
+      "pathEn": [
+        "Margins"
       ]
     },
     {
@@ -1163,6 +1343,10 @@
       "tabid": "TabPageLayoutWord",
       "ids": [
         "PageOrientationGallery"
+      ],
+      "tabEn": "Layout",
+      "pathEn": [
+        "Orientation"
       ]
     },
     {
@@ -1180,6 +1364,10 @@
       "tabid": "TabPageLayoutWord",
       "ids": [
         "PageSizeGallery"
+      ],
+      "tabEn": "Layout",
+      "pathEn": [
+        "Paper Size"
       ]
     },
     {
@@ -1196,6 +1384,10 @@
       "tabid": "TabPageLayoutWord",
       "ids": [
         ""
+      ],
+      "tabEn": "Layout",
+      "pathEn": [
+        "Columns"
       ]
     },
     {
@@ -1213,6 +1405,10 @@
       "tabid": "TabPageLayoutWord",
       "ids": [
         "BreaksGallery"
+      ],
+      "tabEn": "Layout",
+      "pathEn": [
+        "Breaks"
       ]
     },
     {
@@ -1231,6 +1427,10 @@
       "tabid": "TabPageLayoutWord",
       "ids": [
         "TextDirectionGalleryWord"
+      ],
+      "tabEn": "Layout",
+      "pathEn": [
+        "Text Direction"
       ]
     },
     {
@@ -1246,6 +1446,10 @@
       "tabid": "TabReferences",
       "ids": [
         "TableOfContentsGallery"
+      ],
+      "tabEn": "References",
+      "pathEn": [
+        "Table of Contents"
       ]
     },
     {
@@ -1262,6 +1466,10 @@
       "tabid": "TabReferences",
       "ids": [
         "TableOfContentsAddTextGallery"
+      ],
+      "tabEn": "References",
+      "pathEn": [
+        "Add Text"
       ]
     },
     {
@@ -1278,6 +1486,10 @@
       "tabid": "TabReferences",
       "ids": [
         ""
+      ],
+      "tabEn": "References",
+      "pathEn": [
+        "Update Table"
       ]
     },
     {
@@ -1293,6 +1505,10 @@
       "tabid": "TabReferences",
       "ids": [
         ""
+      ],
+      "tabEn": "References",
+      "pathEn": [
+        "Captions"
       ]
     },
     {
@@ -1309,6 +1525,10 @@
       "tabid": "TabReferences",
       "ids": [
         ""
+      ],
+      "tabEn": "References",
+      "pathEn": [
+        "Cross-reference"
       ]
     },
     {
@@ -1324,6 +1544,10 @@
       "tabid": "TabReferences",
       "ids": [
         ""
+      ],
+      "tabEn": "References",
+      "pathEn": [
+        "Insert Index"
       ]
     },
     {
@@ -1339,6 +1563,10 @@
       "tabid": "TabInsert",
       "ids": [
         ""
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Bookmark"
       ]
     },
     {
@@ -1354,6 +1582,10 @@
       "tabid": "TabMailings",
       "ids": [
         ""
+      ],
+      "tabEn": "Mailings",
+      "pathEn": [
+        "Envelopes"
       ]
     },
     {
@@ -1369,6 +1601,10 @@
       "tabid": "TabMailings",
       "ids": [
         ""
+      ],
+      "tabEn": "Mailings",
+      "pathEn": [
+        "Labels"
       ]
     },
     {
@@ -1385,6 +1621,10 @@
       "tabid": "TabMailings",
       "ids": [
         "MailMergeStartMailMergeMenu"
+      ],
+      "tabEn": "Mailings",
+      "pathEn": [
+        "Start Mail Merge"
       ]
     },
     {
@@ -1401,6 +1641,10 @@
       "tabid": "TabMailings",
       "ids": [
         "MailMergeSelectRecipients"
+      ],
+      "tabEn": "Mailings",
+      "pathEn": [
+        "Select Recipients"
       ]
     },
     {
@@ -1417,6 +1661,10 @@
       "tabid": "TabMailings",
       "ids": [
         "MailMergeMergeFieldInsert"
+      ],
+      "tabEn": "Mailings",
+      "pathEn": [
+        "Insert Merge Field"
       ]
     },
     {
@@ -1433,6 +1681,10 @@
       "tabid": "TabMailings",
       "ids": [
         "MailMergeResultsPreview"
+      ],
+      "tabEn": "Mailings",
+      "pathEn": [
+        "Preview Results"
       ]
     },
     {
@@ -1450,6 +1702,10 @@
       "tabid": "TabMailings",
       "ids": [
         "MailMergeFinishAndMergeMenu"
+      ],
+      "tabEn": "Mailings",
+      "pathEn": [
+        "Finish & Merge"
       ]
     },
     {
@@ -1468,6 +1724,10 @@
       "tabid": "TabReviewWord",
       "ids": [
         "WordCount"
+      ],
+      "tabEn": "Review",
+      "pathEn": [
+        "Word Count"
       ]
     },
     {
@@ -1484,6 +1744,10 @@
       "tabid": "TabReviewWord",
       "ids": [
         "ReviewNewComment"
+      ],
+      "tabEn": "Review",
+      "pathEn": [
+        "New Comment"
       ]
     },
     {
@@ -1500,6 +1764,10 @@
       "tabid": "TabReviewWord",
       "ids": [
         "ShowCommentGutter"
+      ],
+      "tabEn": "Review",
+      "pathEn": [
+        "Show Comments"
       ]
     },
     {
@@ -1517,6 +1785,11 @@
       "tabid": "TabReviewWord",
       "ids": [
         "ReviewDeleteComment"
+      ],
+      "noteEn": "Delete dropdown",
+      "tabEn": "Review",
+      "pathEn": [
+        "Delete"
       ]
     },
     {
@@ -1533,6 +1806,10 @@
       "tabid": "TabReviewWord",
       "ids": [
         "ReviewPreviousCommentWord"
+      ],
+      "tabEn": "Review",
+      "pathEn": [
+        "Previous"
       ]
     },
     {
@@ -1549,6 +1826,10 @@
       "tabid": "TabReviewWord",
       "ids": [
         "ReviewNextCommentWord"
+      ],
+      "tabEn": "Review",
+      "pathEn": [
+        "Next"
       ]
     },
     {
@@ -1566,6 +1847,10 @@
       "tabid": "TabReviewWord",
       "ids": [
         "ReviewRestrictFormatting"
+      ],
+      "tabEn": "Review",
+      "pathEn": [
+        "Restrict Editing"
       ]
     },
     {
@@ -1582,6 +1867,10 @@
       "tabid": "TabReviewWord",
       "ids": [
         "ReviewCompareMenu"
+      ],
+      "tabEn": "Review",
+      "pathEn": [
+        "Compare"
       ]
     },
     {
@@ -1597,6 +1886,10 @@
       "tabid": "TabReviewWord",
       "ids": [
         "TranslateMenu"
+      ],
+      "tabEn": "Review",
+      "pathEn": [
+        "Translate"
       ]
     },
     {
@@ -1614,6 +1907,10 @@
       "tabid": "TabView",
       "ids": [
         "NavigationPaneShowHide"
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "Navigation Pane"
       ]
     },
     {
@@ -1629,6 +1926,10 @@
       "tabid": "TabView",
       "ids": [
         "ViewRulerWord"
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "Ruler"
       ]
     },
     {
@@ -1644,6 +1945,10 @@
       "tabid": "TabView",
       "ids": [
         "ViewGridlinesWord"
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "Gridlines"
       ]
     },
     {
@@ -1660,6 +1965,10 @@
       "tabid": "TabView",
       "ids": [
         ""
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "Zoom"
       ]
     },
     {
@@ -1678,6 +1987,10 @@
       "tabid": "TabView",
       "ids": [
         "ZoomCurrent100"
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "100%"
       ]
     },
     {
@@ -1693,6 +2006,10 @@
       "tabid": "TabView",
       "ids": [
         "ZoomTwoPages"
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "Multiple Pages"
       ]
     },
     {
@@ -1718,6 +2035,10 @@
       "tabid": "TabView",
       "ids": [
         "WindowSideBySide"
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "View Side by Side"
       ]
     },
     {
@@ -1734,6 +2055,10 @@
       "tabid": "TabView",
       "ids": [
         "ViewFullScreenReadingView"
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "Read Mode"
       ]
     }
   ]

@@ -24,7 +24,8 @@
         "endtask",
         "强制结束"
       ],
-      "note": "先在进程列表选中"
+      "note": "先在进程列表选中",
+      "noteEn": "Select a process in the list first"
     },
     {
       "name": "切换窗格 (Switch Pane)",
@@ -46,5 +47,6 @@
         "tabs"
       ]
     }
-  ]
+  ],
+  "displayNameEn": "Task Manager"
 }

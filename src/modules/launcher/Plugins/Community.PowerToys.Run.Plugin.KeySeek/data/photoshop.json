@@ -470,7 +470,12 @@
         "align",
         "layers"
       ],
-      "note": "菜单触发"
+      "note": "菜单触发",
+      "noteEn": "Triggered via menu",
+      "pathEn": [
+        "Edit",
+        "Auto-Align Layers"
+      ]
     },
     {
       "name": "转换为智能对象 (Convert to Smart Object)",
@@ -485,7 +490,13 @@
         "转换",
         "smartobject"
       ],
-      "note": "菜单触发"
+      "note": "菜单触发",
+      "noteEn": "Triggered via menu",
+      "pathEn": [
+        "Layers",
+        "Smart Object",
+        "Convert to Smart Object"
+      ]
     },
     {
       "name": "清除参考线 (Clear Guides)",
@@ -499,7 +510,12 @@
         "参考线",
         "clearguides"
       ],
-      "note": "菜单触发"
+      "note": "菜单触发",
+      "noteEn": "Triggered via menu",
+      "pathEn": [
+        "View",
+        "Clear Guides"
+      ]
     }
   ]
 }

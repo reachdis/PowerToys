@@ -90,7 +90,8 @@
         "锁定",
         "reference"
       ],
-      "note": "编辑公式时"
+      "note": "编辑公式时",
+      "noteEn": "While editing a formula"
     },
     {
       "name": "查找 (Find)",
@@ -420,6 +421,10 @@
       "tabid": "TabHome",
       "ids": [
         "AlignTopExcel"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Top Align"
       ]
     },
     {
@@ -436,6 +441,10 @@
       "tabid": "TabHome",
       "ids": [
         "AlignMiddleExcel"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Middle Align"
       ]
     },
     {
@@ -452,6 +461,10 @@
       "tabid": "TabHome",
       "ids": [
         "AlignBottomExcel"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Bottom Align"
       ]
     },
     {
@@ -469,6 +482,10 @@
       "tabid": "TabHome",
       "ids": [
         "OrientationMenu"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Orientation"
       ]
     },
     {
@@ -485,6 +502,10 @@
       "tabid": "TabHome",
       "ids": [
         "WrapText"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Wrap Text"
       ]
     },
     {
@@ -501,6 +522,10 @@
       "tabid": "TabHome",
       "ids": [
         "MergeCenter"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Merge & Center"
       ]
     },
     {
@@ -520,6 +545,12 @@
       "ids": [
         "MergeCenter",
         ""
+      ],
+      "noteEn": "Merge & Center dropdown",
+      "tabEn": "Home",
+      "pathEn": [
+        "Merge & Center",
+        "Merge Across"
       ]
     },
     {
@@ -539,6 +570,12 @@
       "ids": [
         "MergeCenter",
         ""
+      ],
+      "noteEn": "Merge & Center dropdown",
+      "tabEn": "Home",
+      "pathEn": [
+        "Merge & Center",
+        "Unmerge Cells"
       ]
     },
     {
@@ -554,6 +591,10 @@
       "tabid": "TabHome",
       "ids": [
         ""
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Borders"
       ]
     },
     {
@@ -570,6 +611,10 @@
       "tabid": "TabHome",
       "ids": [
         "CellFillColorPicker"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Fill Color"
       ]
     },
     {
@@ -586,6 +631,10 @@
       "tabid": "TabHome",
       "ids": [
         "FontColorPicker"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Font Color"
       ]
     },
     {
@@ -602,6 +651,10 @@
       "tabid": "TabHome",
       "ids": [
         "DecimalsIncrease"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Increase Decimal"
       ]
     },
     {
@@ -618,6 +671,10 @@
       "tabid": "TabHome",
       "ids": [
         "DecimalsDecrease"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Decrease Decimal"
       ]
     },
     {
@@ -634,6 +691,10 @@
       "tabid": "TabHome",
       "ids": [
         "ConditionalFormattingMenu"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Conditional Formatting"
       ]
     },
     {
@@ -653,6 +714,10 @@
       "tabid": "TabHome",
       "ids": [
         "FormatAsTableGallery"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Format as Table"
       ]
     },
     {
@@ -669,6 +734,10 @@
       "tabid": "TabHome",
       "ids": [
         ""
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Cell Styles"
       ]
     },
     {
@@ -686,6 +755,10 @@
       "tabid": "TabHome",
       "ids": [
         "FormatCellsMenu"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Format"
       ]
     },
     {
@@ -703,6 +776,10 @@
       "tabid": "TabHome",
       "ids": [
         "ClearMenu"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Clear"
       ]
     },
     {
@@ -719,6 +796,10 @@
       "tabid": "TabHome",
       "ids": [
         "SortFilterMenu"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Sort & Filter"
       ]
     },
     {
@@ -737,6 +818,10 @@
       "tabid": "TabHome",
       "ids": [
         "SelectMenuExcel"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Find & Select"
       ]
     },
     {
@@ -756,6 +841,11 @@
       "ids": [
         "SelectMenuExcel",
         ""
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Find & Select",
+        "Go To Special"
       ]
     },
     {
@@ -771,6 +861,10 @@
       "tabid": "TabHome",
       "ids": [
         "FormatPainter"
+      ],
+      "tabEn": "Home",
+      "pathEn": [
+        "Format Painter"
       ]
     },
     {
@@ -789,6 +883,12 @@
       "ids": [
         "FormatCellsMenu",
         ""
+      ],
+      "noteEn": "Number Format dropdown",
+      "tabEn": "Home",
+      "pathEn": [
+        "Format",
+        "Row Height"
       ]
     },
     {
@@ -807,6 +907,12 @@
       "ids": [
         "FormatCellsMenu",
         ""
+      ],
+      "noteEn": "Number Format dropdown",
+      "tabEn": "Home",
+      "pathEn": [
+        "Format",
+        "Column Width"
       ]
     },
     {
@@ -826,6 +932,12 @@
       "ids": [
         "FormatCellsMenu",
         ""
+      ],
+      "noteEn": "Number Format dropdown",
+      "tabEn": "Home",
+      "pathEn": [
+        "Format",
+        "AutoFit Row Height"
       ]
     },
     {
@@ -845,6 +957,12 @@
       "ids": [
         "FormatCellsMenu",
         ""
+      ],
+      "noteEn": "Number Format dropdown",
+      "tabEn": "Home",
+      "pathEn": [
+        "Format",
+        "AutoFit Column Width"
       ]
     },
     {
@@ -861,6 +979,10 @@
       "tabid": "TabInsert",
       "ids": [
         "InsertPivotTableDropdown"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "PivotTable"
       ]
     },
     {
@@ -876,6 +998,10 @@
       "tabid": "TabInsert",
       "ids": [
         "InsertPicturesInCellOverCellsMenu"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Pictures"
       ]
     },
     {
@@ -891,6 +1017,10 @@
       "tabid": "TabInsert",
       "ids": [
         "ShapesInsertGallery"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Shapes"
       ]
     },
     {
@@ -906,6 +1036,10 @@
       "tabid": "TabInsert",
       "ids": [
         "IconInsertFromFile"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Icons"
       ]
     },
     {
@@ -921,6 +1055,10 @@
       "tabid": "TabInsert",
       "ids": [
         ""
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "SmartArt"
       ]
     },
     {
@@ -936,6 +1074,10 @@
       "tabid": "TabInsert",
       "ids": [
         ""
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Chart"
       ]
     },
     {
@@ -951,6 +1093,10 @@
       "tabid": "TabInsert",
       "ids": [
         "ScreenshotInsertGallery"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Screenshot"
       ]
     },
     {
@@ -967,6 +1113,10 @@
       "tabid": "TabInsert",
       "ids": [
         ""
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Sparkline"
       ]
     },
     {
@@ -983,6 +1133,10 @@
       "tabid": "TabInsert",
       "ids": [
         ""
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Slicer"
       ]
     },
     {
@@ -998,6 +1152,10 @@
       "tabid": "TabInsert",
       "ids": [
         ""
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Text Box"
       ]
     },
     {
@@ -1013,6 +1171,10 @@
       "tabid": "TabInsert",
       "ids": [
         "WordArtInsertGallery"
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "WordArt"
       ]
     },
     {
@@ -1029,6 +1191,10 @@
       "tabid": "TabInsert",
       "ids": [
         ""
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Header & Footer"
       ]
     },
     {
@@ -1045,6 +1211,10 @@
       "tabid": "TabInsert",
       "ids": [
         ""
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Object"
       ]
     },
     {
@@ -1061,6 +1231,10 @@
       "tabid": "TabInsert",
       "ids": [
         ""
+      ],
+      "tabEn": "Insert",
+      "pathEn": [
+        "Symbol"
       ]
     },
     {
@@ -1077,6 +1251,10 @@
       "tabid": "TabPageLayoutExcel",
       "ids": [
         "PageMarginsGallery"
+      ],
+      "tabEn": "Page Layout",
+      "pathEn": [
+        "Margins"
       ]
     },
     {
@@ -1094,6 +1272,10 @@
       "tabid": "TabPageLayoutExcel",
       "ids": [
         "PageOrientationGallery"
+      ],
+      "tabEn": "Page Layout",
+      "pathEn": [
+        "Orientation"
       ]
     },
     {
@@ -1110,6 +1292,10 @@
       "tabid": "TabPageLayoutExcel",
       "ids": [
         "PageSizeGallery"
+      ],
+      "tabEn": "Page Layout",
+      "pathEn": [
+        "Paper Size"
       ]
     },
     {
@@ -1126,6 +1312,10 @@
       "tabid": "TabPageLayoutExcel",
       "ids": [
         "PrintAreaMenu"
+      ],
+      "tabEn": "Page Layout",
+      "pathEn": [
+        "Print Area"
       ]
     },
     {
@@ -1142,6 +1332,10 @@
       "tabid": "TabPageLayoutExcel",
       "ids": [
         "PageBreakMenu"
+      ],
+      "tabEn": "Page Layout",
+      "pathEn": [
+        "Breaks"
       ]
     },
     {
@@ -1159,6 +1353,10 @@
       "tabid": "TabPageLayoutExcel",
       "ids": [
         "PrintTitles"
+      ],
+      "tabEn": "Page Layout",
+      "pathEn": [
+        "Print Titles"
       ]
     },
     {
@@ -1175,6 +1373,10 @@
       "tabid": "TabPageLayoutExcel",
       "ids": [
         ""
+      ],
+      "tabEn": "Page Layout",
+      "pathEn": [
+        "Background"
       ]
     },
     {
@@ -1192,6 +1394,11 @@
       "tabid": "TabPageLayoutExcel",
       "ids": [
         "GridlinesLabel"
+      ],
+      "noteEn": "Sheet options",
+      "tabEn": "Page Layout",
+      "pathEn": [
+        "Gridlines"
       ]
     },
     {
@@ -1246,6 +1453,10 @@
       "tabid": "TabFormulas",
       "ids": [
         ""
+      ],
+      "tabEn": "Formulas",
+      "pathEn": [
+        "Define Name"
       ]
     },
     {
@@ -1264,6 +1475,10 @@
       "tabid": "TabFormulas",
       "ids": [
         "NameUseInFormula"
+      ],
+      "tabEn": "Formulas",
+      "pathEn": [
+        "Use in Formula"
       ]
     },
     {
@@ -1280,6 +1495,10 @@
       "tabid": "TabFormulas",
       "ids": [
         ""
+      ],
+      "tabEn": "Formulas",
+      "pathEn": [
+        "Error Checking"
       ]
     },
     {
@@ -1299,6 +1518,10 @@
       "tabid": "TabFormulas",
       "ids": [
         "CalculationOptionsMenu"
+      ],
+      "tabEn": "Formulas",
+      "pathEn": [
+        "Calculation Options"
       ]
     },
     {
@@ -1327,7 +1550,8 @@
         "分级",
         "group"
       ],
-      "note": "数据组合"
+      "note": "数据组合",
+      "noteEn": "Data grouping"
     },
     {
       "name": "取消组合 (Ungroup Data)",
@@ -1338,7 +1562,8 @@
         "分级",
         "ungroup"
       ],
-      "note": "数据组合"
+      "note": "数据组合",
+      "noteEn": "Data grouping"
     },
     {
       "name": "排序 (Sort)",
@@ -1353,6 +1578,10 @@
       "tabid": "TabData",
       "ids": [
         ""
+      ],
+      "tabEn": "Data",
+      "pathEn": [
+        "Sort"
       ]
     },
     {
@@ -1369,6 +1598,10 @@
       "tabid": "TabData",
       "ids": [
         ""
+      ],
+      "tabEn": "Data",
+      "pathEn": [
+        "Advanced"
       ]
     },
     {
@@ -1385,6 +1618,10 @@
       "tabid": "TabData",
       "ids": [
         ""
+      ],
+      "tabEn": "Data",
+      "pathEn": [
+        "Text to Columns"
       ]
     },
     {
@@ -1402,6 +1639,10 @@
       "tabid": "TabData",
       "ids": [
         ""
+      ],
+      "tabEn": "Data",
+      "pathEn": [
+        "Data Validation"
       ]
     },
     {
@@ -1419,6 +1660,10 @@
       "tabid": "TabData",
       "ids": [
         ""
+      ],
+      "tabEn": "Data",
+      "pathEn": [
+        "Consolidate"
       ]
     },
     {
@@ -1436,6 +1681,10 @@
       "tabid": "TabData",
       "ids": [
         "WhatIfAnalysisMenu"
+      ],
+      "tabEn": "Data",
+      "pathEn": [
+        "What-If Analysis"
       ]
     },
     {
@@ -1452,6 +1701,10 @@
       "tabid": "TabData",
       "ids": [
         "OutlineSubtotals"
+      ],
+      "tabEn": "Data",
+      "pathEn": [
+        "Subtotal"
       ]
     },
     {
@@ -1469,6 +1722,10 @@
       "tabid": "TabData",
       "ids": [
         "PowerQueryGetTransformDataMenuSubscription19"
+      ],
+      "tabEn": "Data",
+      "pathEn": [
+        "Get Data"
       ]
     },
     {
@@ -1485,6 +1742,10 @@
       "tabid": "TabReview",
       "ids": [
         "NewThreadedComment"
+      ],
+      "tabEn": "Review",
+      "pathEn": [
+        "New Comment"
       ]
     },
     {
@@ -1501,6 +1762,10 @@
       "tabid": "TabReview",
       "ids": [
         ""
+      ],
+      "tabEn": "Review",
+      "pathEn": [
+        "Protect Sheet"
       ]
     },
     {
@@ -1517,6 +1782,10 @@
       "tabid": "TabReview",
       "ids": [
         ""
+      ],
+      "tabEn": "Review",
+      "pathEn": [
+        "Protect Workbook"
       ]
     },
     {
@@ -1536,6 +1805,10 @@
       "tabid": "TabReview",
       "ids": [
         "ReviewAllowUsersToEditRangesCoauth"
+      ],
+      "tabEn": "Review",
+      "pathEn": [
+        "Allow Edit Ranges"
       ]
     },
     {
@@ -1552,6 +1825,10 @@
       "tabid": "TabReview",
       "ids": [
         ""
+      ],
+      "tabEn": "Review",
+      "pathEn": [
+        "Shared Workbook"
       ]
     },
     {
@@ -1568,6 +1845,10 @@
       "tabid": "TabView",
       "ids": [
         "ViewPageBreakPreviewView"
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "Page Break Preview"
       ]
     },
     {
@@ -1584,6 +1865,10 @@
       "tabid": "TabView",
       "ids": [
         ""
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "Custom Views"
       ]
     },
     {
@@ -1599,6 +1884,10 @@
       "tabid": "TabView",
       "ids": [
         "ViewSheetGridlines"
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "Gridlines"
       ]
     },
     {
@@ -1615,6 +1904,10 @@
       "tabid": "TabView",
       "ids": [
         "ViewFormulaBar"
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "Formula Bar"
       ]
     },
     {
@@ -1631,6 +1924,10 @@
       "tabid": "TabView",
       "ids": [
         "ViewSheetHeadings"
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "Headings"
       ]
     },
     {
@@ -1647,6 +1944,10 @@
       "tabid": "TabView",
       "ids": [
         ""
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "Zoom"
       ]
     },
     {
@@ -1665,6 +1966,10 @@
       "tabid": "TabView",
       "ids": [
         "ZoomToSelection"
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "Zoom to Selection"
       ]
     },
     {
@@ -1682,6 +1987,10 @@
       "tabid": "TabView",
       "ids": [
         "ViewFreezePanesGallery"
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "Freeze Panes"
       ]
     },
     {
@@ -1705,6 +2014,12 @@
       "ids": [
         "ViewFreezePanesGallery",
         ""
+      ],
+      "noteEn": "Freeze Panes dropdown",
+      "tabEn": "View",
+      "pathEn": [
+        "Freeze Panes",
+        "Freeze Top Row"
       ]
     },
     {
@@ -1728,6 +2043,12 @@
       "ids": [
         "ViewFreezePanesGallery",
         ""
+      ],
+      "noteEn": "Freeze Panes dropdown",
+      "tabEn": "View",
+      "pathEn": [
+        "Freeze Panes",
+        "Freeze First Column"
       ]
     },
     {
@@ -1744,6 +2065,10 @@
       "tabid": "TabView",
       "ids": [
         "WindowSplitToggle"
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "Split"
       ]
     },
     {
@@ -1762,6 +2087,10 @@
       "tabid": "TabView",
       "ids": [
         "WindowHide"
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "Hide"
       ]
     },
     {
@@ -1778,6 +2107,10 @@
       "tabid": "TabView",
       "ids": [
         ""
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "Unhide"
       ]
     },
     {
@@ -1794,6 +2127,10 @@
       "tabid": "TabView",
       "ids": [
         "ViewSideBySide"
+      ],
+      "tabEn": "View",
+      "pathEn": [
+        "View Side by Side"
       ]
     },
     {

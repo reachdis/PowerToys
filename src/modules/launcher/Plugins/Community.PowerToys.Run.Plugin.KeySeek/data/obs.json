@@ -41,7 +41,8 @@
         "移除",
         "delete"
       ],
-      "note": "会弹出确认对话框"
+      "note": "会弹出确认对话框",
+      "noteEn": "Shows a confirmation dialog"
     },
     {
       "name": "撤销 (Undo)",
@@ -76,7 +77,8 @@
         "铺满",
         "fit"
       ],
-      "note": "保持比例缩放到画布"
+      "note": "保持比例缩放到画布",
+      "noteEn": "Scales proportionally to the canvas"
     },
     {
       "name": "开始直播 (Start Streaming)",
@@ -91,7 +93,16 @@
         "开播",
         "streaming"
       ],
-      "note": "按钮随状态切换"
+      "note": "按钮随状态切换",
+      "noteEn": "Button toggles with state",
+      "pathEn": [
+        "Controls",
+        "Start Streaming"
+      ],
+      "ids": [
+        "OBSBasic.controlsDock",
+        "OBSBasic.controlsDock.OBSBasicControls.controlsFrame.streamButton"
+      ]
     },
     {
       "name": "停止直播 (Stop Streaming)",
@@ -107,6 +118,14 @@
         "直播",
         "推流",
         "stop"
+      ],
+      "pathEn": [
+        "Controls",
+        "Stop Streaming"
+      ],
+      "ids": [
+        "OBSBasic.controlsDock",
+        "OBSBasic.controlsDock.OBSBasicControls.controlsFrame.streamButton"
       ]
     },
     {
@@ -122,7 +141,16 @@
         "recording",
         "start"
       ],
-      "note": "按钮随状态切换"
+      "note": "按钮随状态切换",
+      "noteEn": "Button toggles with state",
+      "pathEn": [
+        "Controls",
+        "Start Recording"
+      ],
+      "ids": [
+        "OBSBasic.controlsDock",
+        "OBSBasic.controlsDock.OBSBasicControls.controlsFrame.recordButton"
+      ]
     },
     {
       "name": "停止录制 (Stop Recording)",
@@ -136,6 +164,14 @@
         "结束",
         "录制",
         "stop"
+      ],
+      "pathEn": [
+        "Controls",
+        "Stop Recording"
+      ],
+      "ids": [
+        "OBSBasic.controlsDock",
+        "OBSBasic.controlsDock.OBSBasicControls.controlsFrame.recordButton"
       ]
     },
     {
@@ -151,7 +187,16 @@
         "摄像头",
         "virtualcamera"
       ],
-      "note": "名称以界面为准"
+      "note": "名称以界面为准",
+      "noteEn": "Label follows the UI",
+      "pathEn": [
+        "Controls",
+        "Start Virtual Camera"
+      ],
+      "ids": [
+        "OBSBasic.controlsDock",
+        ""
+      ]
     },
     {
       "name": "停止虚拟摄像机 (Stop Virtual Camera)",
@@ -168,6 +213,14 @@
         "stop",
         "virtual",
         "camera"
+      ],
+      "pathEn": [
+        "Controls",
+        "Stop Virtual Camera"
+      ],
+      "ids": [
+        "OBSBasic.controlsDock",
+        ""
       ]
     },
     {
@@ -181,6 +234,14 @@
         "工作室",
         "双窗口",
         "studiomode"
+      ],
+      "pathEn": [
+        "Controls",
+        "Studio Mode"
+      ],
+      "ids": [
+        "OBSBasic.controlsDock",
+        "OBSBasic.controlsDock.OBSBasicControls.controlsFrame.modeSwitch"
       ]
     },
     {
@@ -194,6 +255,14 @@
         "设置",
         "首选项",
         "settings"
+      ],
+      "pathEn": [
+        "Controls",
+        "Settings"
+      ],
+      "ids": [
+        "OBSBasic.controlsDock",
+        ""
       ]
     },
     {
@@ -208,6 +277,10 @@
         "文件夹",
         "录像位置",
         "recordings"
+      ],
+      "pathEn": [
+        "File",
+        "Show Recordings"
       ]
     },
     {
@@ -224,7 +297,12 @@
         "优化",
         "autoconfig"
       ],
-      "note": "工具菜单;需 OBS 处于前台"
+      "note": "工具菜单;需 OBS 处于前台",
+      "noteEn": "Tools menu; OBS must be in the foreground",
+      "pathEn": [
+        "Tools",
+        "Auto-Configuration Wizard"
+      ]
     }
   ]
 }

@@ -18,6 +18,10 @@
         "亮度",
         "缩放",
         "display"
+      ],
+      "pathEn": [
+        "System",
+        "Display"
       ]
     },
     {
@@ -32,6 +36,10 @@
         "音量",
         "扬声器",
         "sound"
+      ],
+      "pathEn": [
+        "System",
+        "Sound"
       ]
     },
     {
@@ -45,6 +53,10 @@
         "通知",
         "免打扰",
         "notifications"
+      ],
+      "pathEn": [
+        "System",
+        "Notifications & actions"
       ]
     },
     {
@@ -61,6 +73,10 @@
         "锁屏时间",
         "power",
         "sleep"
+      ],
+      "pathEn": [
+        "System",
+        "Power & sleep"
       ]
     },
     {
@@ -76,6 +92,10 @@
         "空间",
         "storage",
         "清理空间"
+      ],
+      "pathEn": [
+        "System",
+        "Storage"
       ]
     },
     {
@@ -90,6 +110,10 @@
         "贴靠",
         "分屏",
         "multitasking"
+      ],
+      "pathEn": [
+        "System",
+        "Multitasking"
       ]
     },
     {
@@ -105,6 +129,10 @@
         "版本",
         "激活",
         "about"
+      ],
+      "pathEn": [
+        "System",
+        "System Info"
       ]
     },
     {
@@ -118,6 +146,10 @@
         "蓝牙",
         "设备",
         "bluetooth"
+      ],
+      "pathEn": [
+        "Devices",
+        "Bluetooth & devices"
       ]
     },
     {
@@ -132,6 +164,10 @@
         "打印机",
         "扫描",
         "printer"
+      ],
+      "pathEn": [
+        "Devices",
+        "Printers & scanners"
       ]
     },
     {
@@ -145,6 +181,10 @@
         "鼠标",
         "指针",
         "mouse"
+      ],
+      "pathEn": [
+        "Devices",
+        "Mouse"
       ]
     },
     {
@@ -157,6 +197,10 @@
       "keywords": [
         "自动播放",
         "u盘"
+      ],
+      "pathEn": [
+        "Devices",
+        "Autoplay"
       ]
     },
     {
@@ -171,6 +215,10 @@
         "断网",
         "联网",
         "network"
+      ],
+      "pathEn": [
+        "Network & Internet",
+        "Status"
       ]
     },
     {
@@ -184,6 +232,10 @@
         "wifi",
         "无线",
         "wlan"
+      ],
+      "pathEn": [
+        "Network & Internet",
+        "WLAN"
       ]
     },
     {
@@ -197,6 +249,10 @@
         "代理",
         "proxy",
         "梯子"
+      ],
+      "pathEn": [
+        "Network & Internet",
+        "Proxy"
       ]
     },
     {
@@ -211,6 +267,10 @@
         "背景",
         "桌面背景",
         "background"
+      ],
+      "pathEn": [
+        "Personalization",
+        "Background"
       ]
     },
     {
@@ -227,6 +287,10 @@
         "主题色",
         "夜间模式",
         "colors"
+      ],
+      "pathEn": [
+        "Personalization",
+        "Colors"
       ]
     },
     {
@@ -242,6 +306,10 @@
         "壁纸",
         "lock",
         "screen"
+      ],
+      "pathEn": [
+        "Personalization",
+        "Lock screen"
       ]
     },
     {
@@ -255,6 +323,10 @@
         "任务栏",
         "托盘",
         "taskbar"
+      ],
+      "pathEn": [
+        "Personalization",
+        "Taskbar"
       ]
     },
     {
@@ -270,6 +342,10 @@
         "软件列表",
         "uninstall",
         "删除软件"
+      ],
+      "pathEn": [
+        "Apps",
+        "Installed apps"
       ]
     },
     {
@@ -283,6 +359,10 @@
         "默认",
         "打开方式",
         "defaultapps"
+      ],
+      "pathEn": [
+        "Apps",
+        "Default apps"
       ]
     },
     {
@@ -297,6 +377,10 @@
         "自启",
         "开机启动",
         "startup"
+      ],
+      "pathEn": [
+        "Apps",
+        "Startup"
       ]
     },
     {
@@ -310,6 +394,9 @@
         "账户",
         "登录",
         "accounts"
+      ],
+      "pathEn": [
+        "Accounts"
       ]
     },
     {
@@ -323,6 +410,9 @@
         "时区",
         "语言",
         "time"
+      ],
+      "pathEn": [
+        "Time & Language"
       ]
     },
     {
@@ -335,6 +425,9 @@
         "游戏",
         "录屏",
         "gamebar"
+      ],
+      "pathEn": [
+        "Gaming"
       ]
     },
     {
@@ -349,6 +442,9 @@
         "放大镜",
         "ease",
         "access"
+      ],
+      "pathEn": [
+        "Accessibility"
       ]
     },
     {
@@ -362,6 +458,9 @@
         "权限",
         "麦克风权限",
         "privacy"
+      ],
+      "pathEn": [
+        "Privacy & security"
       ]
     },
     {
@@ -376,6 +475,9 @@
         "补丁",
         "update",
         "检查更新"
+      ],
+      "pathEn": [
+        "Windows Update"
       ]
     },
     {
@@ -389,6 +491,10 @@
         "备份",
         "还原",
         "backup"
+      ],
+      "pathEn": [
+        "Accounts",
+        "Windows Backup"
       ]
     },
     {
@@ -402,7 +508,12 @@
         "恢复",
         "重置",
         "recovery"
+      ],
+      "pathEn": [
+        "System",
+        "Recovery"
       ]
     }
-  ]
+  ],
+  "displayNameEn": "Windows Settings"
 }

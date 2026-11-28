@@ -7,6 +7,7 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
 using System.Text;
+using System.Text.RegularExpressions;
 using Community.PowerToys.Run.Plugin.KeySeek.Properties;
 using Wox.Plugin;
 
@@ -97,7 +98,7 @@ namespace Community.PowerToys.Run.Plugin.KeySeek
                 {
                     if (keywordScope)
                     {
-                        AddHint(results, string.Format(CultureInfo.CurrentCulture, HintNoMatchFormat, search, ds.DisplayName));
+                        AddHint(results, string.Format(CultureInfo.CurrentCulture, HintNoMatchFormat, search, ds.DisplayNameForUi));
                     }
 
                     return results;
@@ -113,7 +114,7 @@ namespace Community.PowerToys.Run.Plugin.KeySeek
                     var total = ds.Commands.Count;
                     if (total > matched.Count)
                     {
-                        AddHint(results, string.Format(CultureInfo.CurrentCulture, HintTotalFormat, total, ds.DisplayName));
+                        AddHint(results, string.Format(CultureInfo.CurrentCulture, HintTotalFormat, total, ds.DisplayNameForUi));
                     }
                 }
             }
@@ -125,21 +126,55 @@ namespace Community.PowerToys.Run.Plugin.KeySeek
             return results;
         }
 
+        private static bool IsZhUi => CultureInfo.CurrentUICulture.Name.StartsWith("zh", StringComparison.Ordinal);
+
+        /// <summary>按 UI 语言取双语 name 的单语部分:"顶端对齐 (Top Align)" → zh:"顶端对齐" / en:"Top Align"。</summary>
+        private static string LocalizedName(string name)
+        {
+            var m = Regex.Match(name ?? string.Empty, @"^(.*?)\s*\(([^)]+)\)\s*$");
+            if (!m.Success)
+            {
+                return name ?? string.Empty;
+            }
+
+            return IsZhUi ? m.Groups[1].Value.TrimEnd() : m.Groups[2].Value;
+        }
+
+        /// <summary>按 UI 语言取执行说明(英文界面用 noteEn,缺译回退 note)。</summary>
+        private static string LocalizedNote(Command cmd)
+        {
+            return IsZhUi || string.IsNullOrEmpty(cmd.NoteEn) ? cmd.Note : cmd.NoteEn;
+        }
+
+        /// <summary>按 UI 语言取"标签页 ▸ 路径"完整文本(复制菜单路径用)。</summary>
+        private static string CopyPathText(Command cmd)
+        {
+            string tab = IsZhUi || string.IsNullOrEmpty(cmd.TabEn) ? cmd.Tab : cmd.TabEn;
+            string path = !IsZhUi && cmd.PathEn != null && cmd.PathEn.Length == cmd.Path.Length
+                ? string.Join(" ▸ ", cmd.PathEn)
+                : string.Join(" ▸ ", cmd.Path);
+            return tab + " ▸ " + path;
+        }
+
         private Result MakeResult(Command cmd, ForegroundApp app, string appName)
         {
+            string note = LocalizedNote(cmd);
             string subtitle;
             if (cmd.IsUia)
             {
-                subtitle = string.Join(" ▸ ", cmd.Path) + (string.IsNullOrEmpty(cmd.Note) ? string.Empty : $"    ·    {cmd.Note}");
+                string pathText = !IsZhUi && cmd.PathEn != null && cmd.PathEn.Length == cmd.Path.Length
+                    ? string.Join(" ▸ ", cmd.PathEn)
+                    : string.Join(" ▸ ", cmd.Path);
+                subtitle = pathText + (string.IsNullOrEmpty(note) ? string.Empty : $"    ·    {note}");
             }
             else
             {
-                subtitle = $"{cmd.Keys}" + (string.IsNullOrEmpty(cmd.Note) ? string.Empty : $"    ·    {cmd.Note}");
+                subtitle = $"{cmd.Keys}" + (string.IsNullOrEmpty(note) ? string.Empty : $"    ·    {note}");
             }
 
             return new Result
             {
-                Title = cmd.Name,
+                Title = LocalizedName(cmd.Name),
                 SubTitle = subtitle,
                 IcoPath = IconPath,
                 Score = 10,
@@ -196,7 +231,7 @@ namespace Community.PowerToys.Run.Plugin.KeySeek
             var list = new List<ContextMenuResult>();
             if (selectedResult?.ContextData is Command cmd)
             {
-                string copyText = cmd.Keys.Length > 0 ? cmd.Keys : (cmd.IsUia ? cmd.Tab + " ▸ " + string.Join(" ▸ ", cmd.Path) : string.Empty);
+                string copyText = cmd.Keys.Length > 0 ? cmd.Keys : (cmd.IsUia ? CopyPathText(cmd) : string.Empty);
                 list.Add(new ContextMenuResult
                 {
                     Title = cmd.Keys.Length > 0 ? Resources.wox_plugin_keyseek_context_copy_shortcut : Resources.wox_plugin_keyseek_context_copy_menu_path,

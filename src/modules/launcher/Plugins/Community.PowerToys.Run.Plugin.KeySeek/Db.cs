@@ -56,7 +56,7 @@ namespace Community.PowerToys.Run.Plugin.KeySeek
 
         public int Count => _datasets.Count;
 
-        public IEnumerable<string> AppNames() => _datasets.Select(d => d.DisplayName);
+        public IEnumerable<string> AppNames() => _datasets.Select(d => d.DisplayNameForUi);
 
         public IEnumerable<AppDataset> Datasets() => _datasets;
 

@@ -83,7 +83,8 @@
         "路径",
         "url"
       ],
-      "note": "Alt+D 同效"
+      "note": "Alt+D 同效",
+      "noteEn": "Same as Alt+D"
     },
     {
       "name": "新建窗口 (New Window)",
@@ -177,7 +178,8 @@
         "视图",
         "details"
       ],
-      "note": "Ctrl+Shift+1~8 切换各视图"
+      "note": "Ctrl+Shift+1~8 切换各视图",
+      "noteEn": "Ctrl+Shift+1~8 switches between views"
     },
     {
       "name": "预览窗格开关 (Preview Pane)",
@@ -263,5 +265,6 @@
         "alttab"
       ]
     }
-  ]
+  ],
+  "displayNameEn": "File Explorer/Desktop"
 }

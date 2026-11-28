@@ -180,7 +180,8 @@
         "modified",
         "props"
       ],
-      "note": "连按两次U"
+      "note": "连按两次U",
+      "noteEn": "Press U twice"
     },
     {
       "name": "位置属性 (Position)",
@@ -267,7 +268,8 @@
         "修剪",
         "trim"
       ],
-      "note": "播放头处"
+      "note": "播放头处",
+      "noteEn": "At the playhead"
     },
     {
       "name": "裁剪图层出点 (Trim Out)",
@@ -279,7 +281,8 @@
         "trim",
         "out"
       ],
-      "note": "播放头处"
+      "note": "播放头处",
+      "noteEn": "At the playhead"
     },
     {
       "name": "工作区起点 (Work Area Start)",
@@ -381,7 +384,8 @@
         "工具",
         "camera"
       ],
-      "note": "循环切换摄像机工具"
+      "note": "循环切换摄像机工具",
+      "noteEn": "Cycle camera tools"
     }
   ]
 }

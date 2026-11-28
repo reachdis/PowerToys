@@ -25,7 +25,8 @@
         "截屏",
         "screenshot"
       ],
-      "note": "默认键位"
+      "note": "默认键位",
+      "noteEn": "Default keybinding"
     },
     {
       "name": "发送消息 (Send Message)",
@@ -56,7 +57,9 @@
         "toggle",
         "window"
       ],
-      "note": "全局开关微信"
+      "note": "全局开关微信",
+      "noteEn": "Global WeChat toggle"
     }
-  ]
+  ],
+  "displayNameEn": "WeChat"
 }

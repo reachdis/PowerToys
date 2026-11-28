@@ -4,6 +4,7 @@
 
 using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.Linq;
 
 namespace Community.PowerToys.Run.Plugin.KeySeek
@@ -16,6 +17,13 @@ namespace Community.PowerToys.Run.Plugin.KeySeek
         public string App { get; set; } = string.Empty;
 
         public string DisplayName { get; set; } = string.Empty;
+
+        public string DisplayNameEn { get; set; } = string.Empty;
+
+        /// <summary>按 UI 语言取应用显示名(英文界面无译名时回退 DisplayName)。</summary>
+        public string DisplayNameForUi => CultureInfo.CurrentUICulture.Name.StartsWith("zh", StringComparison.Ordinal)
+            ? DisplayName
+            : (string.IsNullOrEmpty(DisplayNameEn) ? DisplayName : DisplayNameEn);
 
         public string[] Processes { get; set; } = Array.Empty<string>();
 

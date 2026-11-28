@@ -150,7 +150,8 @@
         "输入网址",
         "url"
       ],
-      "note": "Alt+D 同效"
+      "note": "Alt+D 同效",
+      "noteEn": "Same as Alt+D"
     },
     {
       "name": "搜索 (Search from Address Bar)",
@@ -342,7 +343,8 @@
         "page",
         "down"
       ],
-      "note": "输入框聚焦时慎用"
+      "note": "输入框聚焦时慎用",
+      "noteEn": "Use with care while an input box has focus"
     },
     {
       "name": "主页 (Home Page)",

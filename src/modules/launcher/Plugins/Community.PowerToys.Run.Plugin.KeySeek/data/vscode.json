@@ -14,7 +14,8 @@
         "所有命令",
         "palette"
       ],
-      "note": "F1 同效"
+      "note": "F1 同效",
+      "noteEn": "Same as F1"
     },
     {
       "name": "快速打开文件 (Quick Open)",
@@ -448,7 +449,8 @@
         "提示",
         "suggest"
       ],
-      "note": "可能与输入法切换冲突"
+      "note": "可能与输入法切换冲突",
+      "noteEn": "May conflict with IME switching"
     },
     {
       "name": "替换 (Replace)",
