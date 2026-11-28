@@ -1,0 +1,12 @@
+{
+  "app": "qq",
+  "displayName": "QQ",
+  "processes": ["qq.exe"],
+  "commands": [
+    { "name": "搜索聊天/联系人 (Search)", "keys": "Ctrl+F", "keywords": ["搜索", "查找", "聊天", "联系人", "search"] },
+    { "name": "截图 (Screenshot)", "keys": "Ctrl+Alt+A", "keywords": ["截图", "截屏", "screenshot"], "note": "默认键位" },
+    { "name": "屏幕识图 (Screen Recognition)", "keys": "Ctrl+Alt+O", "keywords": ["识图", "识别", "文字识别", "ocr"], "note": "默认键位" },
+    { "name": "发送消息 (Send Message)", "keys": "Enter", "keywords": ["发送", "消息", "send"] },
+    { "name": "输入框换行 (New Line)", "keys": "Shift+Enter", "keywords": ["换行", "输入", "newline"] }
+  ]
+}

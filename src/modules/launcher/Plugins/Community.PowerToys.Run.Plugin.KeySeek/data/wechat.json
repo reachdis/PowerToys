@@ -1,0 +1,12 @@
+{
+  "app": "wechat",
+  "displayName": "微信",
+  "processes": ["weixin.exe", "wechat.exe"],
+  "commands": [
+    { "name": "搜索聊天/联系人 (Search)", "keys": "Ctrl+F", "keywords": ["搜索", "查找", "聊天", "联系人", "search"] },
+    { "name": "截图 (Screenshot)", "keys": "Alt+A", "keywords": ["截图", "截屏", "screenshot"], "note": "默认键位" },
+    { "name": "发送消息 (Send Message)", "keys": "Enter", "keywords": ["发送", "消息", "send"] },
+    { "name": "输入框换行 (New Line)", "keys": "Shift+Enter", "keywords": ["换行", "输入", "newline"] },
+    { "name": "显示/隐藏微信窗口 (Toggle Window)", "keys": "Ctrl+Alt+W", "keywords": ["显示", "隐藏", "切换", "窗口"], "note": "全局开关微信" }
+  ]
+}

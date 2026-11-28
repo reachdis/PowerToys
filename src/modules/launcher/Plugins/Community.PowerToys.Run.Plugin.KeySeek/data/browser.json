@@ -1,0 +1,342 @@
+{
+  "app": "browser",
+  "displayName": "Chrome/Edge",
+  "processes": [
+    "chrome.exe",
+    "msedge.exe"
+  ],
+  "commands": [
+    {
+      "name": "新建标签页 (New Tab)",
+      "keys": "Ctrl+T",
+      "keywords": [
+        "新建",
+        "标签",
+        "tab"
+      ]
+    },
+    {
+      "name": "关闭标签页 (Close Tab)",
+      "keys": "Ctrl+W",
+      "keywords": [
+        "关闭",
+        "标签",
+        "closetab"
+      ]
+    },
+    {
+      "name": "恢复刚关闭的标签页 (Reopen Tab)",
+      "keys": "Ctrl+Shift+T",
+      "keywords": [
+        "恢复",
+        "关闭",
+        "标签",
+        "撤销",
+        "reopen"
+      ]
+    },
+    {
+      "name": "新建窗口 (New Window)",
+      "keys": "Ctrl+N",
+      "keywords": [
+        "新建",
+        "窗口",
+        "window"
+      ]
+    },
+    {
+      "name": "无痕/InPrivate窗口 (Incognito)",
+      "keys": "Ctrl+Shift+N",
+      "keywords": [
+        "无痕",
+        "隐私",
+        "inprivate",
+        "incognito",
+        "隐身模式"
+      ]
+    },
+    {
+      "name": "下一个标签页 (Next Tab)",
+      "keys": "Ctrl+Tab",
+      "keywords": [
+        "下一个",
+        "切换",
+        "标签",
+        "next"
+      ]
+    },
+    {
+      "name": "上一个标签页 (Previous Tab)",
+      "keys": "Ctrl+Shift+Tab",
+      "keywords": [
+        "上一个",
+        "切换",
+        "标签",
+        "prev"
+      ]
+    },
+    {
+      "name": "跳到最后一个标签页 (Last Tab)",
+      "keys": "Ctrl+9",
+      "keywords": [
+        "最后",
+        "标签",
+        "跳转"
+      ]
+    },
+    {
+      "name": "后退 (Back)",
+      "keys": "Alt+Left",
+      "keywords": [
+        "后退",
+        "上一页",
+        "back"
+      ]
+    },
+    {
+      "name": "前进 (Forward)",
+      "keys": "Alt+Right",
+      "keywords": [
+        "前进",
+        "下一页",
+        "forward"
+      ]
+    },
+    {
+      "name": "刷新 (Refresh)",
+      "keys": "F5",
+      "keywords": [
+        "刷新",
+        "refresh"
+      ]
+    },
+    {
+      "name": "强制刷新-忽略缓存 (Hard Refresh)",
+      "keys": "Ctrl+Shift+R",
+      "keywords": [
+        "强制",
+        "刷新",
+        "缓存",
+        "hardrefresh"
+      ]
+    },
+    {
+      "name": "停止加载 (Stop Loading)",
+      "keys": "Esc",
+      "keywords": [
+        "停止",
+        "取消",
+        "加载",
+        "stop"
+      ]
+    },
+    {
+      "name": "页内查找 (Find in Page)",
+      "keys": "Ctrl+F",
+      "keywords": [
+        "查找",
+        "搜索",
+        "页内",
+        "find"
+      ]
+    },
+    {
+      "name": "聚焦地址栏 (Focus Address Bar)",
+      "keys": "Ctrl+L",
+      "keywords": [
+        "地址栏",
+        "输入网址",
+        "url"
+      ],
+      "note": "Alt+D 同效"
+    },
+    {
+      "name": "搜索 (Search from Address Bar)",
+      "keys": "Ctrl+E",
+      "keywords": [
+        "搜索",
+        "search"
+      ]
+    },
+    {
+      "name": "搜索标签页 (Search Tabs)",
+      "keys": "Ctrl+Shift+A",
+      "keywords": [
+        "搜索",
+        "标签页",
+        "tabsearch"
+      ]
+    },
+    {
+      "name": "添加书签 (Bookmark)",
+      "keys": "Ctrl+D",
+      "keywords": [
+        "收藏",
+        "书签",
+        "bookmark"
+      ]
+    },
+    {
+      "name": "全部标签加入书签 (Bookmark All Tabs)",
+      "keys": "Ctrl+Shift+D",
+      "keywords": [
+        "全部",
+        "书签",
+        "收藏"
+      ]
+    },
+    {
+      "name": "显示/隐藏书签栏 (Toggle Bookmarks Bar)",
+      "keys": "Ctrl+Shift+B",
+      "keywords": [
+        "书签栏",
+        "显示",
+        "隐藏"
+      ]
+    },
+    {
+      "name": "书签管理器 (Bookmark Manager)",
+      "keys": "Ctrl+Shift+O",
+      "keywords": [
+        "书签",
+        "管理器",
+        "manager"
+      ]
+    },
+    {
+      "name": "历史记录 (History)",
+      "keys": "Ctrl+H",
+      "keywords": [
+        "历史",
+        "记录",
+        "history"
+      ]
+    },
+    {
+      "name": "下载内容 (Downloads)",
+      "keys": "Ctrl+J",
+      "keywords": [
+        "下载",
+        "downloads"
+      ]
+    },
+    {
+      "name": "清除浏览数据 (Clear Browsing Data)",
+      "keys": "Ctrl+Shift+Delete",
+      "keywords": [
+        "清除",
+        "缓存",
+        "浏览数据",
+        "清理"
+      ]
+    },
+    {
+      "name": "保存页面 (Save Page)",
+      "keys": "Ctrl+S",
+      "keywords": [
+        "保存",
+        "网页",
+        "save"
+      ]
+    },
+    {
+      "name": "打印 (Print)",
+      "keys": "Ctrl+P",
+      "keywords": [
+        "打印",
+        "print"
+      ]
+    },
+    {
+      "name": "查看网页源代码 (View Source)",
+      "keys": "Ctrl+U",
+      "keywords": [
+        "源代码",
+        "源码",
+        "source"
+      ]
+    },
+    {
+      "name": "开发者工具 (DevTools)",
+      "keys": "F12",
+      "keywords": [
+        "开发者",
+        "调试",
+        "控制台",
+        "devtools",
+        "f12"
+      ]
+    },
+    {
+      "name": "放大 (Zoom In)",
+      "keys": "Ctrl+=",
+      "keywords": [
+        "放大",
+        "缩放",
+        "zoomin"
+      ]
+    },
+    {
+      "name": "缩小 (Zoom Out)",
+      "keys": "Ctrl+-",
+      "keywords": [
+        "缩小",
+        "缩放",
+        "zoomout"
+      ]
+    },
+    {
+      "name": "重置缩放 (Reset Zoom)",
+      "keys": "Ctrl+0",
+      "keywords": [
+        "重置",
+        "缩放",
+        "100"
+      ]
+    },
+    {
+      "name": "全屏切换 (Fullscreen)",
+      "keys": "F11",
+      "keywords": [
+        "全屏",
+        "fullscreen"
+      ]
+    },
+    {
+      "name": "页面顶部 (Page Top)",
+      "keys": "Home",
+      "keywords": [
+        "顶部",
+        "回顶部",
+        "top"
+      ]
+    },
+    {
+      "name": "页面底部 (Page Bottom)",
+      "keys": "End",
+      "keywords": [
+        "底部",
+        "end"
+      ]
+    },
+    {
+      "name": "向下翻页 (Page Down)",
+      "keys": "Space",
+      "keywords": [
+        "翻页",
+        "向下",
+        "滚动"
+      ],
+      "note": "输入框聚焦时慎用"
+    },
+    {
+      "name": "主页 (Home Page)",
+      "keys": "Alt+Home",
+      "keywords": [
+        "主页",
+        "首页",
+        "homepage"
+      ]
+    }
+  ]
+}

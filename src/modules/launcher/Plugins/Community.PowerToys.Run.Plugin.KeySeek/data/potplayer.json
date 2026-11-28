@@ -1,0 +1,167 @@
+{
+  "app": "potplayer",
+  "displayName": "PotPlayer",
+  "processes": [
+    "potplayermini64.exe"
+  ],
+  "commands": [
+    {
+      "name": "播放/暂停 (Play/Pause)",
+      "keys": "Space",
+      "keywords": [
+        "播放",
+        "暂停",
+        "play",
+        "pause"
+      ]
+    },
+    {
+      "name": "快进5秒 (Seek Forward)",
+      "keys": "Right",
+      "keywords": [
+        "快进",
+        "前进",
+        "seek"
+      ]
+    },
+    {
+      "name": "快退5秒 (Seek Backward)",
+      "keys": "Left",
+      "keywords": [
+        "快退",
+        "后退",
+        "rewind"
+      ]
+    },
+    {
+      "name": "音量增大 (Volume Up)",
+      "keys": "Up",
+      "keywords": [
+        "音量",
+        "增大",
+        "volume"
+      ]
+    },
+    {
+      "name": "音量减小 (Volume Down)",
+      "keys": "Down",
+      "keywords": [
+        "音量",
+        "减小",
+        "volume"
+      ]
+    },
+    {
+      "name": "静音 (Mute)",
+      "keys": "M",
+      "keywords": [
+        "静音",
+        "mute",
+        "消音"
+      ]
+    },
+    {
+      "name": "停止 (Stop)",
+      "keys": "X",
+      "keywords": [
+        "停止",
+        "stop"
+      ]
+    },
+    {
+      "name": "全屏切换 (Toggle Fullscreen)",
+      "keys": "Enter",
+      "keywords": [
+        "全屏",
+        "fullscreen"
+      ]
+    },
+    {
+      "name": "退出全屏/还原 (Exit Fullscreen)",
+      "keys": "Esc",
+      "keywords": [
+        "退出",
+        "还原",
+        "esc"
+      ]
+    },
+    {
+      "name": "加速播放 (Speed Up)",
+      "keys": "]",
+      "keywords": [
+        "加速",
+        "快放",
+        "倍速",
+        "faster"
+      ]
+    },
+    {
+      "name": "减速播放 (Speed Down)",
+      "keys": "[",
+      "keywords": [
+        "减速",
+        "慢放",
+        "倍速",
+        "slower"
+      ]
+    },
+    {
+      "name": "恢复正常速度 (Normal Speed)",
+      "keys": "\\",
+      "keywords": [
+        "正常",
+        "速度",
+        "恢复",
+        "normal"
+      ]
+    },
+    {
+      "name": "显示播放信息 (Playback Info)",
+      "keys": "Tab",
+      "keywords": [
+        "信息",
+        "码率",
+        "播放信息",
+        "info"
+      ]
+    },
+    {
+      "name": "上一个文件 (Previous File)",
+      "keys": "PageUp",
+      "keywords": [
+        "上一个",
+        "文件",
+        "prev"
+      ]
+    },
+    {
+      "name": "下一个文件 (Next File)",
+      "keys": "PageDown",
+      "keywords": [
+        "下一个",
+        "文件",
+        "next"
+      ]
+    },
+    {
+      "name": "跳转到百分比 (Jump to Percent)",
+      "keys": "5",
+      "keywords": [
+        "跳转",
+        "百分比",
+        "位置",
+        "percent"
+      ],
+      "note": "按数字键跳到对应百分比,此为跳到50%"
+    },
+    {
+      "name": "切换音轨 (Audio Track)",
+      "keys": "A",
+      "keywords": [
+        "音轨",
+        "声道",
+        "audio"
+      ]
+    }
+  ]
+}

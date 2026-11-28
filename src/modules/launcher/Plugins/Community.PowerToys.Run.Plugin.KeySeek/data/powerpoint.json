@@ -1,0 +1,1198 @@
+{
+  "app": "powerpoint",
+  "displayName": "PowerPoint",
+  "processes": [
+    "powerpnt.exe"
+  ],
+  "commands": [
+    {
+      "name": "新建幻灯片 (New Slide)",
+      "keys": "Ctrl+M",
+      "keywords": [
+        "新建",
+        "幻灯片",
+        "new",
+        "slide"
+      ]
+    },
+    {
+      "name": "新建演示文稿 (New Presentation)",
+      "keys": "Ctrl+N",
+      "keywords": [
+        "新建",
+        "演示",
+        "文稿",
+        "new"
+      ]
+    },
+    {
+      "name": "打开演示文稿 (Open)",
+      "keys": "Ctrl+O",
+      "keywords": [
+        "打开",
+        "open"
+      ]
+    },
+    {
+      "name": "保存 (Save)",
+      "keys": "Ctrl+S",
+      "keywords": [
+        "保存",
+        "存盘",
+        "save"
+      ]
+    },
+    {
+      "name": "另存为 (Save As)",
+      "keys": "F12",
+      "keywords": [
+        "另存",
+        "saveas"
+      ]
+    },
+    {
+      "name": "打印 (Print)",
+      "keys": "Ctrl+P",
+      "keywords": [
+        "打印",
+        "print"
+      ]
+    },
+    {
+      "name": "关闭演示文稿 (Close)",
+      "keys": "Ctrl+W",
+      "keywords": [
+        "关闭",
+        "close"
+      ]
+    },
+    {
+      "name": "撤销 (Undo)",
+      "keys": "Ctrl+Z",
+      "keywords": [
+        "撤销",
+        "undo",
+        "上一步"
+      ]
+    },
+    {
+      "name": "重做/重复 (Redo/Repeat)",
+      "keys": "Ctrl+Y",
+      "keywords": [
+        "重做",
+        "重复",
+        "redo"
+      ]
+    },
+    {
+      "name": "重复上一次操作 (Repeat Last Action)",
+      "keys": "F4",
+      "keywords": [
+        "重复",
+        "repeat"
+      ]
+    },
+    {
+      "name": "查找 (Find)",
+      "keys": "Ctrl+F",
+      "keywords": [
+        "查找",
+        "搜索",
+        "find"
+      ]
+    },
+    {
+      "name": "替换 (Replace)",
+      "keys": "Ctrl+H",
+      "keywords": [
+        "替换",
+        "replace"
+      ]
+    },
+    {
+      "name": "字体设置对话框 (Font Dialog)",
+      "keys": "Ctrl+T",
+      "keywords": [
+        "字体",
+        "font"
+      ]
+    },
+    {
+      "name": "加粗 (Bold)",
+      "keys": "Ctrl+B",
+      "keywords": [
+        "加粗",
+        "粗体",
+        "bold"
+      ]
+    },
+    {
+      "name": "斜体 (Italic)",
+      "keys": "Ctrl+I",
+      "keywords": [
+        "斜体",
+        "italic"
+      ]
+    },
+    {
+      "name": "下划线 (Underline)",
+      "keys": "Ctrl+U",
+      "keywords": [
+        "下划线",
+        "underline"
+      ]
+    },
+    {
+      "name": "居中对齐 (Center)",
+      "keys": "Ctrl+E",
+      "keywords": [
+        "居中",
+        "对齐",
+        "center"
+      ]
+    },
+    {
+      "name": "左对齐 (Align Left)",
+      "keys": "Ctrl+L",
+      "keywords": [
+        "左对齐",
+        "对齐",
+        "left"
+      ]
+    },
+    {
+      "name": "右对齐 (Align Right)",
+      "keys": "Ctrl+R",
+      "keywords": [
+        "右对齐",
+        "对齐",
+        "right"
+      ]
+    },
+    {
+      "name": "两端对齐 (Justify)",
+      "keys": "Ctrl+J",
+      "keywords": [
+        "两端",
+        "对齐",
+        "justify"
+      ]
+    },
+    {
+      "name": "增大字号 (Increase Font Size)",
+      "keys": "Ctrl+]",
+      "keywords": [
+        "增大",
+        "字号",
+        "字体"
+      ]
+    },
+    {
+      "name": "减小字号 (Decrease Font Size)",
+      "keys": "Ctrl+[",
+      "keywords": [
+        "减小",
+        "字号",
+        "字体"
+      ]
+    },
+    {
+      "name": "减小缩进量 (Decrease Indent)",
+      "keys": "Alt+Shift+Left",
+      "keywords": [
+        "减小",
+        "缩进",
+        "缩进量"
+      ]
+    },
+    {
+      "name": "增大缩进量 (Increase Indent)",
+      "keys": "Alt+Shift+Right",
+      "keywords": [
+        "增大",
+        "缩进",
+        "缩进量"
+      ]
+    },
+    {
+      "name": "组合 (Group)",
+      "keys": "Ctrl+G",
+      "keywords": [
+        "组合",
+        "成组",
+        "group"
+      ]
+    },
+    {
+      "name": "取消组合 (Ungroup)",
+      "keys": "Ctrl+Shift+G",
+      "keywords": [
+        "取消",
+        "解组",
+        "组合",
+        "ungroup"
+      ]
+    },
+    {
+      "name": "复制所选对象 (Duplicate)",
+      "keys": "Ctrl+D",
+      "keywords": [
+        "复制",
+        "克隆",
+        "duplicate"
+      ]
+    },
+    {
+      "name": "全选 (Select All)",
+      "keys": "Ctrl+A",
+      "keywords": [
+        "全选",
+        "selectall"
+      ]
+    },
+    {
+      "name": "置于顶层 (Bring to Front)",
+      "keys": "Ctrl+Shift+]",
+      "keywords": [
+        "顶层",
+        "置顶",
+        "最前",
+        "front"
+      ]
+    },
+    {
+      "name": "置于底层 (Send to Back)",
+      "keys": "Ctrl+Shift+[",
+      "keywords": [
+        "底层",
+        "置底",
+        "最后",
+        "back"
+      ]
+    },
+    {
+      "name": "复制格式 (Copy Formatting)",
+      "keys": "Ctrl+Shift+C",
+      "keywords": [
+        "复制",
+        "格式",
+        "copyformat"
+      ]
+    },
+    {
+      "name": "粘贴格式 (Paste Formatting)",
+      "keys": "Ctrl+Shift+V",
+      "keywords": [
+        "粘贴",
+        "格式",
+        "pasteformat"
+      ]
+    },
+    {
+      "name": "选择性粘贴 (Paste Special)",
+      "keys": "Ctrl+Alt+V",
+      "keywords": [
+        "选择性",
+        "粘贴",
+        "special"
+      ]
+    },
+    {
+      "name": "插入超链接 (Hyperlink)",
+      "keys": "Ctrl+K",
+      "keywords": [
+        "超链接",
+        "链接",
+        "hyperlink"
+      ]
+    },
+    {
+      "name": "显示/隐藏网格 (Toggle Grid)",
+      "keys": "Shift+F9",
+      "keywords": [
+        "网格",
+        "grid"
+      ]
+    },
+    {
+      "name": "显示/隐藏参考线 (Toggle Guides)",
+      "keys": "Alt+F9",
+      "keywords": [
+        "参考线",
+        "guides"
+      ]
+    },
+    {
+      "name": "检查拼写 (Spelling)",
+      "keys": "F7",
+      "keywords": [
+        "拼写",
+        "检查",
+        "spell",
+        "校对"
+      ]
+    },
+    {
+      "name": "宏对话框 (Macros)",
+      "keys": "Alt+F8",
+      "keywords": [
+        "宏",
+        "macros"
+      ]
+    },
+    {
+      "name": "从头开始放映 (Present from Start)",
+      "keys": "F5",
+      "keywords": [
+        "放映",
+        "播放",
+        "从头",
+        "slideshow",
+        "演示"
+      ]
+    },
+    {
+      "name": "从当前幻灯片开始放映 (Present from Current)",
+      "keys": "Shift+F5",
+      "keywords": [
+        "放映",
+        "当前",
+        "slideshow"
+      ]
+    },
+    {
+      "name": "结束放映 (End Show)",
+      "keys": "Esc",
+      "keywords": [
+        "结束",
+        "退出",
+        "放映",
+        "end"
+      ],
+      "note": "放映中"
+    },
+    {
+      "name": "放映时黑屏 (Black Screen)",
+      "keys": "B",
+      "keywords": [
+        "黑屏",
+        "black"
+      ],
+      "note": "放映中"
+    },
+    {
+      "name": "放映时白屏 (White Screen)",
+      "keys": "W",
+      "keywords": [
+        "白屏",
+        "white"
+      ],
+      "note": "放映中"
+    },
+    {
+      "name": "幻灯片版式 (Slide Layout)",
+      "tab": "开始",
+      "path": [
+        "版式"
+      ],
+      "keywords": [
+        "版式",
+        "布局",
+        "layout"
+      ]
+    },
+    {
+      "name": "重置幻灯片 (Reset Slide)",
+      "tab": "开始",
+      "path": [
+        "重置"
+      ],
+      "keywords": [
+        "重置",
+        "复位",
+        "reset"
+      ]
+    },
+    {
+      "name": "清除所有格式 (Clear Formatting)",
+      "tab": "开始",
+      "path": [
+        "清除所有格式"
+      ],
+      "keywords": [
+        "清除",
+        "格式",
+        "清除格式"
+      ]
+    },
+    {
+      "name": "字符间距 (Character Spacing)",
+      "tab": "开始",
+      "path": [
+        "字符间距"
+      ],
+      "keywords": [
+        "字符",
+        "间距",
+        "spacing"
+      ]
+    },
+    {
+      "name": "更改大小写 (Change Case)",
+      "tab": "开始",
+      "path": [
+        "更改大小写"
+      ],
+      "keywords": [
+        "大小写",
+        "更改",
+        "case"
+      ]
+    },
+    {
+      "name": "字体颜色 (Font Color)",
+      "tab": "开始",
+      "path": [
+        "字体颜色"
+      ],
+      "keywords": [
+        "字体",
+        "颜色",
+        "fontcolor"
+      ]
+    },
+    {
+      "name": "文字阴影 (Text Shadow)",
+      "tab": "开始",
+      "path": [
+        "文字阴影"
+      ],
+      "keywords": [
+        "文字",
+        "阴影",
+        "shadow"
+      ]
+    },
+    {
+      "name": "项目符号 (Bullets)",
+      "tab": "开始",
+      "path": [
+        "项目符号"
+      ],
+      "keywords": [
+        "项目符号",
+        "列表",
+        "bullets"
+      ]
+    },
+    {
+      "name": "编号列表 (Numbering)",
+      "tab": "开始",
+      "path": [
+        "编号"
+      ],
+      "keywords": [
+        "编号",
+        "列表",
+        "numbering"
+      ]
+    },
+    {
+      "name": "行距 (Line Spacing)",
+      "tab": "开始",
+      "path": [
+        "行距"
+      ],
+      "keywords": [
+        "行距",
+        "spacing"
+      ]
+    },
+    {
+      "name": "文字方向 (Text Direction)",
+      "tab": "开始",
+      "path": [
+        "文字方向"
+      ],
+      "keywords": [
+        "文字",
+        "方向",
+        "竖排"
+      ]
+    },
+    {
+      "name": "对齐文本 (Align Text)",
+      "tab": "开始",
+      "path": [
+        "对齐文本"
+      ],
+      "keywords": [
+        "对齐",
+        "文本",
+        "锚点"
+      ]
+    },
+    {
+      "name": "转换为SmartArt (Convert to SmartArt)",
+      "tab": "开始",
+      "path": [
+        "转换为 SmartArt"
+      ],
+      "keywords": [
+        "smartart",
+        "转换",
+        "图形"
+      ]
+    },
+    {
+      "name": "形状库 (Shapes Gallery)",
+      "tab": "开始",
+      "path": [
+        "形状"
+      ],
+      "keywords": [
+        "形状",
+        "插入形状",
+        "shapes"
+      ]
+    },
+    {
+      "name": "排列菜单 (Arrange)",
+      "tab": "开始",
+      "path": [
+        "排列"
+      ],
+      "keywords": [
+        "排列",
+        "层级",
+        "对齐对象"
+      ]
+    },
+    {
+      "name": "选择窗格 (Selection Pane)",
+      "tab": "开始",
+      "path": [
+        "选择",
+        "选择窗格"
+      ],
+      "keywords": [
+        "选择窗格",
+        "对象管理",
+        "pane"
+      ]
+    },
+    {
+      "name": "替换字体 (Replace Fonts)",
+      "tab": "开始",
+      "path": [
+        "替换",
+        "替换字体"
+      ],
+      "keywords": [
+        "替换字体",
+        "字体替换",
+        "批量替换"
+      ]
+    },
+    {
+      "name": "格式刷 (Format Painter)",
+      "tab": "开始",
+      "path": [
+        "格式刷"
+      ],
+      "keywords": [
+        "格式刷",
+        "painter"
+      ]
+    },
+    {
+      "name": "形状填充 (Shape Fill)",
+      "tab": "开始",
+      "path": [
+        "形状填充"
+      ],
+      "keywords": [
+        "形状",
+        "填充",
+        "fill"
+      ]
+    },
+    {
+      "name": "形状轮廓 (Shape Outline)",
+      "tab": "开始",
+      "path": [
+        "形状轮廓"
+      ],
+      "keywords": [
+        "形状",
+        "轮廓",
+        "outline"
+      ]
+    },
+    {
+      "name": "形状效果 (Shape Effects)",
+      "tab": "开始",
+      "path": [
+        "形状效果"
+      ],
+      "keywords": [
+        "形状",
+        "效果",
+        "effects"
+      ]
+    },
+    {
+      "name": "插入图片 (Insert Picture)",
+      "tab": "插入",
+      "path": [
+        "图片"
+      ],
+      "keywords": [
+        "图片",
+        "picture"
+      ]
+    },
+    {
+      "name": "插入形状库 (Insert Shapes)",
+      "tab": "插入",
+      "path": [
+        "形状"
+      ],
+      "keywords": [
+        "形状",
+        "shapes"
+      ]
+    },
+    {
+      "name": "插入SmartArt (Insert SmartArt)",
+      "tab": "插入",
+      "path": [
+        "SmartArt"
+      ],
+      "keywords": [
+        "smartart",
+        "图形"
+      ]
+    },
+    {
+      "name": "插入图表 (Insert Chart)",
+      "tab": "插入",
+      "path": [
+        "图表"
+      ],
+      "keywords": [
+        "图表",
+        "chart"
+      ]
+    },
+    {
+      "name": "插入屏幕截图 (Screenshot)",
+      "tab": "插入",
+      "path": [
+        "屏幕截图"
+      ],
+      "keywords": [
+        "截图",
+        "屏幕截图",
+        "screenshot"
+      ]
+    },
+    {
+      "name": "插入相册 (Photo Album)",
+      "tab": "插入",
+      "path": [
+        "相册"
+      ],
+      "keywords": [
+        "相册",
+        "album"
+      ]
+    },
+    {
+      "name": "插入视频 (Insert Video)",
+      "tab": "插入",
+      "path": [
+        "视频"
+      ],
+      "keywords": [
+        "视频",
+        "movie",
+        "video"
+      ]
+    },
+    {
+      "name": "插入音频 (Insert Audio)",
+      "tab": "插入",
+      "path": [
+        "音频"
+      ],
+      "keywords": [
+        "音频",
+        "声音",
+        "audio"
+      ]
+    },
+    {
+      "name": "屏幕录制 (Screen Recording)",
+      "tab": "插入",
+      "path": [
+        "屏幕录制"
+      ],
+      "keywords": [
+        "录屏",
+        "屏幕录制",
+        "record"
+      ]
+    },
+    {
+      "name": "插入文本框 (Text Box)",
+      "tab": "插入",
+      "path": [
+        "文本框"
+      ],
+      "keywords": [
+        "文本框",
+        "textbox"
+      ]
+    },
+    {
+      "name": "插入艺术字 (WordArt)",
+      "tab": "插入",
+      "path": [
+        "艺术字"
+      ],
+      "keywords": [
+        "艺术字",
+        "wordart"
+      ]
+    },
+    {
+      "name": "页眉和页脚 (Header & Footer)",
+      "tab": "插入",
+      "path": [
+        "页眉和页脚"
+      ],
+      "keywords": [
+        "页眉",
+        "页脚",
+        "页码设置"
+      ]
+    },
+    {
+      "name": "幻灯片编号 (Slide Number)",
+      "tab": "插入",
+      "path": [
+        "幻灯片编号"
+      ],
+      "keywords": [
+        "编号",
+        "页码",
+        "slidenumber"
+      ]
+    },
+    {
+      "name": "日期和时间 (Date & Time)",
+      "tab": "插入",
+      "path": [
+        "日期和时间"
+      ],
+      "keywords": [
+        "日期",
+        "时间",
+        "datetime"
+      ]
+    },
+    {
+      "name": "插入对象 (Insert Object)",
+      "tab": "插入",
+      "path": [
+        "对象"
+      ],
+      "keywords": [
+        "对象",
+        "嵌入",
+        "object"
+      ]
+    },
+    {
+      "name": "主题库 (Themes)",
+      "tab": "设计",
+      "path": [
+        "主题"
+      ],
+      "keywords": [
+        "主题",
+        "theme"
+      ]
+    },
+    {
+      "name": "幻灯片大小 (Slide Size)",
+      "tab": "设计",
+      "path": [
+        "幻灯片大小"
+      ],
+      "keywords": [
+        "幻灯片",
+        "大小",
+        "比例",
+        "16比9"
+      ]
+    },
+    {
+      "name": "设置背景格式 (Format Background)",
+      "tab": "设计",
+      "path": [
+        "设置背景格式"
+      ],
+      "keywords": [
+        "背景",
+        "设置背景",
+        "background"
+      ]
+    },
+    {
+      "name": "淡入淡出切换 (Fade Transition)",
+      "tab": "切换",
+      "path": [
+        "淡入淡出"
+      ],
+      "keywords": [
+        "切换",
+        "淡入淡出",
+        "fade"
+      ]
+    },
+    {
+      "name": "推入切换 (Push Transition)",
+      "tab": "切换",
+      "path": [
+        "推入"
+      ],
+      "keywords": [
+        "切换",
+        "推入",
+        "push"
+      ]
+    },
+    {
+      "name": "擦除切换 (Wipe Transition)",
+      "tab": "切换",
+      "path": [
+        "擦除"
+      ],
+      "keywords": [
+        "切换",
+        "擦除",
+        "wipe"
+      ]
+    },
+    {
+      "name": "切换效果选项 (Effect Options)",
+      "tab": "切换",
+      "path": [
+        "效果选项"
+      ],
+      "keywords": [
+        "切换",
+        "效果",
+        "选项"
+      ]
+    },
+    {
+      "name": "应用到全部 (Apply to All)",
+      "tab": "切换",
+      "path": [
+        "全部应用"
+      ],
+      "keywords": [
+        "全部应用",
+        "应用到全部",
+        "applyall"
+      ]
+    },
+    {
+      "name": "添加动画 (Add Animation)",
+      "tab": "动画",
+      "path": [
+        "添加动画"
+      ],
+      "keywords": [
+        "添加",
+        "动画",
+        "addanimation"
+      ]
+    },
+    {
+      "name": "动画窗格 (Animation Pane)",
+      "tab": "动画",
+      "path": [
+        "动画窗格"
+      ],
+      "keywords": [
+        "动画",
+        "窗格",
+        "animationpane"
+      ]
+    },
+    {
+      "name": "动画效果选项 (Animation Effect Options)",
+      "tab": "动画",
+      "path": [
+        "效果选项"
+      ],
+      "keywords": [
+        "动画",
+        "效果",
+        "选项"
+      ]
+    },
+    {
+      "name": "动画刷 (Animation Painter)",
+      "tab": "动画",
+      "path": [
+        "动画刷"
+      ],
+      "keywords": [
+        "动画刷",
+        "painter"
+      ]
+    },
+    {
+      "name": "触发器 (Trigger)",
+      "tab": "动画",
+      "path": [
+        "触发"
+      ],
+      "keywords": [
+        "触发",
+        "触发器",
+        "trigger"
+      ]
+    },
+    {
+      "name": "隐藏幻灯片 (Hide Slide)",
+      "tab": "幻灯片放映",
+      "path": [
+        "隐藏幻灯片"
+      ],
+      "keywords": [
+        "隐藏",
+        "幻灯片",
+        "hideslide"
+      ]
+    },
+    {
+      "name": "自定义幻灯片放映 (Custom Show)",
+      "tab": "幻灯片放映",
+      "path": [
+        "自定义幻灯片放映"
+      ],
+      "keywords": [
+        "自定义",
+        "放映",
+        "customshow"
+      ]
+    },
+    {
+      "name": "设置幻灯片放映 (Set Up Show)",
+      "tab": "幻灯片放映",
+      "path": [
+        "设置幻灯片放映"
+      ],
+      "keywords": [
+        "设置",
+        "放映",
+        "setup"
+      ]
+    },
+    {
+      "name": "排练计时 (Rehearse Timings)",
+      "tab": "幻灯片放映",
+      "path": [
+        "排练计时"
+      ],
+      "keywords": [
+        "排练",
+        "计时",
+        "rehearse"
+      ]
+    },
+    {
+      "name": "录制幻灯片演示 (Record Slide Show)",
+      "tab": "幻灯片放映",
+      "path": [
+        "录制幻灯片演示"
+      ],
+      "keywords": [
+        "录制",
+        "演示",
+        "record"
+      ]
+    },
+    {
+      "name": "演示者视图 (Presenter View)",
+      "tab": "幻灯片放映",
+      "path": [
+        "演示者视图"
+      ],
+      "keywords": [
+        "演示者",
+        "视图",
+        "presenter"
+      ]
+    },
+    {
+      "name": "新建批注 (New Comment)",
+      "tab": "审阅",
+      "path": [
+        "新建批注"
+      ],
+      "keywords": [
+        "批注",
+        "注释",
+        "comment"
+      ]
+    },
+    {
+      "name": "显示批注 (Show Comments)",
+      "tab": "审阅",
+      "path": [
+        "显示批注"
+      ],
+      "keywords": [
+        "显示",
+        "批注",
+        "comment"
+      ]
+    },
+    {
+      "name": "翻译 (Translate)",
+      "tab": "审阅",
+      "path": [
+        "翻译"
+      ],
+      "keywords": [
+        "翻译",
+        "translate"
+      ]
+    },
+    {
+      "name": "比较演示文稿 (Compare)",
+      "tab": "审阅",
+      "path": [
+        "比较"
+      ],
+      "keywords": [
+        "比较",
+        "compare"
+      ]
+    },
+    {
+      "name": "幻灯片浏览视图 (Slide Sorter)",
+      "tab": "视图",
+      "path": [
+        "幻灯片浏览"
+      ],
+      "keywords": [
+        "浏览",
+        "缩略",
+        "sorter"
+      ]
+    },
+    {
+      "name": "大纲视图 (Outline View)",
+      "tab": "视图",
+      "path": [
+        "大纲视图"
+      ],
+      "keywords": [
+        "大纲",
+        "视图",
+        "outline"
+      ]
+    },
+    {
+      "name": "备注页 (Notes Page)",
+      "tab": "视图",
+      "path": [
+        "备注页"
+      ],
+      "keywords": [
+        "备注",
+        "notes"
+      ]
+    },
+    {
+      "name": "阅读视图 (Reading View)",
+      "tab": "视图",
+      "path": [
+        "阅读视图"
+      ],
+      "keywords": [
+        "阅读",
+        "视图",
+        "reading"
+      ]
+    },
+    {
+      "name": "幻灯片母版 (Slide Master)",
+      "tab": "视图",
+      "path": [
+        "幻灯片母版"
+      ],
+      "keywords": [
+        "母版",
+        "master",
+        "模板"
+      ]
+    },
+    {
+      "name": "讲义母版 (Handout Master)",
+      "tab": "视图",
+      "path": [
+        "讲义母版"
+      ],
+      "keywords": [
+        "讲义",
+        "母版",
+        "handout"
+      ]
+    },
+    {
+      "name": "备注母版 (Notes Master)",
+      "tab": "视图",
+      "path": [
+        "备注母版"
+      ],
+      "keywords": [
+        "备注",
+        "母版",
+        "notesmaster"
+      ]
+    },
+    {
+      "name": "缩放对话框 (Zoom)",
+      "tab": "视图",
+      "path": [
+        "缩放"
+      ],
+      "keywords": [
+        "缩放",
+        "比例",
+        "zoom"
+      ]
+    },
+    {
+      "name": "新建窗口 (New Window)",
+      "tab": "视图",
+      "path": [
+        "新建窗口"
+      ],
+      "keywords": [
+        "新建",
+        "窗口",
+        "newwindow"
+      ]
+    }
+  ]
+}

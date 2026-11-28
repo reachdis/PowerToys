@@ -1,0 +1,399 @@
+{
+  "app": "settings",
+  "displayName": "Windows设置",
+  "processes": [
+    "systemsettings.exe"
+  ],
+  "commands": [
+    {
+      "name": "显示设置 (Display)",
+      "tab": "",
+      "path": [
+        "系统",
+        "显示"
+      ],
+      "keywords": [
+        "显示",
+        "分辨率",
+        "亮度",
+        "缩放",
+        "display"
+      ]
+    },
+    {
+      "name": "声音设置 (Sound)",
+      "tab": "",
+      "path": [
+        "系统",
+        "声音"
+      ],
+      "keywords": [
+        "声音",
+        "音量",
+        "扬声器",
+        "sound"
+      ]
+    },
+    {
+      "name": "通知设置 (Notifications)",
+      "tab": "",
+      "path": [
+        "系统",
+        "通知和操作"
+      ],
+      "keywords": [
+        "通知",
+        "免打扰",
+        "notifications"
+      ]
+    },
+    {
+      "name": "电源和睡眠 (Power & Sleep)",
+      "tab": "",
+      "path": [
+        "系统",
+        "电源和睡眠"
+      ],
+      "keywords": [
+        "电源",
+        "睡眠",
+        "休眠",
+        "锁屏时间"
+      ]
+    },
+    {
+      "name": "存储 (Storage)",
+      "tab": "",
+      "path": [
+        "系统",
+        "存储"
+      ],
+      "keywords": [
+        "存储",
+        "磁盘",
+        "空间",
+        "storage",
+        "清理空间"
+      ]
+    },
+    {
+      "name": "多任务 (Multitasking)",
+      "tab": "",
+      "path": [
+        "系统",
+        "多任务处理"
+      ],
+      "keywords": [
+        "多任务",
+        "贴靠",
+        "分屏"
+      ]
+    },
+    {
+      "name": "关于本机 (About)",
+      "tab": "",
+      "path": [
+        "系统",
+        "系统信息"
+      ],
+      "keywords": [
+        "关于",
+        "系统信息",
+        "版本",
+        "激活"
+      ]
+    },
+    {
+      "name": "蓝牙和其他设备 (Bluetooth)",
+      "tab": "",
+      "path": [
+        "设备",
+        "蓝牙和其他设备"
+      ],
+      "keywords": [
+        "蓝牙",
+        "设备",
+        "bluetooth"
+      ]
+    },
+    {
+      "name": "打印机和扫描仪 (Printers)",
+      "tab": "",
+      "path": [
+        "设备",
+        "打印机和扫描仪"
+      ],
+      "keywords": [
+        "打印",
+        "打印机",
+        "扫描",
+        "printer"
+      ]
+    },
+    {
+      "name": "鼠标设置 (Mouse)",
+      "tab": "",
+      "path": [
+        "设备",
+        "鼠标"
+      ],
+      "keywords": [
+        "鼠标",
+        "指针",
+        "mouse"
+      ]
+    },
+    {
+      "name": "自动播放 (AutoPlay)",
+      "tab": "",
+      "path": [
+        "设备",
+        "自动播放"
+      ],
+      "keywords": [
+        "自动播放",
+        "u盘"
+      ]
+    },
+    {
+      "name": "网络状态 (Network Status)",
+      "tab": "",
+      "path": [
+        "网络和 Internet",
+        "状态"
+      ],
+      "keywords": [
+        "网络",
+        "断网",
+        "联网",
+        "network"
+      ]
+    },
+    {
+      "name": "WLAN (Wi-Fi)",
+      "tab": "",
+      "path": [
+        "网络和 Internet",
+        "WLAN"
+      ],
+      "keywords": [
+        "wifi",
+        "无线",
+        "wlan"
+      ]
+    },
+    {
+      "name": "代理设置 (Proxy)",
+      "tab": "",
+      "path": [
+        "网络和 Internet",
+        "代理"
+      ],
+      "keywords": [
+        "代理",
+        "proxy",
+        "梯子"
+      ]
+    },
+    {
+      "name": "背景/壁纸 (Background)",
+      "tab": "",
+      "path": [
+        "个性化",
+        "背景"
+      ],
+      "keywords": [
+        "壁纸",
+        "背景",
+        "桌面背景",
+        "background"
+      ]
+    },
+    {
+      "name": "颜色模式 (Colors)",
+      "tab": "",
+      "path": [
+        "个性化",
+        "颜色"
+      ],
+      "keywords": [
+        "颜色",
+        "深色模式",
+        "暗色",
+        "主题色",
+        "夜间模式"
+      ]
+    },
+    {
+      "name": "锁屏界面 (Lock Screen)",
+      "tab": "",
+      "path": [
+        "个性化",
+        "锁屏界面"
+      ],
+      "keywords": [
+        "锁屏",
+        "界面",
+        "壁纸"
+      ]
+    },
+    {
+      "name": "任务栏设置 (Taskbar)",
+      "tab": "",
+      "path": [
+        "个性化",
+        "任务栏"
+      ],
+      "keywords": [
+        "任务栏",
+        "托盘",
+        "taskbar"
+      ]
+    },
+    {
+      "name": "应用和功能/卸载 (Apps & Features)",
+      "tab": "",
+      "path": [
+        "应用",
+        "已安装的应用"
+      ],
+      "keywords": [
+        "卸载",
+        "应用",
+        "软件列表",
+        "uninstall",
+        "删除软件"
+      ]
+    },
+    {
+      "name": "默认应用 (Default Apps)",
+      "tab": "",
+      "path": [
+        "应用",
+        "默认应用"
+      ],
+      "keywords": [
+        "默认",
+        "打开方式",
+        "defaultapps"
+      ]
+    },
+    {
+      "name": "启动应用 (Startup Apps)",
+      "tab": "",
+      "path": [
+        "应用",
+        "启动"
+      ],
+      "keywords": [
+        "启动",
+        "自启",
+        "开机启动",
+        "startup"
+      ]
+    },
+    {
+      "name": "帐户 (Accounts)",
+      "tab": "",
+      "path": [
+        "帐户"
+      ],
+      "keywords": [
+        "帐户",
+        "账户",
+        "登录",
+        "accounts"
+      ]
+    },
+    {
+      "name": "时间和语言 (Time & Language)",
+      "tab": "",
+      "path": [
+        "时间和语言"
+      ],
+      "keywords": [
+        "时间",
+        "时区",
+        "语言",
+        "time"
+      ]
+    },
+    {
+      "name": "游戏设置 (Gaming)",
+      "tab": "",
+      "path": [
+        "游戏"
+      ],
+      "keywords": [
+        "游戏",
+        "录屏",
+        "gamebar"
+      ]
+    },
+    {
+      "name": "轻松使用 (Ease of Access)",
+      "tab": "",
+      "path": [
+        "辅助功能"
+      ],
+      "keywords": [
+        "辅助",
+        "无障碍",
+        "放大镜"
+      ]
+    },
+    {
+      "name": "隐私设置 (Privacy)",
+      "tab": "",
+      "path": [
+        "隐私和安全性"
+      ],
+      "keywords": [
+        "隐私",
+        "权限",
+        "麦克风权限",
+        "privacy"
+      ]
+    },
+    {
+      "name": "Windows更新 (Windows Update)",
+      "tab": "",
+      "path": [
+        "Windows 更新"
+      ],
+      "keywords": [
+        "更新",
+        "升级",
+        "补丁",
+        "update",
+        "检查更新"
+      ]
+    },
+    {
+      "name": "备份 (Backup)",
+      "tab": "",
+      "path": [
+        "帐户",
+        "Windows 备份"
+      ],
+      "keywords": [
+        "备份",
+        "还原",
+        "backup"
+      ]
+    },
+    {
+      "name": "恢复 (Recovery)",
+      "tab": "",
+      "path": [
+        "系统",
+        "恢复"
+      ],
+      "keywords": [
+        "恢复",
+        "重置",
+        "recovery"
+      ]
+    }
+  ]
+}

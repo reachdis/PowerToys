@@ -1,0 +1,1454 @@
+{
+  "app": "excel",
+  "displayName": "Excel",
+  "processes": [
+    "excel.exe"
+  ],
+  "commands": [
+    {
+      "name": "新建工作簿 (New Workbook)",
+      "keys": "Ctrl+N",
+      "keywords": [
+        "新建",
+        "工作簿",
+        "new"
+      ]
+    },
+    {
+      "name": "打开工作簿 (Open)",
+      "keys": "Ctrl+O",
+      "keywords": [
+        "打开",
+        "open"
+      ]
+    },
+    {
+      "name": "保存 (Save)",
+      "keys": "Ctrl+S",
+      "keywords": [
+        "保存",
+        "存盘",
+        "save"
+      ]
+    },
+    {
+      "name": "另存为 (Save As)",
+      "keys": "F12",
+      "keywords": [
+        "另存",
+        "saveas"
+      ]
+    },
+    {
+      "name": "打印 (Print)",
+      "keys": "Ctrl+P",
+      "keywords": [
+        "打印",
+        "print"
+      ]
+    },
+    {
+      "name": "关闭工作簿 (Close)",
+      "keys": "Ctrl+W",
+      "keywords": [
+        "关闭",
+        "close"
+      ]
+    },
+    {
+      "name": "撤销 (Undo)",
+      "keys": "Ctrl+Z",
+      "keywords": [
+        "撤销",
+        "undo",
+        "上一步"
+      ]
+    },
+    {
+      "name": "重做/重复 (Redo/Repeat)",
+      "keys": "Ctrl+Y",
+      "keywords": [
+        "重做",
+        "重复",
+        "redo"
+      ]
+    },
+    {
+      "name": "重复上一次操作 (Repeat Last Action)",
+      "keys": "F4",
+      "keywords": [
+        "重复",
+        "repeat"
+      ]
+    },
+    {
+      "name": "切换绝对引用 (Toggle Absolute Reference)",
+      "keys": "F4",
+      "keywords": [
+        "绝对",
+        "引用",
+        "锁定",
+        "reference"
+      ],
+      "note": "编辑公式时"
+    },
+    {
+      "name": "查找 (Find)",
+      "keys": "Ctrl+F",
+      "keywords": [
+        "查找",
+        "find"
+      ]
+    },
+    {
+      "name": "替换 (Replace)",
+      "keys": "Ctrl+H",
+      "keywords": [
+        "替换",
+        "replace"
+      ]
+    },
+    {
+      "name": "定位 (Go To)",
+      "keys": "Ctrl+G",
+      "keywords": [
+        "定位",
+        "跳转",
+        "goto"
+      ]
+    },
+    {
+      "name": "全选 (Select All)",
+      "keys": "Ctrl+A",
+      "keywords": [
+        "全选",
+        "selectall"
+      ]
+    },
+    {
+      "name": "开/关筛选 (Toggle Filter)",
+      "keys": "Ctrl+Shift+L",
+      "keywords": [
+        "筛选",
+        "filter",
+        "过滤"
+      ]
+    },
+    {
+      "name": "创建表格 (Create Table)",
+      "keys": "Ctrl+T",
+      "keywords": [
+        "表格",
+        "创建",
+        "table"
+      ]
+    },
+    {
+      "name": "向下填充 (Fill Down)",
+      "keys": "Ctrl+D",
+      "keywords": [
+        "向下",
+        "填充",
+        "filldown"
+      ]
+    },
+    {
+      "name": "向右填充 (Fill Right)",
+      "keys": "Ctrl+R",
+      "keywords": [
+        "向右",
+        "填充",
+        "fillright"
+      ]
+    },
+    {
+      "name": "自动求和 (AutoSum)",
+      "keys": "Alt+=",
+      "keywords": [
+        "求和",
+        "自动求和",
+        "sum"
+      ]
+    },
+    {
+      "name": "单元格内换行 (Wrap Line)",
+      "keys": "Alt+Enter",
+      "keywords": [
+        "换行",
+        "单元格",
+        "wrap"
+      ]
+    },
+    {
+      "name": "设置单元格格式 (Format Cells)",
+      "keys": "Ctrl+1",
+      "keywords": [
+        "格式",
+        "单元格",
+        "format"
+      ]
+    },
+    {
+      "name": "输入当前日期 (Insert Date)",
+      "keys": "Ctrl+;",
+      "keywords": [
+        "日期",
+        "当前",
+        "date"
+      ]
+    },
+    {
+      "name": "输入当前时间 (Insert Time)",
+      "keys": "Ctrl+Shift+;",
+      "keywords": [
+        "时间",
+        "当前",
+        "time"
+      ]
+    },
+    {
+      "name": "编辑当前单元格 (Edit Cell)",
+      "keys": "F2",
+      "keywords": [
+        "编辑",
+        "单元格",
+        "edit"
+      ]
+    },
+    {
+      "name": "隐藏行 (Hide Rows)",
+      "keys": "Ctrl+9",
+      "keywords": [
+        "隐藏",
+        "行",
+        "hiderow"
+      ]
+    },
+    {
+      "name": "取消隐藏行 (Unhide Rows)",
+      "keys": "Ctrl+Shift+9",
+      "keywords": [
+        "取消",
+        "隐藏",
+        "行",
+        "unhide"
+      ]
+    },
+    {
+      "name": "隐藏列 (Hide Columns)",
+      "keys": "Ctrl+0",
+      "keywords": [
+        "隐藏",
+        "列",
+        "hidecol"
+      ]
+    },
+    {
+      "name": "新建工作表 (New Sheet)",
+      "keys": "Shift+F11",
+      "keywords": [
+        "新建",
+        "工作表",
+        "sheet"
+      ]
+    },
+    {
+      "name": "下一个工作表 (Next Sheet)",
+      "keys": "Ctrl+PageDown",
+      "keywords": [
+        "切换",
+        "工作表",
+        "下一个",
+        "next"
+      ]
+    },
+    {
+      "name": "上一个工作表 (Previous Sheet)",
+      "keys": "Ctrl+PageUp",
+      "keywords": [
+        "切换",
+        "工作表",
+        "上一个",
+        "prev"
+      ]
+    },
+    {
+      "name": "跳至数据底部 (Jump to Data End)",
+      "keys": "Ctrl+Down",
+      "keywords": [
+        "跳转",
+        "末尾",
+        "数据",
+        "底部"
+      ]
+    },
+    {
+      "name": "跳至最右侧数据 (Jump to Rightmost)",
+      "keys": "Ctrl+Right",
+      "keywords": [
+        "跳转",
+        "右侧",
+        "数据"
+      ]
+    },
+    {
+      "name": "显示/隐藏公式 (Show Formulas)",
+      "keys": "Ctrl+`",
+      "keywords": [
+        "公式",
+        "显示",
+        "查看",
+        "formula"
+      ]
+    },
+    {
+      "name": "重新计算 (Recalculate)",
+      "keys": "F9",
+      "keywords": [
+        "计算",
+        "重算",
+        "recalc"
+      ]
+    },
+    {
+      "name": "计算工作表 (Calculate Sheet)",
+      "keys": "Shift+F9",
+      "keywords": [
+        "计算",
+        "工作表",
+        "recalc"
+      ]
+    },
+    {
+      "name": "选择性粘贴 (Paste Special)",
+      "keys": "Ctrl+Alt+V",
+      "keywords": [
+        "选择性",
+        "粘贴",
+        "special"
+      ]
+    },
+    {
+      "name": "插入行/单元格 (Insert Cells)",
+      "keys": "Ctrl+Shift+=",
+      "keywords": [
+        "插入",
+        "行",
+        "单元格",
+        "insert"
+      ]
+    },
+    {
+      "name": "删除行/单元格 (Delete Cells)",
+      "keys": "Ctrl+-",
+      "keywords": [
+        "删除",
+        "行",
+        "单元格",
+        "delete"
+      ]
+    },
+    {
+      "name": "百分比格式 (Percent Format)",
+      "keys": "Ctrl+Shift+5",
+      "keywords": [
+        "百分比",
+        "格式",
+        "percent"
+      ]
+    },
+    {
+      "name": "货币格式 (Currency Format)",
+      "keys": "Ctrl+Shift+4",
+      "keywords": [
+        "货币",
+        "格式",
+        "currency"
+      ]
+    },
+    {
+      "name": "千位分隔格式 (Comma Format)",
+      "keys": "Ctrl+Shift+1",
+      "keywords": [
+        "千位",
+        "分隔",
+        "格式",
+        "comma"
+      ]
+    },
+    {
+      "name": "加粗 (Bold)",
+      "keys": "Ctrl+B",
+      "keywords": [
+        "加粗",
+        "粗体",
+        "bold"
+      ]
+    },
+    {
+      "name": "斜体 (Italic)",
+      "keys": "Ctrl+I",
+      "keywords": [
+        "斜体",
+        "italic"
+      ]
+    },
+    {
+      "name": "下划线 (Underline)",
+      "keys": "Ctrl+U",
+      "keywords": [
+        "下划线",
+        "underline"
+      ]
+    },
+    {
+      "name": "顶端对齐 (Top Align)",
+      "tab": "开始",
+      "path": [
+        "顶端对齐"
+      ],
+      "keywords": [
+        "顶端",
+        "对齐",
+        "top"
+      ]
+    },
+    {
+      "name": "垂直居中 (Middle Align)",
+      "tab": "开始",
+      "path": [
+        "垂直居中"
+      ],
+      "keywords": [
+        "垂直",
+        "居中",
+        "middle"
+      ]
+    },
+    {
+      "name": "底端对齐 (Bottom Align)",
+      "tab": "开始",
+      "path": [
+        "底端对齐"
+      ],
+      "keywords": [
+        "底端",
+        "对齐",
+        "bottom"
+      ]
+    },
+    {
+      "name": "文字方向 (Orientation)",
+      "tab": "开始",
+      "path": [
+        "方向"
+      ],
+      "keywords": [
+        "方向",
+        "旋转",
+        "竖排"
+      ]
+    },
+    {
+      "name": "自动换行开关 (Wrap Text)",
+      "tab": "开始",
+      "path": [
+        "自动换行"
+      ],
+      "keywords": [
+        "自动换行",
+        "换行",
+        "wrap"
+      ]
+    },
+    {
+      "name": "合并后居中 (Merge & Center)",
+      "tab": "开始",
+      "path": [
+        "合并后居中"
+      ],
+      "keywords": [
+        "合并",
+        "居中",
+        "merge"
+      ]
+    },
+    {
+      "name": "跨越合并 (Merge Across)",
+      "tab": "开始",
+      "path": [
+        "合并后居中",
+        "跨越合并"
+      ],
+      "keywords": [
+        "跨越",
+        "合并",
+        "mergeacross"
+      ],
+      "note": "合并后居中下拉"
+    },
+    {
+      "name": "取消合并单元格 (Unmerge)",
+      "tab": "开始",
+      "path": [
+        "合并后居中",
+        "取消单元格合并"
+      ],
+      "keywords": [
+        "取消",
+        "合并",
+        "unmerge"
+      ],
+      "note": "合并后居中下拉"
+    },
+    {
+      "name": "边框菜单 (Borders)",
+      "tab": "开始",
+      "path": [
+        "边框"
+      ],
+      "keywords": [
+        "边框",
+        "borders"
+      ]
+    },
+    {
+      "name": "填充颜色 (Fill Color)",
+      "tab": "开始",
+      "path": [
+        "填充颜色"
+      ],
+      "keywords": [
+        "填充",
+        "背景色",
+        "fill"
+      ]
+    },
+    {
+      "name": "字体颜色 (Font Color)",
+      "tab": "开始",
+      "path": [
+        "字体颜色"
+      ],
+      "keywords": [
+        "字体",
+        "颜色",
+        "fontcolor"
+      ]
+    },
+    {
+      "name": "增加小数位数 (Increase Decimal)",
+      "tab": "开始",
+      "path": [
+        "增加小数位数"
+      ],
+      "keywords": [
+        "增加",
+        "小数",
+        "decimal"
+      ]
+    },
+    {
+      "name": "减少小数位数 (Decrease Decimal)",
+      "tab": "开始",
+      "path": [
+        "减少小数位数"
+      ],
+      "keywords": [
+        "减少",
+        "小数",
+        "decimal"
+      ]
+    },
+    {
+      "name": "条件格式 (Conditional Formatting)",
+      "tab": "开始",
+      "path": [
+        "条件格式"
+      ],
+      "keywords": [
+        "条件",
+        "格式",
+        "conditional"
+      ]
+    },
+    {
+      "name": "套用表格格式 (Format as Table)",
+      "tab": "开始",
+      "path": [
+        "套用表格格式"
+      ],
+      "keywords": [
+        "套用",
+        "表格",
+        "样式"
+      ]
+    },
+    {
+      "name": "单元格样式 (Cell Styles)",
+      "tab": "开始",
+      "path": [
+        "单元格样式"
+      ],
+      "keywords": [
+        "单元格",
+        "样式",
+        "styles"
+      ]
+    },
+    {
+      "name": "格式菜单 (Format Menu)",
+      "tab": "开始",
+      "path": [
+        "格式"
+      ],
+      "keywords": [
+        "格式",
+        "行高",
+        "列宽",
+        "format"
+      ]
+    },
+    {
+      "name": "清除菜单 (Clear Menu)",
+      "tab": "开始",
+      "path": [
+        "清除"
+      ],
+      "keywords": [
+        "清除",
+        "内容",
+        "格式",
+        "clear"
+      ]
+    },
+    {
+      "name": "排序和筛选 (Sort & Filter)",
+      "tab": "开始",
+      "path": [
+        "排序和筛选"
+      ],
+      "keywords": [
+        "排序",
+        "筛选",
+        "sort"
+      ]
+    },
+    {
+      "name": "查找和选择 (Find & Select)",
+      "tab": "开始",
+      "path": [
+        "查找和选择"
+      ],
+      "keywords": [
+        "查找",
+        "选择",
+        "定位"
+      ]
+    },
+    {
+      "name": "定位条件 (Go To Special)",
+      "tab": "开始",
+      "path": [
+        "查找和选择",
+        "定位条件"
+      ],
+      "keywords": [
+        "定位条件",
+        "空值",
+        "可见单元格",
+        "gospecial"
+      ]
+    },
+    {
+      "name": "格式刷 (Format Painter)",
+      "tab": "开始",
+      "path": [
+        "格式刷"
+      ],
+      "keywords": [
+        "格式刷",
+        "painter"
+      ]
+    },
+    {
+      "name": "行高 (Row Height)",
+      "tab": "开始",
+      "path": [
+        "格式",
+        "行高"
+      ],
+      "keywords": [
+        "行高",
+        "rowheight"
+      ],
+      "note": "格式下拉"
+    },
+    {
+      "name": "列宽 (Column Width)",
+      "tab": "开始",
+      "path": [
+        "格式",
+        "列宽"
+      ],
+      "keywords": [
+        "列宽",
+        "columnwidth"
+      ],
+      "note": "格式下拉"
+    },
+    {
+      "name": "自动调整行高 (AutoFit Row)",
+      "tab": "开始",
+      "path": [
+        "格式",
+        "自动调整行高"
+      ],
+      "keywords": [
+        "自动",
+        "行高",
+        "autofit"
+      ],
+      "note": "格式下拉"
+    },
+    {
+      "name": "自动调整列宽 (AutoFit Column)",
+      "tab": "开始",
+      "path": [
+        "格式",
+        "自动调整列宽"
+      ],
+      "keywords": [
+        "自动",
+        "列宽",
+        "autofit"
+      ],
+      "note": "格式下拉"
+    },
+    {
+      "name": "数据透视表 (PivotTable)",
+      "tab": "插入",
+      "path": [
+        "数据透视表"
+      ],
+      "keywords": [
+        "透视",
+        "透视表",
+        "pivottable"
+      ]
+    },
+    {
+      "name": "插入图片 (Insert Picture)",
+      "tab": "插入",
+      "path": [
+        "图片"
+      ],
+      "keywords": [
+        "图片",
+        "picture"
+      ]
+    },
+    {
+      "name": "插入形状库 (Insert Shapes)",
+      "tab": "插入",
+      "path": [
+        "形状"
+      ],
+      "keywords": [
+        "形状",
+        "shapes"
+      ]
+    },
+    {
+      "name": "插入图标 (Insert Icons)",
+      "tab": "插入",
+      "path": [
+        "图标"
+      ],
+      "keywords": [
+        "图标",
+        "icons"
+      ]
+    },
+    {
+      "name": "插入SmartArt (Insert SmartArt)",
+      "tab": "插入",
+      "path": [
+        "SmartArt"
+      ],
+      "keywords": [
+        "smartart",
+        "图形"
+      ]
+    },
+    {
+      "name": "插入图表 (Insert Chart)",
+      "tab": "插入",
+      "path": [
+        "图表"
+      ],
+      "keywords": [
+        "图表",
+        "chart"
+      ]
+    },
+    {
+      "name": "插入屏幕截图 (Screenshot)",
+      "tab": "插入",
+      "path": [
+        "屏幕截图"
+      ],
+      "keywords": [
+        "截图",
+        "screenshot"
+      ]
+    },
+    {
+      "name": "迷你图 (Sparklines)",
+      "tab": "插入",
+      "path": [
+        "迷你图"
+      ],
+      "keywords": [
+        "迷你",
+        "图",
+        "sparkline"
+      ]
+    },
+    {
+      "name": "切片器 (Slicer)",
+      "tab": "插入",
+      "path": [
+        "切片器"
+      ],
+      "keywords": [
+        "切片器",
+        "筛选",
+        "slicer"
+      ]
+    },
+    {
+      "name": "插入文本框 (Text Box)",
+      "tab": "插入",
+      "path": [
+        "文本框"
+      ],
+      "keywords": [
+        "文本框",
+        "textbox"
+      ]
+    },
+    {
+      "name": "插入艺术字 (WordArt)",
+      "tab": "插入",
+      "path": [
+        "艺术字"
+      ],
+      "keywords": [
+        "艺术字",
+        "wordart"
+      ]
+    },
+    {
+      "name": "页眉和页脚 (Header & Footer)",
+      "tab": "插入",
+      "path": [
+        "页眉和页脚"
+      ],
+      "keywords": [
+        "页眉",
+        "页脚",
+        "header"
+      ]
+    },
+    {
+      "name": "插入对象 (Insert Object)",
+      "tab": "插入",
+      "path": [
+        "对象"
+      ],
+      "keywords": [
+        "对象",
+        "嵌入",
+        "object"
+      ]
+    },
+    {
+      "name": "插入符号 (Insert Symbol)",
+      "tab": "插入",
+      "path": [
+        "符号"
+      ],
+      "keywords": [
+        "符号",
+        "特殊字符",
+        "symbol"
+      ]
+    },
+    {
+      "name": "页边距 (Margins)",
+      "tab": "页面布局",
+      "path": [
+        "页边距"
+      ],
+      "keywords": [
+        "页边距",
+        "边距",
+        "margins"
+      ]
+    },
+    {
+      "name": "纸张方向 (Orientation)",
+      "tab": "页面布局",
+      "path": [
+        "纸张方向"
+      ],
+      "keywords": [
+        "纸张",
+        "方向",
+        "横版"
+      ]
+    },
+    {
+      "name": "纸张大小 (Paper Size)",
+      "tab": "页面布局",
+      "path": [
+        "纸张大小"
+      ],
+      "keywords": [
+        "纸张",
+        "大小",
+        "A4"
+      ]
+    },
+    {
+      "name": "打印区域 (Print Area)",
+      "tab": "页面布局",
+      "path": [
+        "打印区域"
+      ],
+      "keywords": [
+        "打印",
+        "区域",
+        "printarea"
+      ]
+    },
+    {
+      "name": "分隔符 (Breaks)",
+      "tab": "页面布局",
+      "path": [
+        "分隔符"
+      ],
+      "keywords": [
+        "分隔符",
+        "分页",
+        "breaks"
+      ]
+    },
+    {
+      "name": "打印标题 (Print Titles)",
+      "tab": "页面布局",
+      "path": [
+        "打印标题"
+      ],
+      "keywords": [
+        "打印",
+        "标题",
+        "每页",
+        "printtitle"
+      ]
+    },
+    {
+      "name": "背景 (Background)",
+      "tab": "页面布局",
+      "path": [
+        "背景"
+      ],
+      "keywords": [
+        "背景",
+        "图片",
+        "background"
+      ]
+    },
+    {
+      "name": "工作表网格线开关 (View Gridlines)",
+      "tab": "页面布局",
+      "path": [
+        "网格线"
+      ],
+      "keywords": [
+        "网格线",
+        "显示",
+        "gridlines"
+      ],
+      "note": "工作表选项"
+    },
+    {
+      "name": "插入函数 (Insert Function)",
+      "keys": "Shift+F3",
+      "keywords": [
+        "函数",
+        "插入函数",
+        "function"
+      ]
+    },
+    {
+      "name": "名称管理器 (Name Manager)",
+      "keys": "Ctrl+F3",
+      "keywords": [
+        "名称",
+        "管理器",
+        "namemanager"
+      ]
+    },
+    {
+      "name": "追踪引用单元格 (Trace Precedents)",
+      "keys": "Ctrl+[",
+      "keywords": [
+        "追踪",
+        "引用",
+        "来源",
+        "precedents"
+      ]
+    },
+    {
+      "name": "追踪从属单元格 (Trace Dependents)",
+      "keys": "Ctrl+]",
+      "keywords": [
+        "追踪",
+        "从属",
+        "引用",
+        "dependents"
+      ]
+    },
+    {
+      "name": "定义名称 (Define Name)",
+      "tab": "公式",
+      "path": [
+        "定义名称"
+      ],
+      "keywords": [
+        "定义",
+        "名称",
+        "define"
+      ]
+    },
+    {
+      "name": "用于公式 (Use in Formula)",
+      "tab": "公式",
+      "path": [
+        "用于公式"
+      ],
+      "keywords": [
+        "用于",
+        "公式",
+        "引用名称"
+      ]
+    },
+    {
+      "name": "错误检查 (Error Checking)",
+      "tab": "公式",
+      "path": [
+        "错误检查"
+      ],
+      "keywords": [
+        "错误",
+        "检查",
+        "error"
+      ]
+    },
+    {
+      "name": "计算选项 (Calculation Options)",
+      "tab": "公式",
+      "path": [
+        "计算选项"
+      ],
+      "keywords": [
+        "计算",
+        "选项",
+        "自动",
+        "手动"
+      ]
+    },
+    {
+      "name": "刷新全部 (Refresh All)",
+      "keys": "Ctrl+Alt+F5",
+      "keywords": [
+        "刷新",
+        "全部",
+        "refresh"
+      ]
+    },
+    {
+      "name": "快速填充 (Flash Fill)",
+      "keys": "Ctrl+E",
+      "keywords": [
+        "快速填充",
+        "智能填充",
+        "flashfill"
+      ]
+    },
+    {
+      "name": "组合 (Group Data)",
+      "keys": "Alt+Shift+Right",
+      "keywords": [
+        "组合",
+        "分级",
+        "group"
+      ],
+      "note": "数据组合"
+    },
+    {
+      "name": "取消组合 (Ungroup Data)",
+      "keys": "Alt+Shift+Left",
+      "keywords": [
+        "取消",
+        "组合",
+        "分级",
+        "ungroup"
+      ],
+      "note": "数据组合"
+    },
+    {
+      "name": "排序 (Sort)",
+      "tab": "数据",
+      "path": [
+        "排序"
+      ],
+      "keywords": [
+        "排序",
+        "sort"
+      ]
+    },
+    {
+      "name": "高级筛选 (Advanced Filter)",
+      "tab": "数据",
+      "path": [
+        "高级"
+      ],
+      "keywords": [
+        "高级",
+        "筛选",
+        "advanced"
+      ]
+    },
+    {
+      "name": "分列 (Text to Columns)",
+      "tab": "数据",
+      "path": [
+        "分列"
+      ],
+      "keywords": [
+        "分列",
+        "拆分",
+        "texttocolumns"
+      ]
+    },
+    {
+      "name": "数据验证 (Data Validation)",
+      "tab": "数据",
+      "path": [
+        "数据验证"
+      ],
+      "keywords": [
+        "验证",
+        "下拉列表",
+        "有效性",
+        "validation"
+      ]
+    },
+    {
+      "name": "合并计算 (Consolidate)",
+      "tab": "数据",
+      "path": [
+        "合并计算"
+      ],
+      "keywords": [
+        "合并",
+        "计算",
+        "汇总",
+        "consolidate"
+      ]
+    },
+    {
+      "name": "模拟分析 (What-If Analysis)",
+      "tab": "数据",
+      "path": [
+        "模拟分析"
+      ],
+      "keywords": [
+        "模拟",
+        "分析",
+        "单变量",
+        "whatif"
+      ]
+    },
+    {
+      "name": "分类汇总 (Subtotal)",
+      "tab": "数据",
+      "path": [
+        "分类汇总"
+      ],
+      "keywords": [
+        "分类",
+        "汇总",
+        "subtotal"
+      ]
+    },
+    {
+      "name": "获取数据 (Get Data)",
+      "tab": "数据",
+      "path": [
+        "获取数据"
+      ],
+      "keywords": [
+        "获取",
+        "数据",
+        "导入",
+        "powerquery"
+      ]
+    },
+    {
+      "name": "新建批注 (New Comment)",
+      "tab": "审阅",
+      "path": [
+        "新建批注"
+      ],
+      "keywords": [
+        "批注",
+        "注释",
+        "comment"
+      ]
+    },
+    {
+      "name": "保护工作表 (Protect Sheet)",
+      "tab": "审阅",
+      "path": [
+        "保护工作表"
+      ],
+      "keywords": [
+        "保护",
+        "工作表",
+        "protect"
+      ]
+    },
+    {
+      "name": "保护工作簿 (Protect Workbook)",
+      "tab": "审阅",
+      "path": [
+        "保护工作簿"
+      ],
+      "keywords": [
+        "保护",
+        "工作簿",
+        "protect"
+      ]
+    },
+    {
+      "name": "允许编辑区域 (Allow Edit Ranges)",
+      "tab": "审阅",
+      "path": [
+        "允许编辑区域"
+      ],
+      "keywords": [
+        "编辑",
+        "区域",
+        "权限"
+      ]
+    },
+    {
+      "name": "共享工作簿 (Share Workbook)",
+      "tab": "审阅",
+      "path": [
+        "共享工作簿"
+      ],
+      "keywords": [
+        "共享",
+        "工作簿",
+        "share"
+      ]
+    },
+    {
+      "name": "分页预览 (Page Break Preview)",
+      "tab": "视图",
+      "path": [
+        "分页预览"
+      ],
+      "keywords": [
+        "分页",
+        "预览",
+        "pagebreak"
+      ]
+    },
+    {
+      "name": "自定义视图 (Custom Views)",
+      "tab": "视图",
+      "path": [
+        "自定义视图"
+      ],
+      "keywords": [
+        "自定义",
+        "视图",
+        "customview"
+      ]
+    },
+    {
+      "name": "显示/隐藏网格线 (Gridlines)",
+      "tab": "视图",
+      "path": [
+        "网格线"
+      ],
+      "keywords": [
+        "网格线",
+        "gridlines"
+      ]
+    },
+    {
+      "name": "显示/隐藏编辑栏 (Formula Bar)",
+      "tab": "视图",
+      "path": [
+        "编辑栏"
+      ],
+      "keywords": [
+        "编辑栏",
+        "公式栏",
+        "bar"
+      ]
+    },
+    {
+      "name": "显示/隐藏标题 (Headings)",
+      "tab": "视图",
+      "path": [
+        "标题"
+      ],
+      "keywords": [
+        "标题",
+        "行列标",
+        "headings"
+      ]
+    },
+    {
+      "name": "缩放对话框 (Zoom)",
+      "tab": "视图",
+      "path": [
+        "缩放"
+      ],
+      "keywords": [
+        "缩放",
+        "比例",
+        "zoom"
+      ]
+    },
+    {
+      "name": "缩放到选定区域 (Zoom to Selection)",
+      "tab": "视图",
+      "path": [
+        "缩放到选定区域"
+      ],
+      "keywords": [
+        "缩放",
+        "选定",
+        "区域"
+      ]
+    },
+    {
+      "name": "冻结窗格 (Freeze Panes)",
+      "tab": "视图",
+      "path": [
+        "冻结窗格"
+      ],
+      "keywords": [
+        "冻结",
+        "窗格",
+        "freeze",
+        "固定"
+      ]
+    },
+    {
+      "name": "冻结首行 (Freeze Top Row)",
+      "tab": "视图",
+      "path": [
+        "冻结窗格",
+        "冻结首行"
+      ],
+      "keywords": [
+        "冻结",
+        "首行",
+        "第一行",
+        "固定"
+      ],
+      "note": "冻结窗格下拉"
+    },
+    {
+      "name": "冻结首列 (Freeze First Column)",
+      "tab": "视图",
+      "path": [
+        "冻结窗格",
+        "冻结首列"
+      ],
+      "keywords": [
+        "冻结",
+        "首列",
+        "第一列",
+        "固定"
+      ],
+      "note": "冻结窗格下拉"
+    },
+    {
+      "name": "拆分窗口 (Split)",
+      "tab": "视图",
+      "path": [
+        "拆分"
+      ],
+      "keywords": [
+        "拆分",
+        "分屏",
+        "split"
+      ]
+    },
+    {
+      "name": "隐藏工作簿 (Hide Window)",
+      "tab": "视图",
+      "path": [
+        "隐藏"
+      ],
+      "keywords": [
+        "隐藏",
+        "工作簿",
+        "窗口"
+      ]
+    },
+    {
+      "name": "取消隐藏 (Unhide)",
+      "tab": "视图",
+      "path": [
+        "取消隐藏"
+      ],
+      "keywords": [
+        "取消",
+        "隐藏",
+        "unhide"
+      ]
+    },
+    {
+      "name": "并排查看 (View Side by Side)",
+      "tab": "视图",
+      "path": [
+        "并排查看"
+      ],
+      "keywords": [
+        "并排",
+        "查看",
+        "sidebyside"
+      ]
+    },
+    {
+      "name": "宏对话框 (Macros)",
+      "keys": "Alt+F8",
+      "keywords": [
+        "宏",
+        "macros"
+      ]
+    }
+  ]
+}

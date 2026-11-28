@@ -1,0 +1,381 @@
+{
+  "app": "aftereffects",
+  "displayName": "AfterEffects",
+  "processes": [
+    "afterfx.exe"
+  ],
+  "commands": [
+    {
+      "name": "预览/暂停 (Preview/Pause)",
+      "keys": "Space",
+      "keywords": [
+        "播放",
+        "预览",
+        "暂停",
+        "preview"
+      ]
+    },
+    {
+      "name": "RAM预览 (RAM Preview)",
+      "keys": "Numpad0",
+      "keywords": [
+        "预览",
+        "渲染",
+        "ram"
+      ]
+    },
+    {
+      "name": "新建合成 (New Composition)",
+      "keys": "Ctrl+N",
+      "keywords": [
+        "新建",
+        "合成",
+        "composition"
+      ]
+    },
+    {
+      "name": "导入文件 (Import File)",
+      "keys": "Ctrl+I",
+      "keywords": [
+        "导入",
+        "素材",
+        "import"
+      ]
+    },
+    {
+      "name": "保存 (Save)",
+      "keys": "Ctrl+S",
+      "keywords": [
+        "保存",
+        "存盘",
+        "save"
+      ]
+    },
+    {
+      "name": "撤销 (Undo)",
+      "keys": "Ctrl+Z",
+      "keywords": [
+        "撤销",
+        "undo"
+      ]
+    },
+    {
+      "name": "重做 (Redo)",
+      "keys": "Ctrl+Shift+Z",
+      "keywords": [
+        "重做",
+        "redo"
+      ]
+    },
+    {
+      "name": "全选 (Select All)",
+      "keys": "Ctrl+A",
+      "keywords": [
+        "全选",
+        "selectall"
+      ]
+    },
+    {
+      "name": "取消全选 (Deselect All)",
+      "keys": "Ctrl+Shift+A",
+      "keywords": [
+        "取消",
+        "选择",
+        "deselect"
+      ]
+    },
+    {
+      "name": "删除所选图层 (Delete Layer)",
+      "keys": "Delete",
+      "keywords": [
+        "删除",
+        "图层",
+        "delete"
+      ]
+    },
+    {
+      "name": "复制图层 (Duplicate Layer)",
+      "keys": "Ctrl+D",
+      "keywords": [
+        "复制",
+        "图层",
+        "duplicate"
+      ]
+    },
+    {
+      "name": "拆分图层 (Split Layer)",
+      "keys": "Ctrl+Shift+D",
+      "keywords": [
+        "拆分",
+        "切开",
+        "图层",
+        "split"
+      ]
+    },
+    {
+      "name": "预合成 (Pre-compose)",
+      "keys": "Ctrl+Shift+C",
+      "keywords": [
+        "预合成",
+        "打包",
+        "嵌套",
+        "precompose"
+      ]
+    },
+    {
+      "name": "新建纯色 (New Solid)",
+      "keys": "Ctrl+Y",
+      "keywords": [
+        "纯色",
+        "新建",
+        "solid"
+      ]
+    },
+    {
+      "name": "纯色图层设置 (Solid Settings)",
+      "keys": "Ctrl+Shift+Y",
+      "keywords": [
+        "纯色",
+        "设置",
+        "solidsettings"
+      ]
+    },
+    {
+      "name": "新建调整图层 (Adjustment Layer)",
+      "keys": "Ctrl+Alt+Y",
+      "keywords": [
+        "调整",
+        "图层",
+        "adjustment"
+      ]
+    },
+    {
+      "name": "添加到渲染队列 (Add to Render Queue)",
+      "keys": "Ctrl+M",
+      "keywords": [
+        "渲染",
+        "导出",
+        "队列",
+        "render",
+        "导出视频"
+      ]
+    },
+    {
+      "name": "显现关键帧 (Show Keyframes)",
+      "keys": "U",
+      "keywords": [
+        "关键帧",
+        "动画",
+        "keyframe"
+      ]
+    },
+    {
+      "name": "显示所有已修改属性 (Show Modified Props)",
+      "keys": "U, U",
+      "keywords": [
+        "修改",
+        "属性",
+        "已修改"
+      ],
+      "note": "连按两次U"
+    },
+    {
+      "name": "位置属性 (Position)",
+      "keys": "P",
+      "keywords": [
+        "位置",
+        "position"
+      ]
+    },
+    {
+      "name": "缩放属性 (Scale)",
+      "keys": "S",
+      "keywords": [
+        "缩放",
+        "scale"
+      ]
+    },
+    {
+      "name": "旋转属性 (Rotation)",
+      "keys": "R",
+      "keywords": [
+        "旋转",
+        "rotation"
+      ]
+    },
+    {
+      "name": "不透明度属性 (Opacity)",
+      "keys": "T",
+      "keywords": [
+        "不透明",
+        "透明度",
+        "opacity"
+      ]
+    },
+    {
+      "name": "锚点属性 (Anchor Point)",
+      "keys": "A",
+      "keywords": [
+        "锚点",
+        "anchor"
+      ]
+    },
+    {
+      "name": "显示效果 (Show Effects)",
+      "keys": "E",
+      "keywords": [
+        "效果",
+        "effects"
+      ]
+    },
+    {
+      "name": "上一个关键帧 (Previous Keyframe)",
+      "keys": "J",
+      "keywords": [
+        "上一个",
+        "关键帧",
+        "prev"
+      ]
+    },
+    {
+      "name": "下一个关键帧 (Next Keyframe)",
+      "keys": "K",
+      "keywords": [
+        "下一个",
+        "关键帧",
+        "next"
+      ]
+    },
+    {
+      "name": "图表编辑器 (Graph Editor)",
+      "keys": "Shift+F3",
+      "keywords": [
+        "图表",
+        "曲线",
+        "graph"
+      ]
+    },
+    {
+      "name": "裁剪图层入点 (Trim In)",
+      "keys": "Alt+[",
+      "keywords": [
+        "裁剪",
+        "入点",
+        "修剪"
+      ],
+      "note": "播放头处"
+    },
+    {
+      "name": "裁剪图层出点 (Trim Out)",
+      "keys": "Alt+]",
+      "keywords": [
+        "裁剪",
+        "出点",
+        "修剪"
+      ],
+      "note": "播放头处"
+    },
+    {
+      "name": "工作区起点 (Work Area Start)",
+      "keys": "B",
+      "keywords": [
+        "工作区",
+        "起点",
+        "workarea"
+      ]
+    },
+    {
+      "name": "工作区终点 (Work Area End)",
+      "keys": "N",
+      "keywords": [
+        "工作区",
+        "终点",
+        "workarea"
+      ]
+    },
+    {
+      "name": "易缓动 (Easy Ease)",
+      "keys": "F9",
+      "keywords": [
+        "缓动",
+        "缓入",
+        "缓出",
+        "easyease"
+      ]
+    },
+    {
+      "name": "时间指示器到起点 (Go to Start)",
+      "keys": "Home",
+      "keywords": [
+        "起点",
+        "开头",
+        "home"
+      ]
+    },
+    {
+      "name": "时间指示器到终点 (Go to End)",
+      "keys": "End",
+      "keywords": [
+        "终点",
+        "末尾",
+        "end"
+      ]
+    },
+    {
+      "name": "选择工具 (Selection Tool)",
+      "keys": "V",
+      "keywords": [
+        "选择",
+        "工具",
+        "selection"
+      ]
+    },
+    {
+      "name": "旋转工具 (Rotation Tool)",
+      "keys": "W",
+      "keywords": [
+        "旋转",
+        "工具",
+        "rotate"
+      ]
+    },
+    {
+      "name": "抓手工具 (Hand Tool)",
+      "keys": "H",
+      "keywords": [
+        "抓手",
+        "工具",
+        "hand"
+      ]
+    },
+    {
+      "name": "缩放工具 (Zoom Tool)",
+      "keys": "Z",
+      "keywords": [
+        "缩放",
+        "工具",
+        "zoom"
+      ]
+    },
+    {
+      "name": "轴心点工具 (Pan Behind)",
+      "keys": "Y",
+      "keywords": [
+        "轴心",
+        "后方",
+        "panbehind"
+      ]
+    },
+    {
+      "name": "摄像机工具 (Camera Tool)",
+      "keys": "C",
+      "keywords": [
+        "摄像机",
+        "相机",
+        "工具",
+        "camera"
+      ],
+      "note": "循环切换摄像机工具"
+    }
+  ]
+}

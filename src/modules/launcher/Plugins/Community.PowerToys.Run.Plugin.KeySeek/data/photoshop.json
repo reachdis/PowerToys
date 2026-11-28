@@ -1,0 +1,499 @@
+{
+  "app": "photoshop",
+  "displayName": "Photoshop",
+  "processes": [
+    "photoshop.exe"
+  ],
+  "commands": [
+    {
+      "name": "移动工具 (Move Tool)",
+      "keys": "V",
+      "keywords": [
+        "移动",
+        "工具",
+        "move"
+      ]
+    },
+    {
+      "name": "画笔工具 (Brush Tool)",
+      "keys": "B",
+      "keywords": [
+        "画笔",
+        "工具",
+        "brush"
+      ]
+    },
+    {
+      "name": "橡皮擦工具 (Eraser)",
+      "keys": "E",
+      "keywords": [
+        "橡皮",
+        "擦除",
+        "eraser"
+      ]
+    },
+    {
+      "name": "文字工具 (Type Tool)",
+      "keys": "T",
+      "keywords": [
+        "文字",
+        "文本",
+        "text"
+      ]
+    },
+    {
+      "name": "套索工具 (Lasso)",
+      "keys": "L",
+      "keywords": [
+        "套索",
+        "lasso"
+      ]
+    },
+    {
+      "name": "快速选择/魔棒 (Quick Selection/Wand)",
+      "keys": "W",
+      "keywords": [
+        "选择",
+        "魔棒",
+        "快速选择",
+        "wand"
+      ]
+    },
+    {
+      "name": "裁剪工具 (Crop)",
+      "keys": "C",
+      "keywords": [
+        "裁剪",
+        "crop"
+      ]
+    },
+    {
+      "name": "吸管工具 (Eyedropper)",
+      "keys": "I",
+      "keywords": [
+        "吸管",
+        "取色",
+        "eyedropper"
+      ]
+    },
+    {
+      "name": "仿制图章 (Clone Stamp)",
+      "keys": "S",
+      "keywords": [
+        "仿制",
+        "图章",
+        "clone"
+      ]
+    },
+    {
+      "name": "修复画笔 (Healing Brush)",
+      "keys": "J",
+      "keywords": [
+        "修复",
+        "污点",
+        "heal"
+      ]
+    },
+    {
+      "name": "渐变/油漆桶 (Gradient/Bucket)",
+      "keys": "G",
+      "keywords": [
+        "渐变",
+        "油漆",
+        "gradient"
+      ]
+    },
+    {
+      "name": "形状工具 (Shape)",
+      "keys": "U",
+      "keywords": [
+        "形状",
+        "shape"
+      ]
+    },
+    {
+      "name": "默认黑白前景/背景 (Default Colors)",
+      "keys": "D",
+      "keywords": [
+        "默认",
+        "黑白",
+        "前景",
+        "背景"
+      ]
+    },
+    {
+      "name": "交换前景/背景色 (Swap Colors)",
+      "keys": "X",
+      "keywords": [
+        "交换",
+        "前景",
+        "背景",
+        "swap"
+      ]
+    },
+    {
+      "name": "撤销 (Undo)",
+      "keys": "Ctrl+Z",
+      "keywords": [
+        "撤销",
+        "undo",
+        "上一步"
+      ]
+    },
+    {
+      "name": "重做 (Redo)",
+      "keys": "Ctrl+Shift+Z",
+      "keywords": [
+        "重做",
+        "redo"
+      ]
+    },
+    {
+      "name": "自由变换 (Free Transform)",
+      "keys": "Ctrl+T",
+      "keywords": [
+        "变换",
+        "缩放",
+        "旋转",
+        "transform"
+      ]
+    },
+    {
+      "name": "复制图层 (Duplicate Layer)",
+      "keys": "Ctrl+J",
+      "keywords": [
+        "复制",
+        "图层",
+        "duplicate"
+      ]
+    },
+    {
+      "name": "新建图层 (New Layer)",
+      "keys": "Ctrl+Shift+N",
+      "keywords": [
+        "新建",
+        "图层",
+        "layer"
+      ]
+    },
+    {
+      "name": "图层编组 (Group Layers)",
+      "keys": "Ctrl+G",
+      "keywords": [
+        "编组",
+        "图层",
+        "group"
+      ]
+    },
+    {
+      "name": "取消编组 (Ungroup)",
+      "keys": "Ctrl+Shift+G",
+      "keywords": [
+        "取消",
+        "编组",
+        "ungroup"
+      ]
+    },
+    {
+      "name": "向下合并图层 (Merge Down)",
+      "keys": "Ctrl+E",
+      "keywords": [
+        "合并",
+        "图层",
+        "merge"
+      ]
+    },
+    {
+      "name": "合并可见图层 (Merge Visible)",
+      "keys": "Ctrl+Shift+E",
+      "keywords": [
+        "合并",
+        "可见",
+        "merge"
+      ]
+    },
+    {
+      "name": "盖印图层 (Stamp Visible)",
+      "keys": "Ctrl+Shift+Alt+E",
+      "keywords": [
+        "盖印",
+        "图层",
+        "stamp"
+      ]
+    },
+    {
+      "name": "取消选区 (Deselect)",
+      "keys": "Ctrl+D",
+      "keywords": [
+        "取消",
+        "选区",
+        "deselect"
+      ]
+    },
+    {
+      "name": "全选 (Select All)",
+      "keys": "Ctrl+A",
+      "keywords": [
+        "全选",
+        "selectall"
+      ]
+    },
+    {
+      "name": "反选 (Invert Selection)",
+      "keys": "Ctrl+Shift+I",
+      "keywords": [
+        "反选",
+        "反向",
+        "invert"
+      ]
+    },
+    {
+      "name": "羽化 (Feather)",
+      "keys": "Shift+F6",
+      "keywords": [
+        "羽化",
+        "feather"
+      ]
+    },
+    {
+      "name": "填充对话框 (Fill Dialog)",
+      "keys": "Shift+F5",
+      "keywords": [
+        "填充",
+        "fill"
+      ]
+    },
+    {
+      "name": "前景色填充 (Fill Foreground)",
+      "keys": "Alt+Backspace",
+      "keywords": [
+        "填充",
+        "前景",
+        "fill"
+      ]
+    },
+    {
+      "name": "反相 (Invert Colors)",
+      "keys": "Ctrl+I",
+      "keywords": [
+        "反相",
+        "颜色反转",
+        "invert",
+        "反色"
+      ]
+    },
+    {
+      "name": "曲线 (Curves)",
+      "keys": "Ctrl+M",
+      "keywords": [
+        "曲线",
+        "curves"
+      ]
+    },
+    {
+      "name": "色阶 (Levels)",
+      "keys": "Ctrl+L",
+      "keywords": [
+        "色阶",
+        "levels"
+      ]
+    },
+    {
+      "name": "色相/饱和度 (Hue/Saturation)",
+      "keys": "Ctrl+U",
+      "keywords": [
+        "色相",
+        "饱和度",
+        "hue"
+      ]
+    },
+    {
+      "name": "色彩平衡 (Color Balance)",
+      "keys": "Ctrl+B",
+      "keywords": [
+        "色彩",
+        "平衡",
+        "balance"
+      ]
+    },
+    {
+      "name": "液化 (Liquify)",
+      "keys": "Ctrl+Shift+X",
+      "keywords": [
+        "液化",
+        "liquify"
+      ]
+    },
+    {
+      "name": "存储为 (Save As)",
+      "keys": "Ctrl+Shift+S",
+      "keywords": [
+        "存储",
+        "另存",
+        "saveas"
+      ]
+    },
+    {
+      "name": "存储为Web格式 (Save for Web)",
+      "keys": "Ctrl+Shift+Alt+S",
+      "keywords": [
+        "web",
+        "导出",
+        "网页格式",
+        "存储"
+      ]
+    },
+    {
+      "name": "显示/隐藏标尺 (Rulers)",
+      "keys": "Ctrl+R",
+      "keywords": [
+        "标尺",
+        "ruler"
+      ]
+    },
+    {
+      "name": "显示/隐藏网格 (Grid)",
+      "keys": "Ctrl+'",
+      "keywords": [
+        "网格",
+        "grid"
+      ]
+    },
+    {
+      "name": "显示/隐藏面板 (Toggle Panels)",
+      "keys": "Tab",
+      "keywords": [
+        "面板",
+        "界面",
+        "panels"
+      ]
+    },
+    {
+      "name": "放大视图 (Zoom In)",
+      "keys": "Ctrl+=",
+      "keywords": [
+        "放大",
+        "缩放",
+        "zoomin"
+      ]
+    },
+    {
+      "name": "缩小视图 (Zoom Out)",
+      "keys": "Ctrl+-",
+      "keywords": [
+        "缩小",
+        "缩放",
+        "zoomout"
+      ]
+    },
+    {
+      "name": "适应屏幕 (Fit on Screen)",
+      "keys": "Ctrl+0",
+      "keywords": [
+        "适应",
+        "屏幕",
+        "fit"
+      ]
+    },
+    {
+      "name": "实际像素100% (100% Zoom)",
+      "keys": "Ctrl+1",
+      "keywords": [
+        "实际",
+        "像素",
+        "百分之百",
+        "100"
+      ]
+    },
+    {
+      "name": "画笔变小 (Brush Smaller)",
+      "keys": "[",
+      "keywords": [
+        "画笔",
+        "变小",
+        "brush"
+      ]
+    },
+    {
+      "name": "画笔变大 (Brush Bigger)",
+      "keys": "]",
+      "keywords": [
+        "画笔",
+        "变大",
+        "brush"
+      ]
+    },
+    {
+      "name": "图像大小 (Image Size)",
+      "keys": "Alt+Ctrl+I",
+      "keywords": [
+        "图像",
+        "大小",
+        "尺寸",
+        "resize"
+      ]
+    },
+    {
+      "name": "画布大小 (Canvas Size)",
+      "keys": "Alt+Ctrl+C",
+      "keywords": [
+        "画布",
+        "大小",
+        "canvas"
+      ]
+    },
+    {
+      "name": "Camera Raw滤镜 (Camera Raw Filter)",
+      "keys": "Shift+Ctrl+A",
+      "keywords": [
+        "cameraraw",
+        "滤镜",
+        "raw"
+      ]
+    },
+    {
+      "name": "自动对齐图层 (Auto-Align Layers)",
+      "tab": "",
+      "path": [
+        "编辑",
+        "自动对齐图层"
+      ],
+      "keywords": [
+        "对齐",
+        "图层",
+        "拼接",
+        "全景"
+      ],
+      "note": "菜单触发"
+    },
+    {
+      "name": "转换为智能对象 (Convert to Smart Object)",
+      "tab": "",
+      "path": [
+        "图层",
+        "智能对象",
+        "转换为智能对象"
+      ],
+      "keywords": [
+        "智能对象",
+        "转换",
+        "smartobject"
+      ],
+      "note": "菜单触发"
+    },
+    {
+      "name": "清除参考线 (Clear Guides)",
+      "tab": "",
+      "path": [
+        "视图",
+        "清除参考线"
+      ],
+      "keywords": [
+        "清除",
+        "参考线",
+        "clearguides"
+      ],
+      "note": "菜单触发"
+    }
+  ]
+}

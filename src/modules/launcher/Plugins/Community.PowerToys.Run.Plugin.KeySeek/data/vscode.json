@@ -1,0 +1,528 @@
+{
+  "app": "vscode",
+  "displayName": "VSCode",
+  "processes": [
+    "code.exe"
+  ],
+  "commands": [
+    {
+      "name": "命令面板 (Command Palette)",
+      "keys": "Ctrl+Shift+P",
+      "keywords": [
+        "命令",
+        "面板",
+        "所有命令",
+        "palette"
+      ],
+      "note": "F1 同效"
+    },
+    {
+      "name": "快速打开文件 (Quick Open)",
+      "keys": "Ctrl+P",
+      "keywords": [
+        "打开",
+        "文件",
+        "跳转",
+        "quickopen"
+      ]
+    },
+    {
+      "name": "新建文件 (New File)",
+      "keys": "Ctrl+N",
+      "keywords": [
+        "新建",
+        "文件",
+        "new"
+      ]
+    },
+    {
+      "name": "打开文件 (Open File)",
+      "keys": "Ctrl+O",
+      "keywords": [
+        "打开",
+        "open"
+      ]
+    },
+    {
+      "name": "保存 (Save)",
+      "keys": "Ctrl+S",
+      "keywords": [
+        "保存",
+        "save"
+      ]
+    },
+    {
+      "name": "另存为 (Save As)",
+      "keys": "Ctrl+Shift+S",
+      "keywords": [
+        "另存",
+        "saveas"
+      ]
+    },
+    {
+      "name": "关闭编辑器 (Close Editor)",
+      "keys": "Ctrl+W",
+      "keywords": [
+        "关闭",
+        "编辑器",
+        "close"
+      ]
+    },
+    {
+      "name": "恢复关闭的编辑器 (Reopen Editor)",
+      "keys": "Ctrl+Shift+T",
+      "keywords": [
+        "恢复",
+        "关闭",
+        "撤销"
+      ]
+    },
+    {
+      "name": "新建窗口 (New Window)",
+      "keys": "Ctrl+Shift+N",
+      "keywords": [
+        "新建",
+        "窗口"
+      ]
+    },
+    {
+      "name": "集成终端 (Integrated Terminal)",
+      "keys": "Ctrl+`",
+      "keywords": [
+        "终端",
+        "terminal",
+        "命令行"
+      ]
+    },
+    {
+      "name": "新建终端 (New Terminal)",
+      "keys": "Ctrl+Shift+`",
+      "keywords": [
+        "新建",
+        "终端",
+        "terminal"
+      ]
+    },
+    {
+      "name": "侧边栏开关 (Toggle Sidebar)",
+      "keys": "Ctrl+B",
+      "keywords": [
+        "侧边栏",
+        "隐藏",
+        "sidebar"
+      ]
+    },
+    {
+      "name": "底部面板开关 (Toggle Panel)",
+      "keys": "Ctrl+J",
+      "keywords": [
+        "面板",
+        "输出",
+        "控制台",
+        "panel"
+      ]
+    },
+    {
+      "name": "资源管理器视图 (Explorer View)",
+      "keys": "Ctrl+Shift+E",
+      "keywords": [
+        "资源",
+        "文件列表",
+        "explorer"
+      ]
+    },
+    {
+      "name": "全局搜索视图 (Search View)",
+      "keys": "Ctrl+Shift+F",
+      "keywords": [
+        "全局",
+        "搜索",
+        "跨文件",
+        "search"
+      ]
+    },
+    {
+      "name": "全局替换 (Replace in Files)",
+      "keys": "Ctrl+Shift+H",
+      "keywords": [
+        "全局",
+        "替换",
+        "跨文件"
+      ]
+    },
+    {
+      "name": "源代码管理 (Source Control)",
+      "keys": "Ctrl+Shift+G",
+      "keywords": [
+        "git",
+        "源代码",
+        "版本"
+      ]
+    },
+    {
+      "name": "扩展市场 (Extensions)",
+      "keys": "Ctrl+Shift+X",
+      "keywords": [
+        "扩展",
+        "插件",
+        "extensions"
+      ]
+    },
+    {
+      "name": "调试视图 (Run and Debug)",
+      "keys": "Ctrl+Shift+D",
+      "keywords": [
+        "调试",
+        "debug"
+      ]
+    },
+    {
+      "name": "问题面板 (Problems)",
+      "keys": "Ctrl+Shift+M",
+      "keywords": [
+        "问题",
+        "错误",
+        "警告",
+        "problems"
+      ]
+    },
+    {
+      "name": "输出面板 (Output)",
+      "keys": "Ctrl+Shift+U",
+      "keywords": [
+        "输出",
+        "output"
+      ]
+    },
+    {
+      "name": "Markdown预览 (Markdown Preview)",
+      "keys": "Ctrl+Shift+V",
+      "keywords": [
+        "markdown",
+        "预览",
+        "preview"
+      ]
+    },
+    {
+      "name": "Markdown侧边预览 (Preview to Side)",
+      "keys": "Ctrl+K, V",
+      "keywords": [
+        "markdown",
+        "预览",
+        "侧边"
+      ]
+    },
+    {
+      "name": "禅模式 (Zen Mode)",
+      "keys": "Ctrl+K, Z",
+      "keywords": [
+        "禅",
+        "专注",
+        "全屏写作",
+        "zen"
+      ]
+    },
+    {
+      "name": "删除行 (Delete Line)",
+      "keys": "Ctrl+Shift+K",
+      "keywords": [
+        "删除",
+        "行",
+        "deleteline"
+      ]
+    },
+    {
+      "name": "下方插入行 (Insert Line Below)",
+      "keys": "Ctrl+Enter",
+      "keywords": [
+        "插入",
+        "行",
+        "下方"
+      ]
+    },
+    {
+      "name": "上方插入行 (Insert Line Above)",
+      "keys": "Ctrl+Shift+Enter",
+      "keywords": [
+        "插入",
+        "行",
+        "上方"
+      ]
+    },
+    {
+      "name": "上移行 (Move Line Up)",
+      "keys": "Alt+Up",
+      "keywords": [
+        "上移",
+        "行",
+        "moveup"
+      ]
+    },
+    {
+      "name": "下移行 (Move Line Down)",
+      "keys": "Alt+Down",
+      "keywords": [
+        "下移",
+        "行",
+        "movedown"
+      ]
+    },
+    {
+      "name": "复制行 (Copy Line Up/Down)",
+      "keys": "Shift+Alt+Down",
+      "keywords": [
+        "复制",
+        "行",
+        "copyline"
+      ]
+    },
+    {
+      "name": "注释行 (Toggle Line Comment)",
+      "keys": "Ctrl+/",
+      "keywords": [
+        "注释",
+        "comment"
+      ]
+    },
+    {
+      "name": "块注释 (Block Comment)",
+      "keys": "Shift+Alt+A",
+      "keywords": [
+        "块注释",
+        "注释",
+        "blockcomment"
+      ]
+    },
+    {
+      "name": "增加缩进 (Indent)",
+      "keys": "Ctrl+]",
+      "keywords": [
+        "缩进",
+        "增加",
+        "indent"
+      ]
+    },
+    {
+      "name": "减少缩进 (Outdent)",
+      "keys": "Ctrl+[",
+      "keywords": [
+        "缩进",
+        "减少",
+        "outdent"
+      ]
+    },
+    {
+      "name": "选中下一个相同词 (Add Next Match)",
+      "keys": "Ctrl+D",
+      "keywords": [
+        "选中",
+        "相同",
+        "下一个",
+        "多光标"
+      ]
+    },
+    {
+      "name": "选中所有相同词 (Select All Matches)",
+      "keys": "Ctrl+Shift+L",
+      "keywords": [
+        "选中",
+        "所有",
+        "相同",
+        "多光标"
+      ]
+    },
+    {
+      "name": "添加上方光标 (Add Cursor Above)",
+      "keys": "Ctrl+Alt+Up",
+      "keywords": [
+        "光标",
+        "上方",
+        "多光标"
+      ]
+    },
+    {
+      "name": "添加下方光标 (Add Cursor Below)",
+      "keys": "Ctrl+Alt+Down",
+      "keywords": [
+        "光标",
+        "下方",
+        "多光标"
+      ]
+    },
+    {
+      "name": "跳到行 (Go to Line)",
+      "keys": "Ctrl+G",
+      "keywords": [
+        "跳转",
+        "行号",
+        "goto"
+      ]
+    },
+    {
+      "name": "跳到符号 (Go to Symbol)",
+      "keys": "Ctrl+Shift+O",
+      "keywords": [
+        "跳转",
+        "符号",
+        "函数",
+        "symbol"
+      ]
+    },
+    {
+      "name": "转到定义 (Go to Definition)",
+      "keys": "F12",
+      "keywords": [
+        "定义",
+        "跳转",
+        "定义",
+        "definition",
+        "查看定义"
+      ]
+    },
+    {
+      "name": "速览定义 (Peek Definition)",
+      "keys": "Alt+F12",
+      "keywords": [
+        "速览",
+        "定义",
+        "peek"
+      ]
+    },
+    {
+      "name": "查找引用 (Find References)",
+      "keys": "Shift+F12",
+      "keywords": [
+        "引用",
+        "references"
+      ]
+    },
+    {
+      "name": "重命名符号 (Rename Symbol)",
+      "keys": "F2",
+      "keywords": [
+        "重命名",
+        "符号",
+        "变量",
+        "rename"
+      ]
+    },
+    {
+      "name": "快速修复 (Quick Fix)",
+      "keys": "Ctrl+.",
+      "keywords": [
+        "修复",
+        "灯泡",
+        "quickfix"
+      ]
+    },
+    {
+      "name": "触发建议 (Trigger Suggest)",
+      "keys": "Ctrl+Space",
+      "keywords": [
+        "建议",
+        "补全",
+        "提示",
+        "suggest"
+      ],
+      "note": "可能与输入法切换冲突"
+    },
+    {
+      "name": "替换 (Replace)",
+      "keys": "Ctrl+H",
+      "keywords": [
+        "替换",
+        "replace"
+      ]
+    },
+    {
+      "name": "格式化文档 (Format Document)",
+      "keys": "Shift+Alt+F",
+      "keywords": [
+        "格式化",
+        "美化",
+        "format"
+      ]
+    },
+    {
+      "name": "自动换行开关 (Toggle Word Wrap)",
+      "keys": "Alt+Z",
+      "keywords": [
+        "换行",
+        "自动换行",
+        "wrap"
+      ]
+    },
+    {
+      "name": "切换编辑器 (Switch Editor)",
+      "keys": "Ctrl+Tab",
+      "keywords": [
+        "切换",
+        "编辑器",
+        "最近"
+      ]
+    },
+    {
+      "name": "启动调试 (Start Debug)",
+      "keys": "F5",
+      "keywords": [
+        "启动",
+        "调试",
+        "运行",
+        "debug"
+      ]
+    },
+    {
+      "name": "运行不调试 (Run Without Debug)",
+      "keys": "Ctrl+F5",
+      "keywords": [
+        "运行",
+        "不调试",
+        "run"
+      ]
+    },
+    {
+      "name": "切换断点 (Toggle Breakpoint)",
+      "keys": "F9",
+      "keywords": [
+        "断点",
+        "breakpoint"
+      ]
+    },
+    {
+      "name": "单步跳过 (Step Over)",
+      "keys": "F10",
+      "keywords": [
+        "单步",
+        "跳过",
+        "stepover"
+      ]
+    },
+    {
+      "name": "单步进入 (Step Into)",
+      "keys": "F11",
+      "keywords": [
+        "单步",
+        "进入",
+        "stepinto"
+      ]
+    },
+    {
+      "name": "单步跳出 (Step Out)",
+      "keys": "Shift+F11",
+      "keywords": [
+        "单步",
+        "跳出",
+        "stepout"
+      ]
+    },
+    {
+      "name": "停止调试 (Stop Debug)",
+      "keys": "Shift+F5",
+      "keywords": [
+        "停止",
+        "调试",
+        "stop"
+      ]
+    }
+  ]
+}

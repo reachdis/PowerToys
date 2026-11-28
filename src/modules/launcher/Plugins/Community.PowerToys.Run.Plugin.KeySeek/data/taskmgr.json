@@ -1,0 +1,48 @@
+{
+  "app": "taskmgr",
+  "displayName": "任务管理器",
+  "processes": [
+    "taskmgr.exe"
+  ],
+  "commands": [
+    {
+      "name": "刷新 (Refresh)",
+      "keys": "F5",
+      "keywords": [
+        "刷新",
+        "refresh"
+      ]
+    },
+    {
+      "name": "结束任务 (End Task)",
+      "keys": "Delete",
+      "keywords": [
+        "结束",
+        "任务",
+        "进程",
+        "杀掉",
+        "endtask",
+        "强制结束"
+      ],
+      "note": "先在进程列表选中"
+    },
+    {
+      "name": "切换窗格 (Switch Pane)",
+      "keys": "Tab",
+      "keywords": [
+        "切换",
+        "窗格",
+        "tab"
+      ]
+    },
+    {
+      "name": "切换标签页 (Switch Tabs)",
+      "keys": "Ctrl+Tab",
+      "keywords": [
+        "切换",
+        "标签",
+        "选项卡"
+      ]
+    }
+  ]
+}

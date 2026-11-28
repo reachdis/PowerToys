@@ -1,0 +1,1396 @@
+{
+  "app": "word",
+  "displayName": "Word",
+  "processes": [
+    "winword.exe"
+  ],
+  "commands": [
+    {
+      "name": "新建文档 (New Document)",
+      "keys": "Ctrl+N",
+      "keywords": [
+        "新建",
+        "文档",
+        "new"
+      ]
+    },
+    {
+      "name": "打开文档 (Open)",
+      "keys": "Ctrl+O",
+      "keywords": [
+        "打开",
+        "open"
+      ]
+    },
+    {
+      "name": "保存 (Save)",
+      "keys": "Ctrl+S",
+      "keywords": [
+        "保存",
+        "存盘",
+        "save"
+      ]
+    },
+    {
+      "name": "另存为 (Save As)",
+      "keys": "F12",
+      "keywords": [
+        "另存",
+        "saveas"
+      ]
+    },
+    {
+      "name": "打印 (Print)",
+      "keys": "Ctrl+P",
+      "keywords": [
+        "打印",
+        "print"
+      ]
+    },
+    {
+      "name": "关闭文档 (Close)",
+      "keys": "Ctrl+W",
+      "keywords": [
+        "关闭",
+        "close"
+      ]
+    },
+    {
+      "name": "撤销 (Undo)",
+      "keys": "Ctrl+Z",
+      "keywords": [
+        "撤销",
+        "undo",
+        "上一步"
+      ]
+    },
+    {
+      "name": "重做/重复 (Redo/Repeat)",
+      "keys": "Ctrl+Y",
+      "keywords": [
+        "重做",
+        "重复",
+        "redo"
+      ]
+    },
+    {
+      "name": "查找 (Find)",
+      "keys": "Ctrl+F",
+      "keywords": [
+        "查找",
+        "搜索",
+        "find"
+      ]
+    },
+    {
+      "name": "替换 (Replace)",
+      "keys": "Ctrl+H",
+      "keywords": [
+        "替换",
+        "replace"
+      ]
+    },
+    {
+      "name": "定位 (Go To)",
+      "keys": "Ctrl+G",
+      "keywords": [
+        "定位",
+        "跳转",
+        "goto"
+      ]
+    },
+    {
+      "name": "加粗 (Bold)",
+      "keys": "Ctrl+B",
+      "keywords": [
+        "加粗",
+        "粗体",
+        "bold"
+      ]
+    },
+    {
+      "name": "斜体 (Italic)",
+      "keys": "Ctrl+I",
+      "keywords": [
+        "斜体",
+        "italic"
+      ]
+    },
+    {
+      "name": "下划线 (Underline)",
+      "keys": "Ctrl+U",
+      "keywords": [
+        "下划线",
+        "underline"
+      ]
+    },
+    {
+      "name": "上标 (Superscript)",
+      "keys": "Ctrl+Shift+=",
+      "keywords": [
+        "上标",
+        "superscript"
+      ]
+    },
+    {
+      "name": "下标 (Subscript)",
+      "keys": "Ctrl+=",
+      "keywords": [
+        "下标",
+        "subscript"
+      ]
+    },
+    {
+      "name": "居中对齐 (Center)",
+      "keys": "Ctrl+E",
+      "keywords": [
+        "居中",
+        "对齐",
+        "center"
+      ]
+    },
+    {
+      "name": "左对齐 (Align Left)",
+      "keys": "Ctrl+L",
+      "keywords": [
+        "左对齐",
+        "对齐",
+        "left"
+      ]
+    },
+    {
+      "name": "右对齐 (Align Right)",
+      "keys": "Ctrl+R",
+      "keywords": [
+        "右对齐",
+        "对齐",
+        "right"
+      ]
+    },
+    {
+      "name": "两端对齐 (Justify)",
+      "keys": "Ctrl+J",
+      "keywords": [
+        "两端",
+        "对齐",
+        "justify"
+      ]
+    },
+    {
+      "name": "增大字号 (Increase Font Size)",
+      "keys": "Ctrl+Shift+]",
+      "keywords": [
+        "增大",
+        "字号",
+        "字体"
+      ]
+    },
+    {
+      "name": "减小字号 (Decrease Font Size)",
+      "keys": "Ctrl+Shift+[",
+      "keywords": [
+        "减小",
+        "字号",
+        "字体"
+      ]
+    },
+    {
+      "name": "单倍行距 (Single Spacing)",
+      "keys": "Ctrl+1",
+      "keywords": [
+        "行距",
+        "单倍",
+        "spacing"
+      ]
+    },
+    {
+      "name": "双倍行距 (Double Spacing)",
+      "keys": "Ctrl+2",
+      "keywords": [
+        "行距",
+        "双倍",
+        "spacing"
+      ]
+    },
+    {
+      "name": "1.5倍行距 (1.5 Spacing)",
+      "keys": "Ctrl+5",
+      "keywords": [
+        "行距",
+        "一点五",
+        "spacing"
+      ]
+    },
+    {
+      "name": "插入分页符 (Page Break)",
+      "keys": "Ctrl+Enter",
+      "keywords": [
+        "分页",
+        "插入",
+        "pagebreak"
+      ]
+    },
+    {
+      "name": "插入超链接 (Hyperlink)",
+      "keys": "Ctrl+K",
+      "keywords": [
+        "超链接",
+        "链接",
+        "hyperlink"
+      ]
+    },
+    {
+      "name": "插入公式 (Equation)",
+      "keys": "Alt+=",
+      "keywords": [
+        "公式",
+        "数学公式",
+        "equation"
+      ]
+    },
+    {
+      "name": "插入脚注 (Insert Footnote)",
+      "keys": "Alt+Ctrl+F",
+      "keywords": [
+        "脚注",
+        "footnote"
+      ]
+    },
+    {
+      "name": "插入尾注 (Insert Endnote)",
+      "keys": "Alt+Ctrl+D",
+      "keywords": [
+        "尾注",
+        "endnote"
+      ]
+    },
+    {
+      "name": "显示/隐藏编辑标记 (Formatting Marks)",
+      "keys": "Ctrl+Shift+8",
+      "keywords": [
+        "编辑标记",
+        "段落标记",
+        "显示隐藏"
+      ]
+    },
+    {
+      "name": "全选 (Select All)",
+      "keys": "Ctrl+A",
+      "keywords": [
+        "全选",
+        "selectall"
+      ]
+    },
+    {
+      "name": "复制格式 (Copy Formatting)",
+      "keys": "Ctrl+Shift+C",
+      "keywords": [
+        "复制",
+        "格式",
+        "copyformat"
+      ]
+    },
+    {
+      "name": "粘贴格式 (Paste Formatting)",
+      "keys": "Ctrl+Shift+V",
+      "keywords": [
+        "粘贴",
+        "格式",
+        "pasteformat"
+      ]
+    },
+    {
+      "name": "选择性粘贴 (Paste Special)",
+      "keys": "Ctrl+Alt+V",
+      "keywords": [
+        "选择性",
+        "粘贴",
+        "special"
+      ]
+    },
+    {
+      "name": "检查拼写 (Spelling)",
+      "keys": "F7",
+      "keywords": [
+        "拼写",
+        "检查",
+        "spell",
+        "校对"
+      ]
+    },
+    {
+      "name": "同义词库 (Thesaurus)",
+      "keys": "Shift+F7",
+      "keywords": [
+        "同义词",
+        "近义词",
+        "thesaurus"
+      ]
+    },
+    {
+      "name": "开/关修订 (Track Changes)",
+      "keys": "Ctrl+Shift+E",
+      "keywords": [
+        "修订",
+        "审阅",
+        "trackchanges"
+      ]
+    },
+    {
+      "name": "更新域 (Update Fields)",
+      "keys": "F9",
+      "keywords": [
+        "更新",
+        "域",
+        "field"
+      ]
+    },
+    {
+      "name": "打印视图 (Print Layout View)",
+      "keys": "Ctrl+Alt+P",
+      "keywords": [
+        "视图",
+        "打印",
+        "printview"
+      ]
+    },
+    {
+      "name": "大纲视图 (Outline View)",
+      "keys": "Ctrl+Alt+O",
+      "keywords": [
+        "大纲",
+        "视图",
+        "outline"
+      ]
+    },
+    {
+      "name": "草稿视图 (Draft View)",
+      "keys": "Ctrl+Alt+N",
+      "keywords": [
+        "草稿",
+        "视图",
+        "draft"
+      ]
+    },
+    {
+      "name": "应用样式 (Apply Style)",
+      "keys": "Ctrl+Shift+S",
+      "keywords": [
+        "样式",
+        "style"
+      ]
+    },
+    {
+      "name": "标题1 (Heading 1)",
+      "keys": "Ctrl+Alt+1",
+      "keywords": [
+        "标题",
+        "一级",
+        "heading"
+      ]
+    },
+    {
+      "name": "标题2 (Heading 2)",
+      "keys": "Ctrl+Alt+2",
+      "keywords": [
+        "标题",
+        "二级",
+        "heading"
+      ]
+    },
+    {
+      "name": "标题3 (Heading 3)",
+      "keys": "Ctrl+Alt+3",
+      "keywords": [
+        "标题",
+        "三级",
+        "heading"
+      ]
+    },
+    {
+      "name": "提升标题级别 (Promote)",
+      "keys": "Alt+Shift+Left",
+      "keywords": [
+        "提升",
+        "升级",
+        "级别",
+        "promote"
+      ],
+      "note": "大纲/标题段落"
+    },
+    {
+      "name": "降低标题级别 (Demote)",
+      "keys": "Alt+Shift+Right",
+      "keywords": [
+        "降低",
+        "降级",
+        "级别",
+        "demote"
+      ],
+      "note": "大纲/标题段落"
+    },
+    {
+      "name": "项目符号列表 (Bullet List)",
+      "keys": "Ctrl+Shift+L",
+      "keywords": [
+        "项目符号",
+        "列表",
+        "bullet"
+      ]
+    },
+    {
+      "name": "宏对话框 (Macros)",
+      "keys": "Alt+F8",
+      "keywords": [
+        "宏",
+        "macros"
+      ]
+    },
+    {
+      "name": "拼音指南 (Phonetic Guide)",
+      "tab": "开始",
+      "path": [
+        "拼音指南"
+      ],
+      "keywords": [
+        "拼音",
+        "注音",
+        "guide"
+      ]
+    },
+    {
+      "name": "字符边框 (Character Border)",
+      "tab": "开始",
+      "path": [
+        "字符边框"
+      ],
+      "keywords": [
+        "字符",
+        "边框",
+        "加框"
+      ]
+    },
+    {
+      "name": "删除线 (Strikethrough)",
+      "tab": "开始",
+      "path": [
+        "删除线"
+      ],
+      "keywords": [
+        "删除线",
+        "strikethrough"
+      ]
+    },
+    {
+      "name": "文本效果 (Text Effects)",
+      "tab": "开始",
+      "path": [
+        "文本效果"
+      ],
+      "keywords": [
+        "文本",
+        "效果",
+        "art"
+      ]
+    },
+    {
+      "name": "突出显示 (Highlight)",
+      "tab": "开始",
+      "path": [
+        "突出显示"
+      ],
+      "keywords": [
+        "突出",
+        "高亮",
+        "highlight"
+      ]
+    },
+    {
+      "name": "字体颜色 (Font Color)",
+      "tab": "开始",
+      "path": [
+        "字体颜色"
+      ],
+      "keywords": [
+        "字体",
+        "颜色",
+        "fontcolor"
+      ]
+    },
+    {
+      "name": "更改大小写 (Change Case)",
+      "tab": "开始",
+      "path": [
+        "更改大小写"
+      ],
+      "keywords": [
+        "大小写",
+        "更改",
+        "case"
+      ]
+    },
+    {
+      "name": "带圈字符 (Enclosed Characters)",
+      "tab": "开始",
+      "path": [
+        "带圈字符"
+      ],
+      "keywords": [
+        "带圈",
+        "圈号",
+        "字符"
+      ]
+    },
+    {
+      "name": "多级列表 (Multilevel List)",
+      "tab": "开始",
+      "path": [
+        "多级列表"
+      ],
+      "keywords": [
+        "多级",
+        "列表",
+        "multilevel"
+      ]
+    },
+    {
+      "name": "行距菜单 (Line Spacing Menu)",
+      "tab": "开始",
+      "path": [
+        "行距"
+      ],
+      "keywords": [
+        "行距",
+        "spacing"
+      ]
+    },
+    {
+      "name": "中文版式 (Asian Layout)",
+      "tab": "开始",
+      "path": [
+        "中文版式"
+      ],
+      "keywords": [
+        "中文",
+        "版式",
+        "纵横"
+      ]
+    },
+    {
+      "name": "段落底纹 (Shading)",
+      "tab": "开始",
+      "path": [
+        "底纹"
+      ],
+      "keywords": [
+        "底纹",
+        "背景色",
+        "shading"
+      ]
+    },
+    {
+      "name": "边框菜单 (Borders)",
+      "tab": "开始",
+      "path": [
+        "边框"
+      ],
+      "keywords": [
+        "边框",
+        "borders"
+      ]
+    },
+    {
+      "name": "选择窗格 (Selection Pane)",
+      "tab": "开始",
+      "path": [
+        "选择",
+        "选择窗格"
+      ],
+      "keywords": [
+        "选择窗格",
+        "对象管理",
+        "pane"
+      ]
+    },
+    {
+      "name": "格式刷 (Format Painter)",
+      "tab": "开始",
+      "path": [
+        "格式刷"
+      ],
+      "keywords": [
+        "格式刷",
+        "painter"
+      ]
+    },
+    {
+      "name": "样式库 (Styles Gallery)",
+      "tab": "开始",
+      "path": [
+        "其他"
+      ],
+      "keywords": [
+        "样式",
+        "styles"
+      ],
+      "note": "样式下拉"
+    },
+    {
+      "name": "插入封面 (Cover Page)",
+      "tab": "插入",
+      "path": [
+        "封面"
+      ],
+      "keywords": [
+        "封面",
+        "cover"
+      ]
+    },
+    {
+      "name": "插入空白页 (Blank Page)",
+      "tab": "插入",
+      "path": [
+        "空白页"
+      ],
+      "keywords": [
+        "空白",
+        "页",
+        "blank"
+      ]
+    },
+    {
+      "name": "插入表格 (Insert Table)",
+      "tab": "插入",
+      "path": [
+        "表格"
+      ],
+      "keywords": [
+        "表格",
+        "table"
+      ]
+    },
+    {
+      "name": "插入图片 (Insert Picture)",
+      "tab": "插入",
+      "path": [
+        "图片"
+      ],
+      "keywords": [
+        "图片",
+        "picture"
+      ]
+    },
+    {
+      "name": "插入形状库 (Insert Shapes)",
+      "tab": "插入",
+      "path": [
+        "形状"
+      ],
+      "keywords": [
+        "形状",
+        "shapes"
+      ]
+    },
+    {
+      "name": "插入图标 (Insert Icons)",
+      "tab": "插入",
+      "path": [
+        "图标"
+      ],
+      "keywords": [
+        "图标",
+        "icons"
+      ]
+    },
+    {
+      "name": "插入SmartArt (Insert SmartArt)",
+      "tab": "插入",
+      "path": [
+        "SmartArt"
+      ],
+      "keywords": [
+        "smartart",
+        "图形"
+      ]
+    },
+    {
+      "name": "插入图表 (Insert Chart)",
+      "tab": "插入",
+      "path": [
+        "图表"
+      ],
+      "keywords": [
+        "图表",
+        "chart"
+      ]
+    },
+    {
+      "name": "插入屏幕截图 (Screenshot)",
+      "tab": "插入",
+      "path": [
+        "屏幕截图"
+      ],
+      "keywords": [
+        "截图",
+        "屏幕截图",
+        "screenshot"
+      ]
+    },
+    {
+      "name": "插入视频 (Insert Video)",
+      "tab": "插入",
+      "path": [
+        "视频"
+      ],
+      "keywords": [
+        "视频",
+        "video"
+      ]
+    },
+    {
+      "name": "插入音频 (Insert Audio)",
+      "tab": "插入",
+      "path": [
+        "音频"
+      ],
+      "keywords": [
+        "音频",
+        "声音",
+        "audio"
+      ]
+    },
+    {
+      "name": "屏幕录制 (Screen Recording)",
+      "tab": "插入",
+      "path": [
+        "屏幕录制"
+      ],
+      "keywords": [
+        "录屏",
+        "屏幕录制",
+        "record"
+      ]
+    },
+    {
+      "name": "插入页眉 (Header)",
+      "tab": "插入",
+      "path": [
+        "页眉"
+      ],
+      "keywords": [
+        "页眉",
+        "header"
+      ]
+    },
+    {
+      "name": "插入页脚 (Footer)",
+      "tab": "插入",
+      "path": [
+        "页脚"
+      ],
+      "keywords": [
+        "页脚",
+        "footer"
+      ]
+    },
+    {
+      "name": "插入页码 (Page Number)",
+      "tab": "插入",
+      "path": [
+        "页码"
+      ],
+      "keywords": [
+        "页码",
+        "pagenumber"
+      ]
+    },
+    {
+      "name": "插入文本框 (Text Box)",
+      "tab": "插入",
+      "path": [
+        "文本框"
+      ],
+      "keywords": [
+        "文本框",
+        "textbox"
+      ]
+    },
+    {
+      "name": "插入艺术字 (WordArt)",
+      "tab": "插入",
+      "path": [
+        "艺术字"
+      ],
+      "keywords": [
+        "艺术字",
+        "wordart"
+      ]
+    },
+    {
+      "name": "首字下沉 (Drop Cap)",
+      "tab": "插入",
+      "path": [
+        "首字下沉"
+      ],
+      "keywords": [
+        "首字",
+        "下沉",
+        "dropcap"
+      ]
+    },
+    {
+      "name": "签名行 (Signature Line)",
+      "tab": "插入",
+      "path": [
+        "签名行"
+      ],
+      "keywords": [
+        "签名",
+        "signature"
+      ]
+    },
+    {
+      "name": "日期和时间 (Date & Time)",
+      "tab": "插入",
+      "path": [
+        "日期和时间"
+      ],
+      "keywords": [
+        "日期",
+        "时间",
+        "datetime"
+      ]
+    },
+    {
+      "name": "插入对象 (Insert Object)",
+      "tab": "插入",
+      "path": [
+        "对象"
+      ],
+      "keywords": [
+        "对象",
+        "嵌入",
+        "object"
+      ]
+    },
+    {
+      "name": "插入符号 (Insert Symbol)",
+      "tab": "插入",
+      "path": [
+        "符号"
+      ],
+      "keywords": [
+        "符号",
+        "特殊字符",
+        "symbol"
+      ]
+    },
+    {
+      "name": "编号 (Numbering)",
+      "tab": "插入",
+      "path": [
+        "编号"
+      ],
+      "keywords": [
+        "编号",
+        "numbering"
+      ]
+    },
+    {
+      "name": "水印 (Watermark)",
+      "tab": "设计",
+      "path": [
+        "水印"
+      ],
+      "keywords": [
+        "水印",
+        "watermark"
+      ]
+    },
+    {
+      "name": "页面颜色 (Page Color)",
+      "tab": "设计",
+      "path": [
+        "页面颜色"
+      ],
+      "keywords": [
+        "页面",
+        "颜色",
+        "背景"
+      ]
+    },
+    {
+      "name": "页面边框 (Page Borders)",
+      "tab": "设计",
+      "path": [
+        "页面边框"
+      ],
+      "keywords": [
+        "页面",
+        "边框",
+        "pageborder"
+      ]
+    },
+    {
+      "name": "主题库 (Themes)",
+      "tab": "设计",
+      "path": [
+        "主题"
+      ],
+      "keywords": [
+        "主题",
+        "theme"
+      ]
+    },
+    {
+      "name": "页边距 (Margins)",
+      "tab": "布局",
+      "path": [
+        "页边距"
+      ],
+      "keywords": [
+        "页边距",
+        "边距",
+        "margins"
+      ]
+    },
+    {
+      "name": "纸张方向 (Orientation)",
+      "tab": "布局",
+      "path": [
+        "纸张方向"
+      ],
+      "keywords": [
+        "纸张",
+        "方向",
+        "横版",
+        "竖版"
+      ]
+    },
+    {
+      "name": "纸张大小 (Paper Size)",
+      "tab": "布局",
+      "path": [
+        "纸张大小"
+      ],
+      "keywords": [
+        "纸张",
+        "大小",
+        "A4",
+        "papersize"
+      ]
+    },
+    {
+      "name": "分栏 (Columns)",
+      "tab": "布局",
+      "path": [
+        "分栏"
+      ],
+      "keywords": [
+        "分栏",
+        "栏",
+        "columns"
+      ]
+    },
+    {
+      "name": "分隔符 (Breaks)",
+      "tab": "布局",
+      "path": [
+        "分隔符"
+      ],
+      "keywords": [
+        "分隔符",
+        "分节",
+        "分页",
+        "breaks"
+      ]
+    },
+    {
+      "name": "文字方向-页面 (Text Direction)",
+      "tab": "布局",
+      "path": [
+        "文字方向"
+      ],
+      "keywords": [
+        "文字",
+        "方向",
+        "竖排"
+      ]
+    },
+    {
+      "name": "目录 (Table of Contents)",
+      "tab": "引用",
+      "path": [
+        "目录"
+      ],
+      "keywords": [
+        "目录",
+        "toc"
+      ]
+    },
+    {
+      "name": "添加文字到大纲 (Add Text)",
+      "tab": "引用",
+      "path": [
+        "添加文字"
+      ],
+      "keywords": [
+        "目录",
+        "级别",
+        "addtext"
+      ]
+    },
+    {
+      "name": "更新目录 (Update TOC)",
+      "tab": "引用",
+      "path": [
+        "更新目录"
+      ],
+      "keywords": [
+        "更新",
+        "目录",
+        "updatetoc"
+      ]
+    },
+    {
+      "name": "题注 (Caption)",
+      "tab": "引用",
+      "path": [
+        "题注"
+      ],
+      "keywords": [
+        "题注",
+        "caption"
+      ]
+    },
+    {
+      "name": "交叉引用 (Cross Reference)",
+      "tab": "引用",
+      "path": [
+        "交叉引用"
+      ],
+      "keywords": [
+        "交叉",
+        "引用",
+        "crossref"
+      ]
+    },
+    {
+      "name": "插入索引 (Index)",
+      "tab": "引用",
+      "path": [
+        "插入索引"
+      ],
+      "keywords": [
+        "索引",
+        "index"
+      ]
+    },
+    {
+      "name": "书签 (Bookmark)",
+      "tab": "插入",
+      "path": [
+        "书签"
+      ],
+      "keywords": [
+        "书签",
+        "bookmark"
+      ]
+    },
+    {
+      "name": "信封 (Envelopes)",
+      "tab": "邮件",
+      "path": [
+        "信封"
+      ],
+      "keywords": [
+        "信封",
+        "envelopes"
+      ]
+    },
+    {
+      "name": "标签 (Labels)",
+      "tab": "邮件",
+      "path": [
+        "标签"
+      ],
+      "keywords": [
+        "标签",
+        "labels"
+      ]
+    },
+    {
+      "name": "开始邮件合并 (Start Mail Merge)",
+      "tab": "邮件",
+      "path": [
+        "开始邮件合并"
+      ],
+      "keywords": [
+        "邮件",
+        "合并",
+        "mailmerge"
+      ]
+    },
+    {
+      "name": "选择收件人 (Select Recipients)",
+      "tab": "邮件",
+      "path": [
+        "选择收件人"
+      ],
+      "keywords": [
+        "收件人",
+        "数据源",
+        "recipients"
+      ]
+    },
+    {
+      "name": "插入合并域 (Insert Merge Field)",
+      "tab": "邮件",
+      "path": [
+        "插入合并域"
+      ],
+      "keywords": [
+        "合并",
+        "域",
+        "mergefield"
+      ]
+    },
+    {
+      "name": "预览结果 (Preview Results)",
+      "tab": "邮件",
+      "path": [
+        "预览结果"
+      ],
+      "keywords": [
+        "预览",
+        "结果",
+        "preview"
+      ]
+    },
+    {
+      "name": "完成并合并 (Finish & Merge)",
+      "tab": "邮件",
+      "path": [
+        "完成并合并"
+      ],
+      "keywords": [
+        "完成",
+        "合并",
+        "输出",
+        "finish"
+      ]
+    },
+    {
+      "name": "字数统计 (Word Count)",
+      "tab": "审阅",
+      "path": [
+        "字数统计"
+      ],
+      "keywords": [
+        "字数",
+        "统计",
+        "字数统计"
+      ]
+    },
+    {
+      "name": "新建批注 (New Comment)",
+      "tab": "审阅",
+      "path": [
+        "新建批注"
+      ],
+      "keywords": [
+        "批注",
+        "注释",
+        "comment"
+      ]
+    },
+    {
+      "name": "显示批注 (Show Comments)",
+      "tab": "审阅",
+      "path": [
+        "显示批注"
+      ],
+      "keywords": [
+        "显示",
+        "批注",
+        "comment"
+      ]
+    },
+    {
+      "name": "删除批注 (Delete Comment)",
+      "tab": "审阅",
+      "path": [
+        "删除"
+      ],
+      "keywords": [
+        "删除",
+        "批注",
+        "delete"
+      ],
+      "note": "删除下拉"
+    },
+    {
+      "name": "上一条批注 (Previous Comment)",
+      "tab": "审阅",
+      "path": [
+        "上一条"
+      ],
+      "keywords": [
+        "上一条",
+        "批注",
+        "previous"
+      ]
+    },
+    {
+      "name": "下一条批注 (Next Comment)",
+      "tab": "审阅",
+      "path": [
+        "下一条"
+      ],
+      "keywords": [
+        "下一条",
+        "批注",
+        "next"
+      ]
+    },
+    {
+      "name": "限制编辑 (Restrict Editing)",
+      "tab": "审阅",
+      "path": [
+        "限制编辑"
+      ],
+      "keywords": [
+        "限制",
+        "编辑",
+        "保护",
+        "restrict"
+      ]
+    },
+    {
+      "name": "比较文档 (Compare)",
+      "tab": "审阅",
+      "path": [
+        "比较"
+      ],
+      "keywords": [
+        "比较",
+        "文档",
+        "compare"
+      ]
+    },
+    {
+      "name": "翻译 (Translate)",
+      "tab": "审阅",
+      "path": [
+        "翻译"
+      ],
+      "keywords": [
+        "翻译",
+        "translate"
+      ]
+    },
+    {
+      "name": "导航窗格 (Navigation Pane)",
+      "tab": "视图",
+      "path": [
+        "导航窗格"
+      ],
+      "keywords": [
+        "导航",
+        "窗格",
+        "目录侧栏",
+        "navigation"
+      ]
+    },
+    {
+      "name": "显示标尺 (Ruler)",
+      "tab": "视图",
+      "path": [
+        "标尺"
+      ],
+      "keywords": [
+        "标尺",
+        "ruler"
+      ]
+    },
+    {
+      "name": "显示网格线 (Gridlines)",
+      "tab": "视图",
+      "path": [
+        "网格线"
+      ],
+      "keywords": [
+        "网格",
+        "gridlines"
+      ]
+    },
+    {
+      "name": "缩放对话框 (Zoom)",
+      "tab": "视图",
+      "path": [
+        "缩放"
+      ],
+      "keywords": [
+        "缩放",
+        "比例",
+        "zoom"
+      ]
+    },
+    {
+      "name": "单页显示 (One Page)",
+      "tab": "视图",
+      "path": [
+        "100%"
+      ],
+      "keywords": [
+        "单页",
+        "百分百",
+        "100"
+      ]
+    },
+    {
+      "name": "多页显示 (Multiple Pages)",
+      "tab": "视图",
+      "path": [
+        "多页"
+      ],
+      "keywords": [
+        "多页",
+        "multiple"
+      ]
+    },
+    {
+      "name": "拆分窗口 (Split)",
+      "keys": "Ctrl+Alt+S",
+      "keywords": [
+        "拆分",
+        "分屏",
+        "split"
+      ]
+    },
+    {
+      "name": "并排查看 (View Side by Side)",
+      "tab": "视图",
+      "path": [
+        "并排查看"
+      ],
+      "keywords": [
+        "并排",
+        "查看",
+        "sidebyside"
+      ]
+    },
+    {
+      "name": "阅读视图 (Reading View)",
+      "tab": "视图",
+      "path": [
+        "阅读视图"
+      ],
+      "keywords": [
+        "阅读",
+        "视图",
+        "reading"
+      ]
+    }
+  ]
+}

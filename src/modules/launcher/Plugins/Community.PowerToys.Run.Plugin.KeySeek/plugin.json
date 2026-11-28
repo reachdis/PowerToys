@@ -1,0 +1,13 @@
+{
+  "ID": "6E1F2A34-9C0D-4B7A-8E52-3D91C2F4A7B8",
+  "ActionKeyword": "hk",
+  "IsGlobal": true,
+  "Name": "KeySeek",
+  "Author": "RD",
+  "Version": "0.1.0",
+  "Language": "csharp",
+  "Website": "https://github.com/reachdis/KeySeek",
+  "ExecuteFileName": "Community.PowerToys.Run.Plugin.KeySeek.dll",
+  "IcoPathDark": "Images\\app.dark.png",
+  "IcoPathLight": "Images\\app.light.png"
+}

@@ -180,6 +180,7 @@
             "RunPlugins\\Uri\\Microsoft.Plugin.Uri.dll",
             "RunPlugins\\WindowWalker\\Microsoft.Plugin.WindowWalker.dll",
             "RunPlugins\\UnitConverter\\Community.PowerToys.Run.Plugin.UnitConverter.dll",
+            "RunPlugins\\KeySeek\\Community.PowerToys.Run.Plugin.KeySeek.dll",
             "RunPlugins\\VSCodeWorkspaces\\Community.PowerToys.Run.Plugin.VSCodeWorkspaces.dll",
             "RunPlugins\\Service\\Microsoft.PowerToys.Run.Plugin.Service.dll",
             "RunPlugins\\System\\Microsoft.PowerToys.Run.Plugin.System.dll",
