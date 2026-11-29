@@ -132,7 +132,9 @@ namespace Community.PowerToys.Run.Plugin.KeySeek
 
             if ((token.StartsWith(kw, StringComparison.Ordinal) && kw.Length >= 2) || kw.StartsWith(token, StringComparison.Ordinal))
             {
-                return TierPrefix;
+                // 前缀越接近完整词越相关:按关键词与查询的长度差衰减,"form"→format(6) 排在 formatting(4) 前
+                int extra = Math.Abs(kw.Length - token.Length);
+                return Math.Max(TierContains, TierPrefix - extra / 3);
             }
 
             if ((token.Contains(kw) && kw.Length >= 2) || (kw.Contains(token) && token.Length >= 2))
