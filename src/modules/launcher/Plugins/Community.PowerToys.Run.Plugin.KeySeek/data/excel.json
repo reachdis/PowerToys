@@ -11,7 +11,8 @@
       "keywords": [
         "新建",
         "工作簿",
-        "new"
+        "new",
+        "workbook"
       ]
     },
     {
@@ -36,7 +37,9 @@
       "keys": "F12",
       "keywords": [
         "另存",
-        "saveas"
+        "saveas",
+        "save",
+        "as"
       ]
     },
     {
@@ -70,7 +73,8 @@
       "keywords": [
         "重做",
         "重复",
-        "redo"
+        "redo",
+        "repeat"
       ]
     },
     {
@@ -78,7 +82,9 @@
       "keys": "F4",
       "keywords": [
         "重复",
-        "repeat"
+        "repeat",
+        "last",
+        "action"
       ]
     },
     {
@@ -88,7 +94,9 @@
         "绝对",
         "引用",
         "锁定",
-        "reference"
+        "reference",
+        "toggle",
+        "absolute"
       ],
       "note": "编辑公式时",
       "noteEn": "While editing a formula"
@@ -115,7 +123,8 @@
       "keywords": [
         "定位",
         "跳转",
-        "goto"
+        "goto",
+        "go"
       ]
     },
     {
@@ -123,7 +132,8 @@
       "keys": "Ctrl+A",
       "keywords": [
         "全选",
-        "selectall"
+        "selectall",
+        "select"
       ]
     },
     {
@@ -132,7 +142,8 @@
       "keywords": [
         "筛选",
         "filter",
-        "过滤"
+        "过滤",
+        "toggle"
       ]
     },
     {
@@ -141,7 +152,8 @@
       "keywords": [
         "表格",
         "创建",
-        "table"
+        "table",
+        "create"
       ]
     },
     {
@@ -150,7 +162,9 @@
       "keywords": [
         "向下",
         "填充",
-        "filldown"
+        "filldown",
+        "fill",
+        "down"
       ]
     },
     {
@@ -159,7 +173,9 @@
       "keywords": [
         "向右",
         "填充",
-        "fillright"
+        "fillright",
+        "fill",
+        "right"
       ]
     },
     {
@@ -168,7 +184,8 @@
       "keywords": [
         "求和",
         "自动求和",
-        "sum"
+        "sum",
+        "autosum"
       ]
     },
     {
@@ -177,7 +194,8 @@
       "keywords": [
         "换行",
         "单元格",
-        "wrap"
+        "wrap",
+        "line"
       ]
     },
     {
@@ -186,7 +204,8 @@
       "keywords": [
         "格式",
         "单元格",
-        "format"
+        "format",
+        "cells"
       ]
     },
     {
@@ -195,7 +214,8 @@
       "keywords": [
         "日期",
         "当前",
-        "date"
+        "date",
+        "insert"
       ]
     },
     {
@@ -204,7 +224,8 @@
       "keywords": [
         "时间",
         "当前",
-        "time"
+        "time",
+        "insert"
       ]
     },
     {
@@ -213,7 +234,8 @@
       "keywords": [
         "编辑",
         "单元格",
-        "edit"
+        "edit",
+        "cell"
       ]
     },
     {
@@ -222,7 +244,9 @@
       "keywords": [
         "隐藏",
         "行",
-        "hiderow"
+        "hiderow",
+        "hide",
+        "rows"
       ]
     },
     {
@@ -232,7 +256,8 @@
         "取消",
         "隐藏",
         "行",
-        "unhide"
+        "unhide",
+        "rows"
       ]
     },
     {
@@ -241,7 +266,9 @@
       "keywords": [
         "隐藏",
         "列",
-        "hidecol"
+        "hidecol",
+        "hide",
+        "columns"
       ]
     },
     {
@@ -250,7 +277,8 @@
       "keywords": [
         "新建",
         "工作表",
-        "sheet"
+        "sheet",
+        "new"
       ]
     },
     {
@@ -260,7 +288,8 @@
         "切换",
         "工作表",
         "下一个",
-        "next"
+        "next",
+        "sheet"
       ]
     },
     {
@@ -270,7 +299,9 @@
         "切换",
         "工作表",
         "上一个",
-        "prev"
+        "prev",
+        "previous",
+        "sheet"
       ]
     },
     {
@@ -304,7 +335,9 @@
         "公式",
         "显示",
         "查看",
-        "formula"
+        "formula",
+        "show",
+        "formulas"
       ]
     },
     {
@@ -313,7 +346,8 @@
       "keywords": [
         "计算",
         "重算",
-        "recalc"
+        "recalc",
+        "recalculate"
       ]
     },
     {
@@ -322,7 +356,9 @@
       "keywords": [
         "计算",
         "工作表",
-        "recalc"
+        "recalc",
+        "calculate",
+        "sheet"
       ]
     },
     {
@@ -331,7 +367,8 @@
       "keywords": [
         "选择性",
         "粘贴",
-        "special"
+        "special",
+        "paste"
       ]
     },
     {
@@ -341,7 +378,8 @@
         "插入",
         "行",
         "单元格",
-        "insert"
+        "insert",
+        "cells"
       ]
     },
     {
@@ -351,7 +389,8 @@
         "删除",
         "行",
         "单元格",
-        "delete"
+        "delete",
+        "cells"
       ]
     },
     {
@@ -360,7 +399,8 @@
       "keywords": [
         "百分比",
         "格式",
-        "percent"
+        "percent",
+        "format"
       ]
     },
     {
@@ -369,7 +409,8 @@
       "keywords": [
         "货币",
         "格式",
-        "currency"
+        "currency",
+        "format"
       ]
     },
     {
@@ -379,7 +420,8 @@
         "千位",
         "分隔",
         "格式",
-        "comma"
+        "comma",
+        "format"
       ]
     },
     {
@@ -416,7 +458,8 @@
       "keywords": [
         "顶端",
         "对齐",
-        "top"
+        "top",
+        "align"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -436,7 +479,8 @@
       "keywords": [
         "垂直",
         "居中",
-        "middle"
+        "middle",
+        "align"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -456,7 +500,8 @@
       "keywords": [
         "底端",
         "对齐",
-        "bottom"
+        "bottom",
+        "align"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -497,7 +542,8 @@
       "keywords": [
         "自动换行",
         "换行",
-        "wrap"
+        "wrap",
+        "text"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -517,7 +563,8 @@
       "keywords": [
         "合并",
         "居中",
-        "merge"
+        "merge",
+        "center"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -538,7 +585,9 @@
       "keywords": [
         "跨越",
         "合并",
-        "mergeacross"
+        "mergeacross",
+        "merge",
+        "across"
       ],
       "note": "合并后居中下拉",
       "tabid": "TabHome",
@@ -606,7 +655,8 @@
       "keywords": [
         "填充",
         "背景色",
-        "fill"
+        "fill",
+        "color"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -626,7 +676,9 @@
       "keywords": [
         "字体",
         "颜色",
-        "fontcolor"
+        "fontcolor",
+        "font",
+        "color"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -646,7 +698,8 @@
       "keywords": [
         "增加",
         "小数",
-        "decimal"
+        "decimal",
+        "increase"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -666,7 +719,8 @@
       "keywords": [
         "减少",
         "小数",
-        "decimal"
+        "decimal",
+        "decrease"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -686,7 +740,8 @@
       "keywords": [
         "条件",
         "格式",
-        "conditional"
+        "conditional",
+        "formatting"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -729,7 +784,8 @@
       "keywords": [
         "单元格",
         "样式",
-        "styles"
+        "styles",
+        "cell"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -750,7 +806,8 @@
         "格式",
         "行高",
         "列宽",
-        "format"
+        "format",
+        "menu"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -771,7 +828,8 @@
         "清除",
         "内容",
         "格式",
-        "clear"
+        "clear",
+        "menu"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -791,7 +849,8 @@
       "keywords": [
         "排序",
         "筛选",
-        "sort"
+        "sort",
+        "filter"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -835,7 +894,9 @@
         "定位条件",
         "空值",
         "可见单元格",
-        "gospecial"
+        "gospecial",
+        "go",
+        "special"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -856,7 +917,8 @@
       ],
       "keywords": [
         "格式刷",
-        "painter"
+        "painter",
+        "format"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -876,7 +938,9 @@
       ],
       "keywords": [
         "行高",
-        "rowheight"
+        "rowheight",
+        "row",
+        "height"
       ],
       "note": "格式下拉",
       "tabid": "TabHome",
@@ -900,7 +964,9 @@
       ],
       "keywords": [
         "列宽",
-        "columnwidth"
+        "columnwidth",
+        "column",
+        "width"
       ],
       "note": "格式下拉",
       "tabid": "TabHome",
@@ -925,7 +991,8 @@
       "keywords": [
         "自动",
         "行高",
-        "autofit"
+        "autofit",
+        "row"
       ],
       "note": "格式下拉",
       "tabid": "TabHome",
@@ -950,7 +1017,8 @@
       "keywords": [
         "自动",
         "列宽",
-        "autofit"
+        "autofit",
+        "column"
       ],
       "note": "格式下拉",
       "tabid": "TabHome",
@@ -993,7 +1061,8 @@
       ],
       "keywords": [
         "图片",
-        "picture"
+        "picture",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1012,7 +1081,8 @@
       ],
       "keywords": [
         "形状",
-        "shapes"
+        "shapes",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1031,7 +1101,8 @@
       ],
       "keywords": [
         "图标",
-        "icons"
+        "icons",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1050,7 +1121,8 @@
       ],
       "keywords": [
         "smartart",
-        "图形"
+        "图形",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1069,7 +1141,8 @@
       ],
       "keywords": [
         "图表",
-        "chart"
+        "chart",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1108,7 +1181,8 @@
       "keywords": [
         "迷你",
         "图",
-        "sparkline"
+        "sparkline",
+        "sparklines"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1147,7 +1221,9 @@
       ],
       "keywords": [
         "文本框",
-        "textbox"
+        "textbox",
+        "text",
+        "box"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1186,7 +1262,8 @@
       "keywords": [
         "页眉",
         "页脚",
-        "header"
+        "header",
+        "footer"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1206,7 +1283,8 @@
       "keywords": [
         "对象",
         "嵌入",
-        "object"
+        "object",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1226,7 +1304,8 @@
       "keywords": [
         "符号",
         "特殊字符",
-        "symbol"
+        "symbol",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1287,7 +1366,9 @@
       "keywords": [
         "纸张",
         "大小",
-        "A4"
+        "A4",
+        "paper",
+        "size"
       ],
       "tabid": "TabPageLayoutExcel",
       "ids": [
@@ -1307,7 +1388,9 @@
       "keywords": [
         "打印",
         "区域",
-        "printarea"
+        "printarea",
+        "print",
+        "area"
       ],
       "tabid": "TabPageLayoutExcel",
       "ids": [
@@ -1348,7 +1431,9 @@
         "打印",
         "标题",
         "每页",
-        "printtitle"
+        "printtitle",
+        "print",
+        "titles"
       ],
       "tabid": "TabPageLayoutExcel",
       "ids": [
@@ -1388,7 +1473,8 @@
       "keywords": [
         "网格线",
         "显示",
-        "gridlines"
+        "gridlines",
+        "view"
       ],
       "note": "工作表选项",
       "tabid": "TabPageLayoutExcel",
@@ -1407,7 +1493,8 @@
       "keywords": [
         "函数",
         "插入函数",
-        "function"
+        "function",
+        "insert"
       ]
     },
     {
@@ -1416,7 +1503,9 @@
       "keywords": [
         "名称",
         "管理器",
-        "namemanager"
+        "namemanager",
+        "name",
+        "manager"
       ]
     },
     {
@@ -1426,7 +1515,8 @@
         "追踪",
         "引用",
         "来源",
-        "precedents"
+        "precedents",
+        "trace"
       ]
     },
     {
@@ -1436,7 +1526,8 @@
         "追踪",
         "从属",
         "引用",
-        "dependents"
+        "dependents",
+        "trace"
       ]
     },
     {
@@ -1448,7 +1539,8 @@
       "keywords": [
         "定义",
         "名称",
-        "define"
+        "define",
+        "name"
       ],
       "tabid": "TabFormulas",
       "ids": [
@@ -1490,7 +1582,8 @@
       "keywords": [
         "错误",
         "检查",
-        "error"
+        "error",
+        "checking"
       ],
       "tabid": "TabFormulas",
       "ids": [
@@ -1539,7 +1632,9 @@
       "keywords": [
         "快速填充",
         "智能填充",
-        "flashfill"
+        "flashfill",
+        "flash",
+        "fill"
       ]
     },
     {
@@ -1548,7 +1643,8 @@
       "keywords": [
         "组合",
         "分级",
-        "group"
+        "group",
+        "data"
       ],
       "note": "数据组合",
       "noteEn": "Data grouping"
@@ -1560,7 +1656,8 @@
         "取消",
         "组合",
         "分级",
-        "ungroup"
+        "ungroup",
+        "data"
       ],
       "note": "数据组合",
       "noteEn": "Data grouping"
@@ -1593,7 +1690,8 @@
       "keywords": [
         "高级",
         "筛选",
-        "advanced"
+        "advanced",
+        "filter"
       ],
       "tabid": "TabData",
       "ids": [
@@ -1613,7 +1711,9 @@
       "keywords": [
         "分列",
         "拆分",
-        "texttocolumns"
+        "texttocolumns",
+        "text",
+        "columns"
       ],
       "tabid": "TabData",
       "ids": [
@@ -1634,7 +1734,8 @@
         "验证",
         "下拉列表",
         "有效性",
-        "validation"
+        "validation",
+        "data"
       ],
       "tabid": "TabData",
       "ids": [
@@ -1676,7 +1777,10 @@
         "模拟",
         "分析",
         "单变量",
-        "whatif"
+        "whatif",
+        "what",
+        "if",
+        "analysis"
       ],
       "tabid": "TabData",
       "ids": [
@@ -1717,7 +1821,9 @@
         "获取",
         "数据",
         "导入",
-        "powerquery"
+        "powerquery",
+        "get",
+        "data"
       ],
       "tabid": "TabData",
       "ids": [
@@ -1737,7 +1843,8 @@
       "keywords": [
         "批注",
         "注释",
-        "comment"
+        "comment",
+        "new"
       ],
       "tabid": "TabReview",
       "ids": [
@@ -1757,7 +1864,8 @@
       "keywords": [
         "保护",
         "工作表",
-        "protect"
+        "protect",
+        "sheet"
       ],
       "tabid": "TabReview",
       "ids": [
@@ -1777,7 +1885,8 @@
       "keywords": [
         "保护",
         "工作簿",
-        "protect"
+        "protect",
+        "workbook"
       ],
       "tabid": "TabReview",
       "ids": [
@@ -1820,7 +1929,8 @@
       "keywords": [
         "共享",
         "工作簿",
-        "share"
+        "share",
+        "workbook"
       ],
       "tabid": "TabReview",
       "ids": [
@@ -1840,7 +1950,10 @@
       "keywords": [
         "分页",
         "预览",
-        "pagebreak"
+        "pagebreak",
+        "page",
+        "break",
+        "preview"
       ],
       "tabid": "TabView",
       "ids": [
@@ -1860,7 +1973,9 @@
       "keywords": [
         "自定义",
         "视图",
-        "customview"
+        "customview",
+        "custom",
+        "views"
       ],
       "tabid": "TabView",
       "ids": [
@@ -1899,7 +2014,8 @@
       "keywords": [
         "编辑栏",
         "公式栏",
-        "bar"
+        "bar",
+        "formula"
       ],
       "tabid": "TabView",
       "ids": [
@@ -1982,7 +2098,8 @@
         "冻结",
         "窗格",
         "freeze",
-        "固定"
+        "固定",
+        "panes"
       ],
       "tabid": "TabView",
       "ids": [
@@ -2122,7 +2239,10 @@
       "keywords": [
         "并排",
         "查看",
-        "sidebyside"
+        "sidebyside",
+        "view",
+        "side",
+        "side"
       ],
       "tabid": "TabView",
       "ids": [

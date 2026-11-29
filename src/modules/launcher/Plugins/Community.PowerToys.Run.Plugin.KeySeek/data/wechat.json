@@ -34,7 +34,8 @@
       "keywords": [
         "发送",
         "消息",
-        "send"
+        "send",
+        "message"
       ]
     },
     {
@@ -43,7 +44,9 @@
       "keywords": [
         "换行",
         "输入",
-        "newline"
+        "newline",
+        "new",
+        "line"
       ]
     },
     {

@@ -11,7 +11,9 @@
       "keywords": [
         "新建",
         "文件夹",
-        "newfolder"
+        "newfolder",
+        "new",
+        "folder"
       ]
     },
     {
@@ -63,7 +65,9 @@
         "上级",
         "上一层",
         "返回",
-        "up"
+        "up",
+        "one",
+        "level"
       ]
     },
     {
@@ -72,7 +76,8 @@
       "keywords": [
         "搜索",
         "查找",
-        "search"
+        "search",
+        "focus"
       ]
     },
     {
@@ -81,7 +86,10 @@
       "keywords": [
         "地址栏",
         "路径",
-        "url"
+        "url",
+        "focus",
+        "address",
+        "bar"
       ],
       "note": "Alt+D 同效",
       "noteEn": "Same as Alt+D"
@@ -92,7 +100,8 @@
       "keywords": [
         "新建",
         "窗口",
-        "window"
+        "window",
+        "new"
       ]
     },
     {
@@ -101,7 +110,8 @@
       "keywords": [
         "关闭",
         "窗口",
-        "close"
+        "close",
+        "window"
       ]
     },
     {
@@ -109,7 +119,8 @@
       "keys": "Ctrl+A",
       "keywords": [
         "全选",
-        "selectall"
+        "selectall",
+        "select"
       ]
     },
     {
@@ -167,7 +178,9 @@
         "永久",
         "彻底",
         "删除",
-        "shiftdelete"
+        "shiftdelete",
+        "delete",
+        "permanently"
       ]
     },
     {
@@ -176,7 +189,8 @@
       "keywords": [
         "详细信息",
         "视图",
-        "details"
+        "details",
+        "view"
       ],
       "note": "Ctrl+Shift+1~8 切换各视图",
       "noteEn": "Ctrl+Shift+1~8 switches between views"
@@ -187,7 +201,8 @@
       "keywords": [
         "预览",
         "窗格",
-        "preview"
+        "preview",
+        "pane"
       ]
     },
     {
@@ -196,7 +211,9 @@
       "keywords": [
         "详细信息",
         "窗格",
-        "detailspane"
+        "detailspane",
+        "details",
+        "pane"
       ]
     },
     {
@@ -227,7 +244,8 @@
       "keywords": [
         "打开",
         "设置",
-        "settings"
+        "settings",
+        "open"
       ]
     },
     {
@@ -235,7 +253,8 @@
       "keys": "Win+R",
       "keywords": [
         "运行",
-        "run"
+        "run",
+        "dialog"
       ]
     },
     {
@@ -244,7 +263,8 @@
       "keywords": [
         "锁屏",
         "锁定",
-        "lock"
+        "lock",
+        "screen"
       ]
     },
     {
@@ -253,7 +273,10 @@
       "keywords": [
         "任务管理器",
         "结束进程",
-        "taskmanager"
+        "taskmanager",
+        "open",
+        "task",
+        "manager"
       ]
     },
     {
@@ -262,7 +285,9 @@
       "keywords": [
         "切换",
         "窗口",
-        "alttab"
+        "alttab",
+        "switch",
+        "window"
       ]
     }
   ],

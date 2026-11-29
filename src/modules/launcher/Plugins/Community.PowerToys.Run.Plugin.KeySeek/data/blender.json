@@ -21,7 +21,8 @@
       "keywords": [
         "移动",
         "x",
-        "轴"
+        "轴",
+        "move"
       ],
       "note": "先G再按X",
       "noteEn": "Press G, then X"
@@ -32,7 +33,8 @@
       "keywords": [
         "移动",
         "y",
-        "轴"
+        "轴",
+        "move"
       ],
       "note": "先G再按Y",
       "noteEn": "Press G, then Y"
@@ -43,7 +45,8 @@
       "keywords": [
         "移动",
         "z",
-        "轴"
+        "轴",
+        "move"
       ],
       "note": "先G再按Z",
       "noteEn": "Press G, then Z"
@@ -72,7 +75,10 @@
         "编辑",
         "物体",
         "editmode",
-        "tab"
+        "tab",
+        "toggle",
+        "edit",
+        "mode"
       ]
     },
     {
@@ -82,7 +88,8 @@
         "添加",
         "新增",
         "物体",
-        "add"
+        "add",
+        "object"
       ]
     },
     {
@@ -101,7 +108,8 @@
       "keys": "X",
       "keywords": [
         "删除",
-        "delete"
+        "delete",
+        "menu"
       ]
     },
     {
@@ -109,7 +117,8 @@
       "keys": "Delete",
       "keywords": [
         "删除",
-        "delete"
+        "delete",
+        "directly"
       ]
     },
     {
@@ -137,7 +146,8 @@
       "keywords": [
         "反选",
         "反转",
-        "invert"
+        "invert",
+        "selection"
       ]
     },
     {
@@ -145,7 +155,8 @@
       "keys": "H",
       "keywords": [
         "隐藏",
-        "hide"
+        "hide",
+        "selected"
       ]
     },
     {
@@ -173,7 +184,8 @@
       "keys": "B",
       "keywords": [
         "框选",
-        "box"
+        "box",
+        "select"
       ]
     },
     {
@@ -182,7 +194,8 @@
       "keywords": [
         "刷选",
         "圆选",
-        "circle"
+        "circle",
+        "select"
       ]
     },
     {
@@ -215,7 +228,9 @@
       "keys": "Ctrl+Shift+S",
       "keywords": [
         "另存",
-        "saveas"
+        "saveas",
+        "save",
+        "as"
       ]
     },
     {
@@ -223,7 +238,8 @@
       "keys": "F12",
       "keywords": [
         "渲染",
-        "render"
+        "render",
+        "image"
       ]
     },
     {
@@ -232,7 +248,8 @@
       "keywords": [
         "渲染",
         "动画",
-        "animation"
+        "animation",
+        "render"
       ]
     },
     {
@@ -242,7 +259,8 @@
         "查看",
         "渲染",
         "结果",
-        "render"
+        "render",
+        "view"
       ]
     },
     {
@@ -252,7 +270,8 @@
         "相机",
         "摄像机",
         "视角",
-        "camera"
+        "camera",
+        "view"
       ]
     },
     {
@@ -261,7 +280,8 @@
       "keywords": [
         "前",
         "视图",
-        "front"
+        "front",
+        "view"
       ]
     },
     {
@@ -270,7 +290,8 @@
       "keywords": [
         "右",
         "视图",
-        "right"
+        "right",
+        "view"
       ]
     },
     {
@@ -279,7 +300,8 @@
       "keywords": [
         "顶",
         "视图",
-        "top"
+        "top",
+        "view"
       ]
     },
     {
@@ -289,7 +311,8 @@
         "正交",
         "透视",
         "ortho",
-        "persp"
+        "persp",
+        "toggle"
       ]
     },
     {
@@ -299,7 +322,9 @@
         "对齐",
         "相机",
         "视角",
-        "align"
+        "align",
+        "camera",
+        "view"
       ]
     },
     {
@@ -319,7 +344,8 @@
       "keywords": [
         "内插",
         "插面",
-        "inset"
+        "inset",
+        "faces"
       ],
       "note": "编辑模式",
       "noteEn": "Edit Mode"
@@ -352,7 +378,9 @@
       "keywords": [
         "环切",
         "加线",
-        "loopcut"
+        "loopcut",
+        "loop",
+        "cut"
       ],
       "note": "编辑模式",
       "noteEn": "Edit Mode"
@@ -394,7 +422,8 @@
       "keywords": [
         "清除",
         "父级",
-        "clear"
+        "clear",
+        "parent"
       ],
       "note": "物体模式",
       "noteEn": "Object Mode"
@@ -405,7 +434,8 @@
       "keywords": [
         "应用",
         "变换",
-        "apply"
+        "apply",
+        "transform"
       ],
       "note": "物体模式",
       "noteEn": "Object Mode"
@@ -417,7 +447,8 @@
         "清空",
         "位置",
         "复位",
-        "clear"
+        "clear",
+        "location"
       ]
     },
     {
@@ -448,7 +479,8 @@
       "keywords": [
         "游标",
         "居中",
-        "cursor"
+        "cursor",
+        "center"
       ]
     },
     {
@@ -456,7 +488,8 @@
       "keys": "Shift+S",
       "keywords": [
         "吸附",
-        "snap"
+        "snap",
+        "menu"
       ]
     },
     {
@@ -465,7 +498,8 @@
       "keywords": [
         "着色",
         "显示方式",
-        "shading"
+        "shading",
+        "pie"
       ],
       "note": "打开着色饼菜单",
       "noteEn": "Opens the shading pie menu"
@@ -475,7 +509,8 @@
       "keys": "Shift+Z",
       "keywords": [
         "线框",
-        "wireframe"
+        "wireframe",
+        "toggle"
       ]
     },
     {
@@ -485,7 +520,8 @@
         "播放",
         "动画",
         "暂停",
-        "play"
+        "play",
+        "animation"
       ]
     },
     {
@@ -494,7 +530,8 @@
       "keywords": [
         "吸附",
         "开关",
-        "snapping"
+        "snapping",
+        "toggle"
       ]
     },
     {
@@ -503,7 +540,8 @@
       "keywords": [
         "集合",
         "移动到",
-        "collection"
+        "collection",
+        "move"
       ],
       "note": "物体模式",
       "noteEn": "Object Mode"
@@ -514,7 +552,9 @@
       "keywords": [
         "侧边栏",
         "面板",
-        "sidebar"
+        "sidebar",
+        "toggle",
+        "panel"
       ]
     },
     {
@@ -522,7 +562,9 @@
       "keys": "T",
       "keywords": [
         "工具栏",
-        "toolbar"
+        "toolbar",
+        "toggle",
+        "panel"
       ]
     },
     {
@@ -531,7 +573,9 @@
       "keywords": [
         "比例",
         "衰减",
-        "proportional"
+        "proportional",
+        "toggle",
+        "edit"
       ]
     }
   ]

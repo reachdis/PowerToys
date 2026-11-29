@@ -21,7 +21,8 @@
       "keywords": [
         "快进",
         "前进",
-        "seek"
+        "seek",
+        "forward"
       ]
     },
     {
@@ -30,7 +31,9 @@
       "keywords": [
         "快退",
         "后退",
-        "rewind"
+        "rewind",
+        "seek",
+        "backward"
       ]
     },
     {
@@ -39,7 +42,8 @@
       "keywords": [
         "音量",
         "增大",
-        "volume"
+        "volume",
+        "up"
       ]
     },
     {
@@ -48,7 +52,8 @@
       "keywords": [
         "音量",
         "减小",
-        "volume"
+        "volume",
+        "down"
       ]
     },
     {
@@ -73,7 +78,8 @@
       "keys": "Enter",
       "keywords": [
         "全屏",
-        "fullscreen"
+        "fullscreen",
+        "toggle"
       ]
     },
     {
@@ -82,7 +88,9 @@
       "keywords": [
         "退出",
         "还原",
-        "esc"
+        "esc",
+        "exit",
+        "fullscreen"
       ]
     },
     {
@@ -92,7 +100,9 @@
         "加速",
         "快放",
         "倍速",
-        "faster"
+        "faster",
+        "speed",
+        "up"
       ]
     },
     {
@@ -102,7 +112,9 @@
         "减速",
         "慢放",
         "倍速",
-        "slower"
+        "slower",
+        "speed",
+        "down"
       ]
     },
     {
@@ -112,7 +124,8 @@
         "正常",
         "速度",
         "恢复",
-        "normal"
+        "normal",
+        "speed"
       ]
     },
     {
@@ -122,7 +135,8 @@
         "信息",
         "码率",
         "播放信息",
-        "info"
+        "info",
+        "playback"
       ]
     },
     {
@@ -131,7 +145,9 @@
       "keywords": [
         "上一个",
         "文件",
-        "prev"
+        "prev",
+        "previous",
+        "file"
       ]
     },
     {
@@ -140,7 +156,8 @@
       "keywords": [
         "下一个",
         "文件",
-        "next"
+        "next",
+        "file"
       ]
     },
     {
@@ -150,7 +167,8 @@
         "跳转",
         "百分比",
         "位置",
-        "percent"
+        "percent",
+        "jump"
       ],
       "note": "按数字键跳到对应百分比,此为跳到50%",
       "noteEn": "Number keys jump to that percentage; this one jumps to 50%"
@@ -161,7 +179,8 @@
       "keywords": [
         "音轨",
         "声道",
-        "audio"
+        "audio",
+        "track"
       ]
     }
   ]

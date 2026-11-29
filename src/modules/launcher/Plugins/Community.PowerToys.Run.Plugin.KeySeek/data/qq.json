@@ -34,7 +34,9 @@
         "识图",
         "识别",
         "文字识别",
-        "ocr"
+        "ocr",
+        "screen",
+        "recognition"
       ],
       "note": "默认键位",
       "noteEn": "Default keybinding"
@@ -45,7 +47,8 @@
       "keywords": [
         "发送",
         "消息",
-        "send"
+        "send",
+        "message"
       ]
     },
     {
@@ -54,7 +57,9 @@
       "keywords": [
         "换行",
         "输入",
-        "newline"
+        "newline",
+        "new",
+        "line"
       ]
     }
   ]

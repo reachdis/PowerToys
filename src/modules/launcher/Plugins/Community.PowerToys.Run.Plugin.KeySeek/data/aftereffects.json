@@ -12,7 +12,8 @@
         "播放",
         "预览",
         "暂停",
-        "preview"
+        "preview",
+        "pause"
       ]
     },
     {
@@ -21,7 +22,8 @@
       "keywords": [
         "预览",
         "渲染",
-        "ram"
+        "ram",
+        "preview"
       ]
     },
     {
@@ -30,7 +32,8 @@
       "keywords": [
         "新建",
         "合成",
-        "composition"
+        "composition",
+        "new"
       ]
     },
     {
@@ -39,7 +42,8 @@
       "keywords": [
         "导入",
         "素材",
-        "import"
+        "import",
+        "file"
       ]
     },
     {
@@ -72,7 +76,8 @@
       "keys": "Ctrl+A",
       "keywords": [
         "全选",
-        "selectall"
+        "selectall",
+        "select"
       ]
     },
     {
@@ -90,7 +95,8 @@
       "keywords": [
         "删除",
         "图层",
-        "delete"
+        "delete",
+        "layer"
       ]
     },
     {
@@ -99,7 +105,8 @@
       "keywords": [
         "复制",
         "图层",
-        "duplicate"
+        "duplicate",
+        "layer"
       ]
     },
     {
@@ -109,7 +116,8 @@
         "拆分",
         "切开",
         "图层",
-        "split"
+        "split",
+        "layer"
       ]
     },
     {
@@ -119,7 +127,9 @@
         "预合成",
         "打包",
         "嵌套",
-        "precompose"
+        "precompose",
+        "pre",
+        "compose"
       ]
     },
     {
@@ -128,7 +138,8 @@
       "keywords": [
         "纯色",
         "新建",
-        "solid"
+        "solid",
+        "new"
       ]
     },
     {
@@ -137,7 +148,9 @@
       "keywords": [
         "纯色",
         "设置",
-        "solidsettings"
+        "solidsettings",
+        "solid",
+        "settings"
       ]
     },
     {
@@ -146,7 +159,8 @@
       "keywords": [
         "调整",
         "图层",
-        "adjustment"
+        "adjustment",
+        "layer"
       ]
     },
     {
@@ -157,7 +171,9 @@
         "导出",
         "队列",
         "render",
-        "导出视频"
+        "导出视频",
+        "add",
+        "queue"
       ]
     },
     {
@@ -166,7 +182,9 @@
       "keywords": [
         "关键帧",
         "动画",
-        "keyframe"
+        "keyframe",
+        "show",
+        "keyframes"
       ]
     },
     {
@@ -221,7 +239,8 @@
       "keys": "A",
       "keywords": [
         "锚点",
-        "anchor"
+        "anchor",
+        "point"
       ]
     },
     {
@@ -229,7 +248,8 @@
       "keys": "E",
       "keywords": [
         "效果",
-        "effects"
+        "effects",
+        "show"
       ]
     },
     {
@@ -238,7 +258,9 @@
       "keywords": [
         "上一个",
         "关键帧",
-        "prev"
+        "prev",
+        "previous",
+        "keyframe"
       ]
     },
     {
@@ -247,7 +269,8 @@
       "keywords": [
         "下一个",
         "关键帧",
-        "next"
+        "next",
+        "keyframe"
       ]
     },
     {
@@ -256,7 +279,8 @@
       "keywords": [
         "图表",
         "曲线",
-        "graph"
+        "graph",
+        "editor"
       ]
     },
     {
@@ -290,7 +314,10 @@
       "keywords": [
         "工作区",
         "起点",
-        "workarea"
+        "workarea",
+        "work",
+        "area",
+        "start"
       ]
     },
     {
@@ -299,7 +326,10 @@
       "keywords": [
         "工作区",
         "终点",
-        "workarea"
+        "workarea",
+        "work",
+        "area",
+        "end"
       ]
     },
     {
@@ -309,7 +339,9 @@
         "缓动",
         "缓入",
         "缓出",
-        "easyease"
+        "easyease",
+        "easy",
+        "ease"
       ]
     },
     {
@@ -318,7 +350,9 @@
       "keywords": [
         "起点",
         "开头",
-        "home"
+        "home",
+        "go",
+        "start"
       ]
     },
     {
@@ -327,7 +361,8 @@
       "keywords": [
         "终点",
         "末尾",
-        "end"
+        "end",
+        "go"
       ]
     },
     {
@@ -336,7 +371,8 @@
       "keywords": [
         "选择",
         "工具",
-        "selection"
+        "selection",
+        "tool"
       ]
     },
     {
@@ -345,7 +381,9 @@
       "keywords": [
         "旋转",
         "工具",
-        "rotate"
+        "rotate",
+        "rotation",
+        "tool"
       ]
     },
     {
@@ -354,7 +392,8 @@
       "keywords": [
         "抓手",
         "工具",
-        "hand"
+        "hand",
+        "tool"
       ]
     },
     {
@@ -363,7 +402,8 @@
       "keywords": [
         "缩放",
         "工具",
-        "zoom"
+        "zoom",
+        "tool"
       ]
     },
     {
@@ -372,7 +412,9 @@
       "keywords": [
         "轴心",
         "后方",
-        "panbehind"
+        "panbehind",
+        "pan",
+        "behind"
       ]
     },
     {
@@ -382,7 +424,8 @@
         "摄像机",
         "相机",
         "工具",
-        "camera"
+        "camera",
+        "tool"
       ],
       "note": "循环切换摄像机工具",
       "noteEn": "Cycle camera tools"

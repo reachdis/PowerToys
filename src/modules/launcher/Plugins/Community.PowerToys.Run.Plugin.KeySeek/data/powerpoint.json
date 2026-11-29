@@ -22,7 +22,8 @@
         "新建",
         "演示",
         "文稿",
-        "new"
+        "new",
+        "presentation"
       ]
     },
     {
@@ -47,7 +48,9 @@
       "keys": "F12",
       "keywords": [
         "另存",
-        "saveas"
+        "saveas",
+        "save",
+        "as"
       ]
     },
     {
@@ -81,7 +84,8 @@
       "keywords": [
         "重做",
         "重复",
-        "redo"
+        "redo",
+        "repeat"
       ]
     },
     {
@@ -89,7 +93,9 @@
       "keys": "F4",
       "keywords": [
         "重复",
-        "repeat"
+        "repeat",
+        "last",
+        "action"
       ]
     },
     {
@@ -114,7 +120,8 @@
       "keys": "Ctrl+T",
       "keywords": [
         "字体",
-        "font"
+        "font",
+        "dialog"
       ]
     },
     {
@@ -157,7 +164,8 @@
       "keywords": [
         "左对齐",
         "对齐",
-        "left"
+        "left",
+        "align"
       ]
     },
     {
@@ -166,7 +174,8 @@
       "keywords": [
         "右对齐",
         "对齐",
-        "right"
+        "right",
+        "align"
       ]
     },
     {
@@ -257,7 +266,8 @@
       "keys": "Ctrl+A",
       "keywords": [
         "全选",
-        "selectall"
+        "selectall",
+        "select"
       ]
     },
     {
@@ -267,7 +277,8 @@
         "顶层",
         "置顶",
         "最前",
-        "front"
+        "front",
+        "bring"
       ]
     },
     {
@@ -277,7 +288,8 @@
         "底层",
         "置底",
         "最后",
-        "back"
+        "back",
+        "send"
       ]
     },
     {
@@ -286,7 +298,9 @@
       "keywords": [
         "复制",
         "格式",
-        "copyformat"
+        "copyformat",
+        "copy",
+        "formatting"
       ]
     },
     {
@@ -295,7 +309,9 @@
       "keywords": [
         "粘贴",
         "格式",
-        "pasteformat"
+        "pasteformat",
+        "paste",
+        "formatting"
       ]
     },
     {
@@ -304,7 +320,8 @@
       "keywords": [
         "选择性",
         "粘贴",
-        "special"
+        "special",
+        "paste"
       ]
     },
     {
@@ -321,7 +338,8 @@
       "keys": "Shift+F9",
       "keywords": [
         "网格",
-        "grid"
+        "grid",
+        "toggle"
       ]
     },
     {
@@ -329,7 +347,8 @@
       "keys": "Alt+F9",
       "keywords": [
         "参考线",
-        "guides"
+        "guides",
+        "toggle"
       ]
     },
     {
@@ -339,7 +358,8 @@
         "拼写",
         "检查",
         "spell",
-        "校对"
+        "校对",
+        "spelling"
       ]
     },
     {
@@ -358,7 +378,9 @@
         "播放",
         "从头",
         "slideshow",
-        "演示"
+        "演示",
+        "present",
+        "start"
       ]
     },
     {
@@ -367,7 +389,9 @@
       "keywords": [
         "放映",
         "当前",
-        "slideshow"
+        "slideshow",
+        "present",
+        "current"
       ]
     },
     {
@@ -377,7 +401,8 @@
         "结束",
         "退出",
         "放映",
-        "end"
+        "end",
+        "show"
       ],
       "note": "放映中",
       "noteEn": "During a slideshow"
@@ -387,7 +412,8 @@
       "keys": "B",
       "keywords": [
         "黑屏",
-        "black"
+        "black",
+        "screen"
       ],
       "note": "放映中",
       "noteEn": "During a slideshow"
@@ -397,7 +423,8 @@
       "keys": "W",
       "keywords": [
         "白屏",
-        "white"
+        "white",
+        "screen"
       ],
       "note": "放映中",
       "noteEn": "During a slideshow"
@@ -411,7 +438,8 @@
       "keywords": [
         "版式",
         "布局",
-        "layout"
+        "layout",
+        "slide"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -431,7 +459,8 @@
       "keywords": [
         "重置",
         "复位",
-        "reset"
+        "reset",
+        "slide"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -473,7 +502,8 @@
       "keywords": [
         "字符",
         "间距",
-        "spacing"
+        "spacing",
+        "character"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -493,7 +523,8 @@
       "keywords": [
         "大小写",
         "更改",
-        "case"
+        "case",
+        "change"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -513,7 +544,9 @@
       "keywords": [
         "字体",
         "颜色",
-        "fontcolor"
+        "fontcolor",
+        "font",
+        "color"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -533,7 +566,8 @@
       "keywords": [
         "文字",
         "阴影",
-        "shadow"
+        "shadow",
+        "text"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -592,7 +626,8 @@
       ],
       "keywords": [
         "行距",
-        "spacing"
+        "spacing",
+        "line"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -656,7 +691,8 @@
       "keywords": [
         "smartart",
         "转换",
-        "图形"
+        "图形",
+        "convert"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -676,7 +712,8 @@
       "keywords": [
         "形状",
         "插入形状",
-        "shapes"
+        "shapes",
+        "gallery"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -718,7 +755,8 @@
       "keywords": [
         "选择窗格",
         "对象管理",
-        "pane"
+        "pane",
+        "selection"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -764,7 +802,8 @@
       ],
       "keywords": [
         "格式刷",
-        "painter"
+        "painter",
+        "format"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -784,7 +823,8 @@
       "keywords": [
         "形状",
         "填充",
-        "fill"
+        "fill",
+        "shape"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -804,7 +844,8 @@
       "keywords": [
         "形状",
         "轮廓",
-        "outline"
+        "outline",
+        "shape"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -824,7 +865,8 @@
       "keywords": [
         "形状",
         "效果",
-        "effects"
+        "effects",
+        "shape"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -843,7 +885,8 @@
       ],
       "keywords": [
         "图片",
-        "picture"
+        "picture",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -862,7 +905,8 @@
       ],
       "keywords": [
         "形状",
-        "shapes"
+        "shapes",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -881,7 +925,8 @@
       ],
       "keywords": [
         "smartart",
-        "图形"
+        "图形",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -900,7 +945,8 @@
       ],
       "keywords": [
         "图表",
-        "chart"
+        "chart",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -939,7 +985,8 @@
       ],
       "keywords": [
         "相册",
-        "album"
+        "album",
+        "photo"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -959,7 +1006,8 @@
       "keywords": [
         "视频",
         "movie",
-        "video"
+        "video",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -979,7 +1027,8 @@
       "keywords": [
         "音频",
         "声音",
-        "audio"
+        "audio",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -999,7 +1048,9 @@
       "keywords": [
         "录屏",
         "屏幕录制",
-        "record"
+        "record",
+        "screen",
+        "recording"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1018,7 +1069,9 @@
       ],
       "keywords": [
         "文本框",
-        "textbox"
+        "textbox",
+        "text",
+        "box"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1079,7 +1132,9 @@
       "keywords": [
         "编号",
         "页码",
-        "slidenumber"
+        "slidenumber",
+        "slide",
+        "number"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1099,7 +1154,9 @@
       "keywords": [
         "日期",
         "时间",
-        "datetime"
+        "datetime",
+        "date",
+        "time"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1119,7 +1176,8 @@
       "keywords": [
         "对象",
         "嵌入",
-        "object"
+        "object",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1138,7 +1196,8 @@
       ],
       "keywords": [
         "主题",
-        "theme"
+        "theme",
+        "themes"
       ],
       "tabid": "TabDesign",
       "ids": [
@@ -1181,7 +1240,8 @@
       "keywords": [
         "背景",
         "设置背景",
-        "background"
+        "background",
+        "format"
       ],
       "tabid": "TabDesign",
       "ids": [
@@ -1201,7 +1261,8 @@
       "keywords": [
         "切换",
         "淡入淡出",
-        "fade"
+        "fade",
+        "transition"
       ],
       "tabid": "TabTransitions",
       "ids": [
@@ -1221,7 +1282,8 @@
       "keywords": [
         "切换",
         "推入",
-        "push"
+        "push",
+        "transition"
       ],
       "tabid": "TabTransitions",
       "ids": [
@@ -1241,7 +1303,8 @@
       "keywords": [
         "切换",
         "擦除",
-        "wipe"
+        "wipe",
+        "transition"
       ],
       "tabid": "TabTransitions",
       "ids": [
@@ -1283,7 +1346,8 @@
       "keywords": [
         "全部应用",
         "应用到全部",
-        "applyall"
+        "applyall",
+        "apply"
       ],
       "tabid": "TabTransitions",
       "ids": [
@@ -1303,7 +1367,9 @@
       "keywords": [
         "添加",
         "动画",
-        "addanimation"
+        "addanimation",
+        "add",
+        "animation"
       ],
       "tabid": "TabAnimations",
       "ids": [
@@ -1323,7 +1389,9 @@
       "keywords": [
         "动画",
         "窗格",
-        "animationpane"
+        "animationpane",
+        "animation",
+        "pane"
       ],
       "tabid": "TabAnimations",
       "ids": [
@@ -1365,7 +1433,8 @@
       ],
       "keywords": [
         "动画刷",
-        "painter"
+        "painter",
+        "animation"
       ],
       "tabid": "TabAnimations",
       "ids": [
@@ -1405,7 +1474,9 @@
       "keywords": [
         "隐藏",
         "幻灯片",
-        "hideslide"
+        "hideslide",
+        "hide",
+        "slide"
       ],
       "tabid": "TabSlideShow",
       "ids": [
@@ -1425,7 +1496,9 @@
       "keywords": [
         "自定义",
         "放映",
-        "customshow"
+        "customshow",
+        "custom",
+        "show"
       ],
       "tabid": "TabSlideShow",
       "ids": [
@@ -1445,7 +1518,10 @@
       "keywords": [
         "设置",
         "放映",
-        "setup"
+        "setup",
+        "set",
+        "up",
+        "show"
       ],
       "tabid": "TabSlideShow",
       "ids": [
@@ -1465,7 +1541,8 @@
       "keywords": [
         "排练",
         "计时",
-        "rehearse"
+        "rehearse",
+        "timings"
       ],
       "tabid": "TabSlideShow",
       "ids": [
@@ -1485,7 +1562,9 @@
       "keywords": [
         "录制",
         "演示",
-        "record"
+        "record",
+        "slide",
+        "show"
       ],
       "tabid": "TabSlideShow",
       "ids": [
@@ -1505,7 +1584,8 @@
       "keywords": [
         "演示者",
         "视图",
-        "presenter"
+        "presenter",
+        "view"
       ],
       "tabid": "TabSlideShow",
       "ids": [
@@ -1525,7 +1605,8 @@
       "keywords": [
         "批注",
         "注释",
-        "comment"
+        "comment",
+        "new"
       ],
       "tabid": "TabReview",
       "ids": [
@@ -1545,7 +1626,9 @@
       "keywords": [
         "显示",
         "批注",
-        "comment"
+        "comment",
+        "show",
+        "comments"
       ],
       "tabid": "TabReview",
       "ids": [
@@ -1603,7 +1686,8 @@
       "keywords": [
         "浏览",
         "缩略",
-        "sorter"
+        "sorter",
+        "slide"
       ],
       "tabid": "TabView",
       "ids": [
@@ -1623,7 +1707,8 @@
       "keywords": [
         "大纲",
         "视图",
-        "outline"
+        "outline",
+        "view"
       ],
       "tabid": "TabView",
       "ids": [
@@ -1642,7 +1727,8 @@
       ],
       "keywords": [
         "备注",
-        "notes"
+        "notes",
+        "page"
       ],
       "tabid": "TabView",
       "ids": [
@@ -1662,7 +1748,8 @@
       "keywords": [
         "阅读",
         "视图",
-        "reading"
+        "reading",
+        "view"
       ],
       "tabid": "TabView",
       "ids": [
@@ -1682,7 +1769,8 @@
       "keywords": [
         "母版",
         "master",
-        "模板"
+        "模板",
+        "slide"
       ],
       "tabid": "TabView",
       "ids": [
@@ -1702,7 +1790,8 @@
       "keywords": [
         "讲义",
         "母版",
-        "handout"
+        "handout",
+        "master"
       ],
       "tabid": "TabView",
       "ids": [
@@ -1722,7 +1811,9 @@
       "keywords": [
         "备注",
         "母版",
-        "notesmaster"
+        "notesmaster",
+        "notes",
+        "master"
       ],
       "tabid": "TabView",
       "ids": [
@@ -1762,7 +1853,9 @@
       "keywords": [
         "新建",
         "窗口",
-        "newwindow"
+        "newwindow",
+        "new",
+        "window"
       ],
       "tabid": "TabView",
       "ids": [

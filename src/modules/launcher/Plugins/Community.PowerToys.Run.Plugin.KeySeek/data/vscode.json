@@ -12,7 +12,8 @@
         "命令",
         "面板",
         "所有命令",
-        "palette"
+        "palette",
+        "command"
       ],
       "note": "F1 同效",
       "noteEn": "Same as F1"
@@ -24,7 +25,9 @@
         "打开",
         "文件",
         "跳转",
-        "quickopen"
+        "quickopen",
+        "quick",
+        "open"
       ]
     },
     {
@@ -33,7 +36,8 @@
       "keywords": [
         "新建",
         "文件",
-        "new"
+        "new",
+        "file"
       ]
     },
     {
@@ -41,7 +45,8 @@
       "keys": "Ctrl+O",
       "keywords": [
         "打开",
-        "open"
+        "open",
+        "file"
       ]
     },
     {
@@ -57,7 +62,9 @@
       "keys": "Ctrl+Shift+S",
       "keywords": [
         "另存",
-        "saveas"
+        "saveas",
+        "save",
+        "as"
       ]
     },
     {
@@ -66,7 +73,8 @@
       "keywords": [
         "关闭",
         "编辑器",
-        "close"
+        "close",
+        "editor"
       ]
     },
     {
@@ -96,7 +104,8 @@
       "keywords": [
         "终端",
         "terminal",
-        "命令行"
+        "命令行",
+        "integrated"
       ]
     },
     {
@@ -105,7 +114,8 @@
       "keywords": [
         "新建",
         "终端",
-        "terminal"
+        "terminal",
+        "new"
       ]
     },
     {
@@ -114,7 +124,8 @@
       "keywords": [
         "侧边栏",
         "隐藏",
-        "sidebar"
+        "sidebar",
+        "toggle"
       ]
     },
     {
@@ -124,7 +135,8 @@
         "面板",
         "输出",
         "控制台",
-        "panel"
+        "panel",
+        "toggle"
       ]
     },
     {
@@ -133,7 +145,8 @@
       "keywords": [
         "资源",
         "文件列表",
-        "explorer"
+        "explorer",
+        "view"
       ]
     },
     {
@@ -143,7 +156,8 @@
         "全局",
         "搜索",
         "跨文件",
-        "search"
+        "search",
+        "view"
       ]
     },
     {
@@ -163,7 +177,9 @@
       "keywords": [
         "git",
         "源代码",
-        "版本"
+        "版本",
+        "source",
+        "control"
       ]
     },
     {
@@ -180,7 +196,8 @@
       "keys": "Ctrl+Shift+D",
       "keywords": [
         "调试",
-        "debug"
+        "debug",
+        "run"
       ]
     },
     {
@@ -216,7 +233,9 @@
       "keywords": [
         "markdown",
         "预览",
-        "侧边"
+        "侧边",
+        "preview",
+        "side"
       ]
     },
     {
@@ -226,7 +245,8 @@
         "禅",
         "专注",
         "全屏写作",
-        "zen"
+        "zen",
+        "mode"
       ]
     },
     {
@@ -235,7 +255,9 @@
       "keywords": [
         "删除",
         "行",
-        "deleteline"
+        "deleteline",
+        "delete",
+        "line"
       ]
     },
     {
@@ -268,7 +290,10 @@
       "keywords": [
         "上移",
         "行",
-        "moveup"
+        "moveup",
+        "move",
+        "line",
+        "up"
       ]
     },
     {
@@ -277,7 +302,10 @@
       "keywords": [
         "下移",
         "行",
-        "movedown"
+        "movedown",
+        "move",
+        "line",
+        "down"
       ]
     },
     {
@@ -286,7 +314,11 @@
       "keywords": [
         "复制",
         "行",
-        "copyline"
+        "copyline",
+        "copy",
+        "line",
+        "up",
+        "down"
       ]
     },
     {
@@ -294,7 +326,9 @@
       "keys": "Ctrl+/",
       "keywords": [
         "注释",
-        "comment"
+        "comment",
+        "toggle",
+        "line"
       ]
     },
     {
@@ -303,7 +337,9 @@
       "keywords": [
         "块注释",
         "注释",
-        "blockcomment"
+        "blockcomment",
+        "block",
+        "comment"
       ]
     },
     {
@@ -380,7 +416,9 @@
       "keywords": [
         "跳转",
         "行号",
-        "goto"
+        "goto",
+        "go",
+        "line"
       ]
     },
     {
@@ -390,7 +428,8 @@
         "跳转",
         "符号",
         "函数",
-        "symbol"
+        "symbol",
+        "go"
       ]
     },
     {
@@ -401,7 +440,8 @@
         "跳转",
         "定义",
         "definition",
-        "查看定义"
+        "查看定义",
+        "go"
       ]
     },
     {
@@ -410,7 +450,8 @@
       "keywords": [
         "速览",
         "定义",
-        "peek"
+        "peek",
+        "definition"
       ]
     },
     {
@@ -418,7 +459,8 @@
       "keys": "Shift+F12",
       "keywords": [
         "引用",
-        "references"
+        "references",
+        "find"
       ]
     },
     {
@@ -428,7 +470,8 @@
         "重命名",
         "符号",
         "变量",
-        "rename"
+        "rename",
+        "symbol"
       ]
     },
     {
@@ -437,7 +480,9 @@
       "keywords": [
         "修复",
         "灯泡",
-        "quickfix"
+        "quickfix",
+        "quick",
+        "fix"
       ]
     },
     {
@@ -447,7 +492,8 @@
         "建议",
         "补全",
         "提示",
-        "suggest"
+        "suggest",
+        "trigger"
       ],
       "note": "可能与输入法切换冲突",
       "noteEn": "May conflict with IME switching"
@@ -466,7 +512,8 @@
       "keywords": [
         "格式化",
         "美化",
-        "format"
+        "format",
+        "document"
       ]
     },
     {
@@ -475,7 +522,9 @@
       "keywords": [
         "换行",
         "自动换行",
-        "wrap"
+        "wrap",
+        "toggle",
+        "word"
       ]
     },
     {
@@ -496,7 +545,8 @@
         "启动",
         "调试",
         "运行",
-        "debug"
+        "debug",
+        "start"
       ]
     },
     {
@@ -505,7 +555,9 @@
       "keywords": [
         "运行",
         "不调试",
-        "run"
+        "run",
+        "without",
+        "debug"
       ]
     },
     {
@@ -513,7 +565,8 @@
       "keys": "F9",
       "keywords": [
         "断点",
-        "breakpoint"
+        "breakpoint",
+        "toggle"
       ]
     },
     {
@@ -522,7 +575,9 @@
       "keywords": [
         "单步",
         "跳过",
-        "stepover"
+        "stepover",
+        "step",
+        "over"
       ]
     },
     {
@@ -531,7 +586,9 @@
       "keywords": [
         "单步",
         "进入",
-        "stepinto"
+        "stepinto",
+        "step",
+        "into"
       ]
     },
     {
@@ -540,7 +597,9 @@
       "keywords": [
         "单步",
         "跳出",
-        "stepout"
+        "stepout",
+        "step",
+        "out"
       ]
     },
     {
@@ -549,7 +608,8 @@
       "keywords": [
         "停止",
         "调试",
-        "stop"
+        "stop",
+        "debug"
       ]
     }
   ]

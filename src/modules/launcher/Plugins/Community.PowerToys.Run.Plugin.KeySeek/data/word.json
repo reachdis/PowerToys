@@ -11,7 +11,8 @@
       "keywords": [
         "新建",
         "文档",
-        "new"
+        "new",
+        "document"
       ]
     },
     {
@@ -36,7 +37,9 @@
       "keys": "F12",
       "keywords": [
         "另存",
-        "saveas"
+        "saveas",
+        "save",
+        "as"
       ]
     },
     {
@@ -70,7 +73,8 @@
       "keywords": [
         "重做",
         "重复",
-        "redo"
+        "redo",
+        "repeat"
       ]
     },
     {
@@ -96,7 +100,8 @@
       "keywords": [
         "定位",
         "跳转",
-        "goto"
+        "goto",
+        "go"
       ]
     },
     {
@@ -155,7 +160,8 @@
       "keywords": [
         "左对齐",
         "对齐",
-        "left"
+        "left",
+        "align"
       ]
     },
     {
@@ -164,7 +170,8 @@
       "keywords": [
         "右对齐",
         "对齐",
-        "right"
+        "right",
+        "align"
       ]
     },
     {
@@ -206,7 +213,8 @@
       "keywords": [
         "行距",
         "单倍",
-        "spacing"
+        "spacing",
+        "single"
       ]
     },
     {
@@ -215,7 +223,8 @@
       "keywords": [
         "行距",
         "双倍",
-        "spacing"
+        "spacing",
+        "double"
       ]
     },
     {
@@ -233,7 +242,9 @@
       "keywords": [
         "分页",
         "插入",
-        "pagebreak"
+        "pagebreak",
+        "page",
+        "break"
       ]
     },
     {
@@ -259,7 +270,8 @@
       "keys": "Alt+Ctrl+F",
       "keywords": [
         "脚注",
-        "footnote"
+        "footnote",
+        "insert"
       ]
     },
     {
@@ -267,7 +279,8 @@
       "keys": "Alt+Ctrl+D",
       "keywords": [
         "尾注",
-        "endnote"
+        "endnote",
+        "insert"
       ]
     },
     {
@@ -286,7 +299,8 @@
       "keys": "Ctrl+A",
       "keywords": [
         "全选",
-        "selectall"
+        "selectall",
+        "select"
       ]
     },
     {
@@ -295,7 +309,9 @@
       "keywords": [
         "复制",
         "格式",
-        "copyformat"
+        "copyformat",
+        "copy",
+        "formatting"
       ]
     },
     {
@@ -304,7 +320,9 @@
       "keywords": [
         "粘贴",
         "格式",
-        "pasteformat"
+        "pasteformat",
+        "paste",
+        "formatting"
       ]
     },
     {
@@ -313,7 +331,8 @@
       "keywords": [
         "选择性",
         "粘贴",
-        "special"
+        "special",
+        "paste"
       ]
     },
     {
@@ -323,7 +342,8 @@
         "拼写",
         "检查",
         "spell",
-        "校对"
+        "校对",
+        "spelling"
       ]
     },
     {
@@ -341,7 +361,9 @@
       "keywords": [
         "修订",
         "审阅",
-        "trackchanges"
+        "trackchanges",
+        "track",
+        "changes"
       ]
     },
     {
@@ -350,7 +372,9 @@
       "keywords": [
         "更新",
         "域",
-        "field"
+        "field",
+        "update",
+        "fields"
       ]
     },
     {
@@ -359,7 +383,10 @@
       "keywords": [
         "视图",
         "打印",
-        "printview"
+        "printview",
+        "print",
+        "layout",
+        "view"
       ]
     },
     {
@@ -368,7 +395,8 @@
       "keywords": [
         "大纲",
         "视图",
-        "outline"
+        "outline",
+        "view"
       ]
     },
     {
@@ -377,7 +405,8 @@
       "keywords": [
         "草稿",
         "视图",
-        "draft"
+        "draft",
+        "view"
       ]
     },
     {
@@ -385,7 +414,8 @@
       "keys": "Ctrl+Shift+S",
       "keywords": [
         "样式",
-        "style"
+        "style",
+        "apply"
       ]
     },
     {
@@ -445,7 +475,8 @@
       "keywords": [
         "项目符号",
         "列表",
-        "bullet"
+        "bullet",
+        "list"
       ]
     },
     {
@@ -465,7 +496,8 @@
       "keywords": [
         "拼音",
         "注音",
-        "guide"
+        "guide",
+        "phonetic"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -526,7 +558,9 @@
       "keywords": [
         "文本",
         "效果",
-        "art"
+        "art",
+        "text",
+        "effects"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -566,7 +600,9 @@
       "keywords": [
         "字体",
         "颜色",
-        "fontcolor"
+        "fontcolor",
+        "font",
+        "color"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -586,7 +622,8 @@
       "keywords": [
         "大小写",
         "更改",
-        "case"
+        "case",
+        "change"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -628,7 +665,8 @@
       "keywords": [
         "多级",
         "列表",
-        "multilevel"
+        "multilevel",
+        "list"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -647,7 +685,9 @@
       ],
       "keywords": [
         "行距",
-        "spacing"
+        "spacing",
+        "line",
+        "menu"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -729,7 +769,8 @@
       "keywords": [
         "选择窗格",
         "对象管理",
-        "pane"
+        "pane",
+        "selection"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -750,7 +791,8 @@
       ],
       "keywords": [
         "格式刷",
-        "painter"
+        "painter",
+        "format"
       ],
       "tabid": "TabHome",
       "ids": [
@@ -769,7 +811,8 @@
       ],
       "keywords": [
         "样式",
-        "styles"
+        "styles",
+        "gallery"
       ],
       "note": "样式下拉",
       "tabid": "TabHome",
@@ -790,7 +833,8 @@
       ],
       "keywords": [
         "封面",
-        "cover"
+        "cover",
+        "page"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -810,7 +854,8 @@
       "keywords": [
         "空白",
         "页",
-        "blank"
+        "blank",
+        "page"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -829,7 +874,8 @@
       ],
       "keywords": [
         "表格",
-        "table"
+        "table",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -848,7 +894,8 @@
       ],
       "keywords": [
         "图片",
-        "picture"
+        "picture",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -867,7 +914,8 @@
       ],
       "keywords": [
         "形状",
-        "shapes"
+        "shapes",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -886,7 +934,8 @@
       ],
       "keywords": [
         "图标",
-        "icons"
+        "icons",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -905,7 +954,8 @@
       ],
       "keywords": [
         "smartart",
-        "图形"
+        "图形",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -924,7 +974,8 @@
       ],
       "keywords": [
         "图表",
-        "chart"
+        "chart",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -963,7 +1014,8 @@
       ],
       "keywords": [
         "视频",
-        "video"
+        "video",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -983,7 +1035,8 @@
       "keywords": [
         "音频",
         "声音",
-        "audio"
+        "audio",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1003,7 +1056,9 @@
       "keywords": [
         "录屏",
         "屏幕录制",
-        "record"
+        "record",
+        "screen",
+        "recording"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1060,7 +1115,9 @@
       ],
       "keywords": [
         "页码",
-        "pagenumber"
+        "pagenumber",
+        "page",
+        "number"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1079,7 +1136,9 @@
       ],
       "keywords": [
         "文本框",
-        "textbox"
+        "textbox",
+        "text",
+        "box"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1118,7 +1177,9 @@
       "keywords": [
         "首字",
         "下沉",
-        "dropcap"
+        "dropcap",
+        "drop",
+        "cap"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1137,7 +1198,8 @@
       ],
       "keywords": [
         "签名",
-        "signature"
+        "signature",
+        "line"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1157,7 +1219,9 @@
       "keywords": [
         "日期",
         "时间",
-        "datetime"
+        "datetime",
+        "date",
+        "time"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1177,7 +1241,8 @@
       "keywords": [
         "对象",
         "嵌入",
-        "object"
+        "object",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1197,7 +1262,8 @@
       "keywords": [
         "符号",
         "特殊字符",
-        "symbol"
+        "symbol",
+        "insert"
       ],
       "tabid": "TabInsert",
       "ids": [
@@ -1277,7 +1343,9 @@
       "keywords": [
         "页面",
         "边框",
-        "pageborder"
+        "pageborder",
+        "page",
+        "borders"
       ],
       "tabid": "TabWordDesign",
       "ids": [
@@ -1296,7 +1364,8 @@
       ],
       "keywords": [
         "主题",
-        "theme"
+        "theme",
+        "themes"
       ],
       "tabid": "TabWordDesign",
       "ids": [
@@ -1359,7 +1428,9 @@
         "纸张",
         "大小",
         "A4",
-        "papersize"
+        "papersize",
+        "paper",
+        "size"
       ],
       "tabid": "TabPageLayoutWord",
       "ids": [
@@ -1441,7 +1512,9 @@
       ],
       "keywords": [
         "目录",
-        "toc"
+        "toc",
+        "table",
+        "contents"
       ],
       "tabid": "TabReferences",
       "ids": [
@@ -1461,7 +1534,9 @@
       "keywords": [
         "目录",
         "级别",
-        "addtext"
+        "addtext",
+        "add",
+        "text"
       ],
       "tabid": "TabReferences",
       "ids": [
@@ -1481,7 +1556,9 @@
       "keywords": [
         "更新",
         "目录",
-        "updatetoc"
+        "updatetoc",
+        "update",
+        "toc"
       ],
       "tabid": "TabReferences",
       "ids": [
@@ -1520,7 +1597,9 @@
       "keywords": [
         "交叉",
         "引用",
-        "crossref"
+        "crossref",
+        "cross",
+        "reference"
       ],
       "tabid": "TabReferences",
       "ids": [
@@ -1616,7 +1695,10 @@
       "keywords": [
         "邮件",
         "合并",
-        "mailmerge"
+        "mailmerge",
+        "start",
+        "mail",
+        "merge"
       ],
       "tabid": "TabMailings",
       "ids": [
@@ -1636,7 +1718,8 @@
       "keywords": [
         "收件人",
         "数据源",
-        "recipients"
+        "recipients",
+        "select"
       ],
       "tabid": "TabMailings",
       "ids": [
@@ -1656,7 +1739,10 @@
       "keywords": [
         "合并",
         "域",
-        "mergefield"
+        "mergefield",
+        "insert",
+        "merge",
+        "field"
       ],
       "tabid": "TabMailings",
       "ids": [
@@ -1676,7 +1762,8 @@
       "keywords": [
         "预览",
         "结果",
-        "preview"
+        "preview",
+        "results"
       ],
       "tabid": "TabMailings",
       "ids": [
@@ -1697,7 +1784,8 @@
         "完成",
         "合并",
         "输出",
-        "finish"
+        "finish",
+        "merge"
       ],
       "tabid": "TabMailings",
       "ids": [
@@ -1739,7 +1827,8 @@
       "keywords": [
         "批注",
         "注释",
-        "comment"
+        "comment",
+        "new"
       ],
       "tabid": "TabReviewWord",
       "ids": [
@@ -1759,7 +1848,9 @@
       "keywords": [
         "显示",
         "批注",
-        "comment"
+        "comment",
+        "show",
+        "comments"
       ],
       "tabid": "TabReviewWord",
       "ids": [
@@ -1779,7 +1870,8 @@
       "keywords": [
         "删除",
         "批注",
-        "delete"
+        "delete",
+        "comment"
       ],
       "note": "删除下拉",
       "tabid": "TabReviewWord",
@@ -1801,7 +1893,8 @@
       "keywords": [
         "上一条",
         "批注",
-        "previous"
+        "previous",
+        "comment"
       ],
       "tabid": "TabReviewWord",
       "ids": [
@@ -1821,7 +1914,8 @@
       "keywords": [
         "下一条",
         "批注",
-        "next"
+        "next",
+        "comment"
       ],
       "tabid": "TabReviewWord",
       "ids": [
@@ -1842,7 +1936,8 @@
         "限制",
         "编辑",
         "保护",
-        "restrict"
+        "restrict",
+        "editing"
       ],
       "tabid": "TabReviewWord",
       "ids": [
@@ -1902,7 +1997,8 @@
         "导航",
         "窗格",
         "目录侧栏",
-        "navigation"
+        "navigation",
+        "pane"
       ],
       "tabid": "TabView",
       "ids": [
@@ -2001,7 +2097,8 @@
       ],
       "keywords": [
         "多页",
-        "multiple"
+        "multiple",
+        "pages"
       ],
       "tabid": "TabView",
       "ids": [
@@ -2030,7 +2127,10 @@
       "keywords": [
         "并排",
         "查看",
-        "sidebyside"
+        "sidebyside",
+        "view",
+        "side",
+        "side"
       ],
       "tabid": "TabView",
       "ids": [
@@ -2050,7 +2150,8 @@
       "keywords": [
         "阅读",
         "视图",
-        "reading"
+        "reading",
+        "view"
       ],
       "tabid": "TabView",
       "ids": [

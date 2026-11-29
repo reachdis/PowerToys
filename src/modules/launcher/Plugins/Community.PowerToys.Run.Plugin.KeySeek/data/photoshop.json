@@ -11,7 +11,8 @@
       "keywords": [
         "移动",
         "工具",
-        "move"
+        "move",
+        "tool"
       ]
     },
     {
@@ -20,7 +21,8 @@
       "keywords": [
         "画笔",
         "工具",
-        "brush"
+        "brush",
+        "tool"
       ]
     },
     {
@@ -38,7 +40,9 @@
       "keywords": [
         "文字",
         "文本",
-        "text"
+        "text",
+        "type",
+        "tool"
       ]
     },
     {
@@ -56,7 +60,9 @@
         "选择",
         "魔棒",
         "快速选择",
-        "wand"
+        "wand",
+        "quick",
+        "selection"
       ]
     },
     {
@@ -82,7 +88,8 @@
       "keywords": [
         "仿制",
         "图章",
-        "clone"
+        "clone",
+        "stamp"
       ]
     },
     {
@@ -91,7 +98,9 @@
       "keywords": [
         "修复",
         "污点",
-        "heal"
+        "heal",
+        "healing",
+        "brush"
       ]
     },
     {
@@ -100,7 +109,8 @@
       "keywords": [
         "渐变",
         "油漆",
-        "gradient"
+        "gradient",
+        "bucket"
       ]
     },
     {
@@ -130,7 +140,8 @@
         "交换",
         "前景",
         "背景",
-        "swap"
+        "swap",
+        "colors"
       ]
     },
     {
@@ -157,7 +168,8 @@
         "变换",
         "缩放",
         "旋转",
-        "transform"
+        "transform",
+        "free"
       ]
     },
     {
@@ -166,7 +178,8 @@
       "keywords": [
         "复制",
         "图层",
-        "duplicate"
+        "duplicate",
+        "layer"
       ]
     },
     {
@@ -175,7 +188,8 @@
       "keywords": [
         "新建",
         "图层",
-        "layer"
+        "layer",
+        "new"
       ]
     },
     {
@@ -184,7 +198,8 @@
       "keywords": [
         "编组",
         "图层",
-        "group"
+        "group",
+        "layers"
       ]
     },
     {
@@ -202,7 +217,8 @@
       "keywords": [
         "合并",
         "图层",
-        "merge"
+        "merge",
+        "down"
       ]
     },
     {
@@ -211,7 +227,8 @@
       "keywords": [
         "合并",
         "可见",
-        "merge"
+        "merge",
+        "visible"
       ]
     },
     {
@@ -220,7 +237,8 @@
       "keywords": [
         "盖印",
         "图层",
-        "stamp"
+        "stamp",
+        "visible"
       ]
     },
     {
@@ -237,7 +255,8 @@
       "keys": "Ctrl+A",
       "keywords": [
         "全选",
-        "selectall"
+        "selectall",
+        "select"
       ]
     },
     {
@@ -246,7 +265,8 @@
       "keywords": [
         "反选",
         "反向",
-        "invert"
+        "invert",
+        "selection"
       ]
     },
     {
@@ -262,7 +282,8 @@
       "keys": "Shift+F5",
       "keywords": [
         "填充",
-        "fill"
+        "fill",
+        "dialog"
       ]
     },
     {
@@ -271,7 +292,8 @@
       "keywords": [
         "填充",
         "前景",
-        "fill"
+        "fill",
+        "foreground"
       ]
     },
     {
@@ -281,7 +303,8 @@
         "反相",
         "颜色反转",
         "invert",
-        "反色"
+        "反色",
+        "colors"
       ]
     },
     {
@@ -306,7 +329,8 @@
       "keywords": [
         "色相",
         "饱和度",
-        "hue"
+        "hue",
+        "saturation"
       ]
     },
     {
@@ -315,7 +339,8 @@
       "keywords": [
         "色彩",
         "平衡",
-        "balance"
+        "balance",
+        "color"
       ]
     },
     {
@@ -332,7 +357,9 @@
       "keywords": [
         "存储",
         "另存",
-        "saveas"
+        "saveas",
+        "save",
+        "as"
       ]
     },
     {
@@ -342,7 +369,8 @@
         "web",
         "导出",
         "网页格式",
-        "存储"
+        "存储",
+        "save"
       ]
     },
     {
@@ -350,7 +378,8 @@
       "keys": "Ctrl+R",
       "keywords": [
         "标尺",
-        "ruler"
+        "ruler",
+        "rulers"
       ]
     },
     {
@@ -367,7 +396,8 @@
       "keywords": [
         "面板",
         "界面",
-        "panels"
+        "panels",
+        "toggle"
       ]
     },
     {
@@ -376,7 +406,8 @@
       "keywords": [
         "放大",
         "缩放",
-        "zoomin"
+        "zoomin",
+        "zoom"
       ]
     },
     {
@@ -385,7 +416,9 @@
       "keywords": [
         "缩小",
         "缩放",
-        "zoomout"
+        "zoomout",
+        "zoom",
+        "out"
       ]
     },
     {
@@ -394,7 +427,8 @@
       "keywords": [
         "适应",
         "屏幕",
-        "fit"
+        "fit",
+        "screen"
       ]
     },
     {
@@ -414,7 +448,8 @@
       "keywords": [
         "画笔",
         "变小",
-        "brush"
+        "brush",
+        "smaller"
       ]
     },
     {
@@ -423,7 +458,8 @@
       "keywords": [
         "画笔",
         "变大",
-        "brush"
+        "brush",
+        "bigger"
       ]
     },
     {
@@ -433,7 +469,9 @@
         "图像",
         "大小",
         "尺寸",
-        "resize"
+        "resize",
+        "image",
+        "size"
       ]
     },
     {
@@ -442,7 +480,8 @@
       "keywords": [
         "画布",
         "大小",
-        "canvas"
+        "canvas",
+        "size"
       ]
     },
     {
@@ -451,7 +490,9 @@
       "keywords": [
         "cameraraw",
         "滤镜",
-        "raw"
+        "raw",
+        "camera",
+        "filter"
       ]
     },
     {
@@ -488,7 +529,10 @@
       "keywords": [
         "智能对象",
         "转换",
-        "smartobject"
+        "smartobject",
+        "convert",
+        "smart",
+        "object"
       ],
       "note": "菜单触发",
       "noteEn": "Triggered via menu",
@@ -508,7 +552,9 @@
       "keywords": [
         "清除",
         "参考线",
-        "clearguides"
+        "clearguides",
+        "clear",
+        "guides"
       ],
       "note": "菜单触发",
       "noteEn": "Triggered via menu",

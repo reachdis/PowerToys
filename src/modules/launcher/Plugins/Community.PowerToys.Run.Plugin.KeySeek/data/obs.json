@@ -12,7 +12,8 @@
       "keywords": [
         "复制",
         "源",
-        "copy"
+        "copy",
+        "source"
       ]
     },
     {
@@ -20,7 +21,8 @@
       "keys": "Ctrl+V",
       "keywords": [
         "粘贴",
-        "paste"
+        "paste",
+        "source"
       ]
     },
     {
@@ -30,7 +32,8 @@
         "副本",
         "复制",
         "克隆",
-        "duplicate"
+        "duplicate",
+        "source"
       ]
     },
     {
@@ -39,7 +42,8 @@
       "keywords": [
         "删除",
         "移除",
-        "delete"
+        "delete",
+        "remove"
       ],
       "note": "会弹出确认对话框",
       "noteEn": "Shows a confirmation dialog"
@@ -66,7 +70,8 @@
       "keywords": [
         "重命名",
         "改名",
-        "rename"
+        "rename",
+        "source"
       ]
     },
     {
@@ -75,7 +80,8 @@
       "keywords": [
         "适配",
         "铺满",
-        "fit"
+        "fit",
+        "screen"
       ],
       "note": "保持比例缩放到画布",
       "noteEn": "Scales proportionally to the canvas"
@@ -91,7 +97,8 @@
         "推流",
         "直播",
         "开播",
-        "streaming"
+        "streaming",
+        "start"
       ],
       "note": "按钮随状态切换",
       "noteEn": "Button toggles with state",
@@ -117,7 +124,8 @@
         "下播",
         "直播",
         "推流",
-        "stop"
+        "stop",
+        "streaming"
       ],
       "pathEn": [
         "Controls",
@@ -163,7 +171,8 @@
         "停止",
         "结束",
         "录制",
-        "stop"
+        "stop",
+        "recording"
       ],
       "pathEn": [
         "Controls",
@@ -185,7 +194,10 @@
         "虚拟",
         "摄像机",
         "摄像头",
-        "virtualcamera"
+        "virtualcamera",
+        "start",
+        "virtual",
+        "camera"
       ],
       "note": "名称以界面为准",
       "noteEn": "Label follows the UI",
@@ -233,7 +245,10 @@
       "keywords": [
         "工作室",
         "双窗口",
-        "studiomode"
+        "studiomode",
+        "toggle",
+        "studio",
+        "mode"
       ],
       "pathEn": [
         "Controls",
@@ -276,7 +291,8 @@
         "录制",
         "文件夹",
         "录像位置",
-        "recordings"
+        "recordings",
+        "show"
       ],
       "pathEn": [
         "File",
@@ -295,7 +311,10 @@
         "配置",
         "向导",
         "优化",
-        "autoconfig"
+        "autoconfig",
+        "auto",
+        "configuration",
+        "wizard"
       ],
       "note": "工具菜单;需 OBS 处于前台",
       "noteEn": "Tools menu; OBS must be in the foreground",

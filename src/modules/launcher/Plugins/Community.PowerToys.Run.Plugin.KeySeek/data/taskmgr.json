@@ -22,7 +22,9 @@
         "进程",
         "杀掉",
         "endtask",
-        "强制结束"
+        "强制结束",
+        "end",
+        "task"
       ],
       "note": "先在进程列表选中",
       "noteEn": "Select a process in the list first"
@@ -33,7 +35,9 @@
       "keywords": [
         "切换",
         "窗格",
-        "tab"
+        "tab",
+        "switch",
+        "pane"
       ]
     },
     {
